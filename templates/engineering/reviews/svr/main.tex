@@ -1,0 +1,191 @@
+%% TEMPLATE: System Verification Review / Functional Configuration Audit (SVR/FCA) Package
+%% SOURCE: Systems Engineering Guidebook (Feb 2022) technical review criteria; IEEE 15288.2 conventions. Verified 2026-08-14
+%% DID: n/a
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{System Verification Review / Functional Configuration Audit (SVR/FCA) Package}
+\DocShortName{[ACR]-SVR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase / Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Review Chair]}{Technical Review Chair / Audit Co-Chair}{[Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CI}{Configuration Item}
+  \acro{IOT\&E}{Initial Operational Test and Evaluation}
+  \acro{RID}{Review Item Discrepancy}
+\end{acronymtable}
+\startmainmatter
+
+\section{Review Identification and Purpose}
+\begin{guidance}
+  The SVR, conducted with or as the Functional Configuration Audit, assesses
+  whether the system as tested meets the functional and allocated baseline
+  requirements: verification is complete, results are compiled in the VCRM,
+  and all waivers and deviations are dispositioned. Successful completion
+  certifies that the verified system is ready for production and/or IOT\&E.
+  Reviewers look for a fully executed VCRM --- every requirement verified by
+  its assigned method --- and for objective test evidence behind each entry.
+\end{guidance}
+Review: System Verification Review / Functional Configuration Audit for
+[Program Name] ([ACR]).\par
+Date/location: [date], [location/virtual]. Chair: [name, organization];
+audit co-chair: [name, organization].\par
+Scope: [system/increment and CIs audited]; baselines audited: functional and
+allocated baselines ([document list]).
+
+\section{Entry Criteria}
+\begin{guidance}
+  Prepopulated from SE Guidebook SVR/FCA conventions; tailor per the SEP.
+  Record evidence artifact (with version) and status.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Entry Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Planned DT\&E and qualification events complete; test reports released &
+    [test report list] & [status]\\\hline
+  VCRM populated with verification results for every requirement &
+    [VCRM] & [status]\\\hline
+  Functional and allocated baselines current and under CM &
+    [CM baseline records] & [status]\\\hline
+  Waivers, deviations, and requirement changes dispositioned by the
+    configuration control board & [waiver/deviation log] & [status]\\\hline
+  Test discrepancy reports closed or dispositioned with impact assessment &
+    [discrepancy log] & [status]\\\hline
+  TRR (and prior review) action items closed &
+    [action item log] & [status]\\\hline
+  Audit plan published: sampling approach, audited CIs, audit team &
+    [FCA audit plan] & [status]\\\hline
+  RIO register current; verification-shortfall risks assessed &
+    [RIO register] & [status]\\\hline
+  Review agenda, board membership, and RID process published &
+    [review notice] & [status]\\\hline
+\end{longtable}
+
+\section{Data Package Index}
+\begin{guidance}
+  Map each required artifact to its repo template (or mark it an external
+  artifact) and note delivery status. Distribute the package no later than
+  [10] working days before the review.
+\end{guidance}
+\begin{longtable}{|p{2.3in}|p{2.7in}|p{0.8in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Template / Source} & \textbf{Status}\\\hline\endhead
+  System Performance Specification (functional baseline) &
+    \texttt{templates/engineering/specs/sss} & [status]\\\hline
+  Item performance specifications (allocated baseline) &
+    \texttt{templates/engineering/specs/sss} (per CI) & [status]\\\hline
+  SVR/FCA briefing deck &
+    \texttt{templates/briefings/review-deck} & [status]\\\hline
+  Program Protection Plan (protection verification results) &
+    \texttt{templates/core/ppp} & [status]\\\hline
+  Completed VCRM with results & [external artifact] & [status]\\\hline
+  Test and qualification reports & [external artifact] & [status]\\\hline
+  Waiver and deviation log & [external / CM system] & [status]\\\hline
+  FCA audit plan and checklists & [external artifact] & [status]\\\hline
+  Discrepancy report log & [external artifact] & [status]\\\hline
+  RIO register extract & [external artifact] & [status]\\\hline
+\end{longtable}
+
+\section{Exit Criteria}
+\begin{guidance}
+  The board assesses each criterion and records the determination; unmet
+  criteria require a Category~1 RID or a chair-approved waiver with a closure
+  plan before audit certification.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Exit Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  System verified against the functional and allocated baselines; actual
+    performance documented & [VCRM, audit findings] & [status]\\\hline
+  Every requirement's verification result traced to objective test/analysis
+    evidence & [audit sample results] & [status]\\\hline
+  All waivers and deviations approved with documented operational impact &
+    [waiver/deviation log] & [status]\\\hline
+  Outstanding verification actions have funded closure plans with dates &
+    [shortfall closure plan] & [status]\\\hline
+  FCA certified for the audited CIs; certification package signed &
+    [FCA certification] & [status]\\\hline
+  System certified ready for production and/or IOT\&E &
+    [decision record] & [status]\\\hline
+  Residual risks acceptable and documented &
+    [RIO register] & [status]\\\hline
+  All RIDs dispositioned; action items assigned with due dates &
+    [RID log, \S 5] & [status]\\\hline
+\end{longtable}
+
+\section{Review Item Discrepancy and Action Item Log}
+\begin{guidance}
+  Severity: Category~1 (must be resolved before audit certification) or
+  Category~2 (resolution may proceed in parallel). Carry open items into the
+  program action-item system after review closure.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.75in}|p{1.55in}|p{0.45in}|p{0.75in}|p{0.6in}|p{0.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Originator} & \textbf{Description} & \textbf{Sev.} &
+  \textbf{Assignee} & \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [SVR-001] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [SVR-002] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [SVR-003] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+\end{longtable}
+
+\section{Minutes and Decision Record}
+\begin{guidance}
+  Record attendance, audit findings, the chair's determination, and the FCA
+  certification statement. The signed certification, the completed VCRM, and
+  the closed RID log constitute the closure evidence retained per the SEP.
+\end{guidance}
+\subsection{Attendance}
+[Attach roster: name, organization, role, board/audit-team member (Y/N).]
+\subsection{Summary of Proceedings and Audit Findings}
+[Summarize verification results, audit samples examined, and findings.]
+\subsection{Board Determination and Certification}
+Determination: [certified / certified with actions / not certified].\par
+FCA certification: [CIs certified, date, certification record number].\par
+Chair signature/date: [signature block].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Review Package Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] VCRM audited: no requirement without a recorded result.
+  \item[$\square$] Data package distributed [10] working days before the review.
+  \item[$\square$] Waiver/deviation log reconciled with the CM system.
+  \item[$\square$] Verification shortfalls carry funded closure plans.
+  \item[$\square$] Exit criteria dispositioned and certification signed.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Systems Engineering Guidebook}, February 2022,
+    \S 3.10 (System Verification Review / Functional Configuration Audit).
+  \item IEEE 15288.2-2014, \emph{Standard for Technical Reviews and Audits on
+    Defense Programs}.
+  \item MIL-HDBK-61B, \emph{Configuration Management Guidance}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+\end{referencelist}
+\end{document}

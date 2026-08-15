@@ -1,0 +1,158 @@
+%% TEMPLATE: Cost Analysis Requirements Description (CARD)
+%% SOURCE: OSD CAPE DoW Cost Estimating Guide; DoWI 5000.73, Cost Analysis Guidance and Procedures. Verified 2026-08-14.
+%% DID: n/a (government-prepared program document per DoWI 5000.73)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Cost Analysis Requirements Description}
+\DocShortName{[ACR]-CARD}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point supported]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CARD}{Cost Analysis Requirements Description}
+  \acro{ICE}{Independent Cost Estimate}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The CARD is the single authoritative technical and programmatic description
+  of the program used by all cost estimating teams (program office estimate,
+  component cost position, CAPE ICE). It describes the program as planned ---
+  it does not estimate costs. Every statement must be sourced to a program
+  document; where plans are undecided, state the estimating assumption to use
+  and mark it as such. Keep the CARD under configuration control and update it
+  for each costed event per DoWI 5000.73.
+\end{guidance}
+
+\section{Program Overview}
+\begin{guidance}
+  Program purpose, acquisition pathway and phase, milestone history and
+  upcoming decision supported, acquisition strategy summary (contract types,
+  competition), and the documents this CARD draws from (CDD, SEP, LCSP, APB).
+\end{guidance}
+\subsection{Program Description and Status}
+\subsection{Acquisition Strategy and Schedule Summary}
+\begin{longtable}{|p{2.4in}|p{1.4in}|p{2.0in}|}
+  \hline
+  \textbf{Event} & \textbf{Date (plan)} & \textbf{Source Document}\\\hline\endhead
+  [Milestone B] & [FYQx] & [ADM / draft APB]\\\hline
+  [First flight / first article] & [FYQx] & [IMS]\\\hline
+  [IOC] & [FYQx] & [CDD]\\\hline
+\end{longtable}
+
+\section{System Technical Description}
+\begin{guidance}
+  Describe the system a cost estimator needs to model: architecture, subsystem
+  functional descriptions, physical characteristics (weight, power, volume),
+  software size and languages, technology maturity, GFE/CFE split, and
+  commonality with predecessor or sibling systems. Point to the configuration
+  baseline that governs; identify what is allocated vs.\ estimated.
+\end{guidance}
+\subsection{System Architecture and Subsystems}
+\subsection{Physical and Performance Characteristics}
+\subsection{Software Description}
+\subsection{Technology Maturity and Heritage}
+
+\section{Quantities}
+\begin{guidance}
+  All quantities the estimate must cover: development/test articles,
+  production by lot or fiscal year, initial and war-reserve spares, training
+  units, and disposal quantities. Distinguish approved-of-record quantities
+  from planning excursions.
+\end{guidance}
+\begin{longtable}{|p{2.0in}|p{1.0in}|p{1.0in}|p{1.7in}|}
+  \hline
+  \textbf{Quantity Category} & \textbf{Qty} & \textbf{FY / Lot} &
+  \textbf{Source / Status}\\\hline\endhead
+  [EMD test articles] & [n] & [FY] & [approved / planning]\\\hline
+  [LRIP] & [n] & [lots] & [approved / planning]\\\hline
+  [Full-rate production] & [n] & [FY range] & [approved / planning]\\\hline
+  [Initial spares] & [n] & [FY] & [LCSP]\\\hline
+\end{longtable}
+
+\section{Work Breakdown Structure Reference}
+\begin{guidance}
+  Identify the program WBS (MIL-STD-881F appendix used, tailoring applied) and
+  state that estimates and the CARD share this structure. Reference the WBS and
+  dictionary document rather than reproducing it; note any CARD sections that
+  intentionally deviate from WBS element boundaries.
+\end{guidance}
+
+\section{Operating and Support Concept}
+\begin{guidance}
+  Basing and deployment concept, operating tempo (hours/miles/sorties per
+  system per year), crewing and maintenance manpower concept, maintenance
+  levels and sustainment strategy (organic/CLS mix), fuel/consumables profile,
+  and planned service life. These drive the O\&S estimate --- source each to
+  the LCSP or concept documents.
+\end{guidance}
+\subsection{Basing, Employment, and Operating Tempo}
+\subsection{Maintenance and Sustainment Concept}
+\subsection{Manpower Concept}
+
+\section{Key Cost-Driving Parameters}
+\begin{guidance}
+  Consolidate the parameters that dominate the estimate, each with its current
+  value, uncertainty range where known, and authoritative data source. This
+  table is the contract between the program office and the estimating teams:
+  if a value here changes, the CARD must be re-issued or errata published.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.0in}|p{1.0in}|p{1.4in}|p{0.8in}|}
+  \hline
+  \textbf{Parameter} & \textbf{Value} & \textbf{Range} &
+  \textbf{Data Source} & \textbf{As of}\\\hline\endhead
+  [Empty weight (lb)] & [value] & [low--high] & [MEL rev X] & [date]\\\hline
+  [Software size (ESLOC)] & [value] & [low--high] & [SW sizing rpt] & [date]\\\hline
+  [Operating tempo (hrs/yr)] & [value] & [low--high] & [LCSP] & [date]\\\hline
+  [Service life (yrs)] & [value] & [low--high] & [CDD] & [date]\\\hline
+  [Production rate (units/yr)] & [value] & [low--high] & [acq strategy] & [date]\\\hline
+\end{longtable}
+
+\section{Track to Prior CARD}
+\begin{guidance}
+  For updates: list what changed since the last approved CARD and why, so
+  estimators can isolate estimate movement due to program change vs.\ estimating
+  method change.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every technical/programmatic statement cites a source document and date.
+  \item[$\square$] Undecided items carry an explicit directed estimating assumption.
+  \item[$\square$] Quantities table covers development, production, spares, and disposal.
+  \item[$\square$] Key cost-driver table values match the current configuration baseline.
+  \item[$\square$] WBS reference matches the MIL-STD-881F program WBS in force.
+  \item[$\square$] CARD delivered to estimating teams by the DoWI 5000.73 timeline for the event.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.73, \emph{Cost Analysis Guidance and Procedures}.
+  \item OSD CAPE, \emph{DoW Cost Estimating Guide}.
+  \item MIL-STD-881F, \emph{Work Breakdown Structures for Defense Materiel Items}.
+\end{referencelist}
+\end{document}

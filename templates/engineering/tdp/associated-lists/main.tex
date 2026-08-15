@@ -1,0 +1,139 @@
+%% TEMPLATE: Associated Lists (Parts List / Data List / Wiring List)
+%% SOURCE: MIL-STD-31000B, Technical Data Packages; ASME Y14.34, Associated Lists. Verified 2026-08-14.
+%% DID: DI-SESS-80776 family (drawings/models and associated lists)
+\documentclass[mca]{dodacqdoc}
+\usepackage{csvsimple}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Associated Lists: Parts List, Data List, Wiring List}
+\DocShortName{[ACR]-TDP-AL}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Design Activity, CAGE {[XXXXX]}]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Name]}{Design Activity Engineer}{[Design Activity]}
+\AddSignature{[Name]}{Configuration Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AWG}{American Wire Gauge}
+  \acro{CAGE}{Commercial and Government Entity (Code)}
+  \acro{DL}{Data List}
+  \acro{PL}{Parts List}
+  \acro{WL}{Wiring List}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Associated lists per ASME Y14.34 are tabular TDP elements tied to a drawing
+  or model: the Parts List (what the assembly is made of), the Data List (every
+  document that constitutes the TDP for the item), and the Wiring List (wire
+  runs, terminations, and characteristics). The tables below render from
+  \texttt{parts-list.csv}, \texttt{data-list.csv}, and \texttt{wiring-list.csv}
+  in this directory --- maintain the CSVs (ideally exported from the CAD/PDM
+  system) rather than editing table markup.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Identify the governing assembly (drawing/model number, revision, CAGE) to
+  which these lists belong, and whether the lists are integral to the drawing
+  or separately maintained documents (ASME Y14.34 permits either).
+\end{guidance}
+These lists support assembly [D-100001], revision [B], design activity CAGE
+[1ABC2], nomenclature [item nomenclature].
+
+\section{Parts List (PL-100001)}
+\begin{guidance}
+  One row per find number as ballooned on the assembly drawing/model. Part
+  numbers must match title-block/model identifiers exactly; CAGE identifies
+  the design activity or vendor for each part. Quantities are per one assembly.
+  Vendor items must trace to a source/specification control document.
+\end{guidance}
+{\small
+\csvreader[
+  longtable=|p{0.55in}|p{1.35in}|p{0.6in}|p{2.2in}|p{0.5in}|,
+  table head=\hline\textbf{Find No.}&\textbf{Part No.}&\textbf{CAGE}&
+    \textbf{Nomenclature}&\textbf{Qty}\\\hline\endhead,
+  table foot=,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{parts-list.csv}{}{\csvcoli & \csvcolii & \csvcoliii & \csvcoliv & \csvcolv}
+}
+
+\section{Data List (DL-100000)}
+\begin{guidance}
+  The data list enumerates every drawing, model, specification, and other
+  document that makes up the TDP for the item, with current revision. It is
+  the completeness check for the package: anything cited by a drawing note or
+  parts list must appear here.
+\end{guidance}
+{\small
+\csvreader[
+  longtable=|p{1.1in}|p{2.3in}|p{0.45in}|p{0.6in}|p{1.1in}|,
+  table head=\hline\textbf{Number}&\textbf{Title}&\textbf{Rev}&
+    \textbf{CAGE}&\textbf{Type}\\\hline\endhead,
+  table foot=,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{data-list.csv}{}{\csvcoli & \csvcolii & \csvcoliii & \csvcoliv & \csvcolv}
+}
+
+\section{Wiring List (WL-100001)}
+\begin{guidance}
+  One row per wire run: wire identifier, from/to terminations (reference
+  designators per the wiring diagram), gauge, color, and remarks (signal
+  function, shielding, bonding). Keep synchronized with the wiring/interconnect
+  diagram revision.
+\end{guidance}
+{\small
+\csvreader[
+  longtable=|p{0.6in}|p{0.9in}|p{1.1in}|p{0.45in}|p{1.0in}|p{1.35in}|,
+  table head=\hline\textbf{Wire No.}&\textbf{From}&\textbf{To}&
+    \textbf{AWG}&\textbf{Color}&\textbf{Remarks}\\\hline\endhead,
+  table foot=,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{wiring-list.csv}{}{\csvcoli & \csvcolii & \csvcoliii & \csvcoliv & \csvcolv & \csvcolvi}
+}
+
+\section{Maintenance and Configuration Control}
+\begin{guidance}
+  State how list revisions track the parent drawing/model revision, and how
+  CSV exports are regenerated and diffed at each engineering change.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every find number on the assembly drawing/model appears in the parts list, and vice versa.
+  \item[$\square$] Part numbers, CAGE codes, and revisions match title blocks and model metadata exactly.
+  \item[$\square$] Vendor items in the parts list trace to an approved source/specification control document.
+  \item[$\square$] Data list covers every document cited anywhere in the package.
+  \item[$\square$] Wiring list agrees with the current wiring diagram revision.
+  \item[$\square$] CSVs regenerated from the CAD/PDM system; no hand edits.
+\end{itemize}
+
+\begin{referencelist}
+  \item ASME Y14.34, \emph{Associated Lists}.
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+  \item ASME Y14.100, \emph{Engineering Drawing Practices}.
+  \item DI-SESS-80776, \emph{Technical Data Package}.
+\end{referencelist}
+\end{document}

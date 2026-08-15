@@ -1,0 +1,135 @@
+%% TEMPLATE: Integrated Master Plan (IMP)
+%% SOURCE: OUSD(A&S)/DoW Integrated Master Plan and Integrated Master Schedule Preparation and Use Guide. Verified 2026-08-14.
+%% DID: n/a (IMP is typically contractual via SOW/Section L; IMS data delivered via DI-MGMT-81861B IPMDAR)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Integrated Master Plan}
+\DocShortName{[ACR]-IMP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Contract / phase covered]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office or Contractor]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Contractor PM]}{Contractor Program Manager}{[Contractor]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{IMP}{Integrated Master Plan}
+  \acro{IMS}{Integrated Master Schedule}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The IMP is an event-driven plan: Events mark program maturity points
+  (typically reviews), Accomplishments are the outcomes that must exist for
+  the Event to occur, and Criteria are the objective evidence that each
+  Accomplishment is done. The IMP contains no calendar dates --- dates live in
+  the IMS, whose tasks trace to IMP Criteria. Per the IMP/IMS Preparation and
+  Use Guide, the IMP is usually placed on contract; write Criteria so
+  completion is verifiable, not hopeful ("report approved," not "testing
+  proceeding well").
+\end{guidance}
+
+\section{Introduction and Purpose}
+\begin{guidance}
+  State the scope (contract/phase covered), how the IMP was developed (with
+  the WBS and SOW as companions), how it is used in execution (event entry/
+  exit management), and its change-control process.
+\end{guidance}
+\subsection{Scope and Relationship to SOW and WBS}
+\subsection{Change Control}
+
+\section{IMP Structure and Numbering Convention}
+\begin{guidance}
+  Define the E--A--C numbering used below: Events numbered E1, E2, \ldots;
+  Accomplishments E1.A1, E1.A2, \ldots; Criteria E1.A1.C1, \ldots. State any
+  use of a process narrative section and how responsibility is assigned (IPT
+  ownership per Accomplishment).
+\end{guidance}
+
+\section{Events, Accomplishments, and Criteria}
+\begin{guidance}
+  One block of rows per Event. Every Accomplishment must have at least one
+  Criterion; every Criterion must be objectively verifiable and will map to
+  IMS tasks. Sample rows below show the pattern for a design-review sequence;
+  replace with your program's events.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{0.5in}|p{3.0in}|p{1.4in}|}
+  \hline
+  \textbf{Number} & \textbf{Type} & \textbf{Statement} &
+  \textbf{Responsible IPT}\\\hline\endhead
+  [E1] & E & [System Requirements Review completed] & [Systems Eng.]\\\hline
+  [E1.A1] & A & [System requirements baselined] & [Systems Eng.]\\\hline
+  [E1.A1.C1] & C & [System spec released and under configuration control] & [CM]\\\hline
+  [E1.A1.C2] & C & [Requirements trace to capability document verified] & [Systems Eng.]\\\hline
+  [E1.A2] & A & [Program plans updated for baseline] & [PM Office]\\\hline
+  [E1.A2.C1] & C & [SEP and risk register updated and approved] & [PM Office]\\\hline
+  [E2] & E & [Preliminary Design Review completed] & [Systems Eng.]\\\hline
+  [E2.A1] & A & [Preliminary design meets allocated baseline] & [Design IPT]\\\hline
+  [E2.A1.C1] & C & [All PDR entrance criteria evidence delivered] & [Design IPT]\\\hline
+  [E2.A1.C2] & C & [Design margins report approved] & [Chief Engineer]\\\hline
+\end{longtable}
+
+\section{Process Narratives}
+\begin{guidance}
+  Optional per the guide: short narratives for cross-cutting processes the
+  E--A--C table cannot capture (e.g., risk management, configuration
+  management, integration approach). Keep each narrative to how the process
+  supports event completion --- this is not a management plan.
+\end{guidance}
+\subsection{[Process 1, e.g., Risk Management]}
+\subsection{[Process 2, e.g., Configuration Management]}
+
+\section{IMP--IMS Relationship}
+\begin{guidance}
+  State the traceability rule: every IMS task rolls up to exactly one IMP
+  Criterion (or is explicitly identified as level-of-effort outside the IMP),
+  and every Criterion is supported by IMS tasks whose completion constitutes
+  the Criterion's evidence. Describe the field/coding scheme in the IMS that
+  carries the E--A--C number and how vertical integration is audited.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{2.4in}|p{2.2in}|}
+  \hline
+  \textbf{IMP Criterion} & \textbf{IMS Task Coding} & \textbf{Verification of Trace}\\\hline\endhead
+  [E1.A1.C1] & [tasks coded E1.A1.C1 in custom field] & [monthly trace audit]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] IMP contains no calendar dates; all dates are in the IMS.
+  \item[$\square$] Every Accomplishment has at least one objectively verifiable Criterion.
+  \item[$\square$] Criteria are outcome-worded (approved/released/verified), not activity-worded.
+  \item[$\square$] Every IMS task traces to one Criterion or is flagged level-of-effort.
+  \item[$\square$] E--A--C numbering is consistent with the IMS coding fields.
+  \item[$\square$] Events align with the contract SOW reviews and entry/exit criteria.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(A\&S), \emph{Integrated Master Plan and Integrated Master Schedule
+    Preparation and Use Guide}.
+  \item DI-MGMT-81861B, \emph{Integrated Program Management Data and Analysis
+    Report (IPMDAR)} (IMS delivery).
+  \item DoW, \emph{Integrated Program Management Report/Schedule guidance} as
+    invoked by the contract.
+\end{referencelist}
+\end{document}

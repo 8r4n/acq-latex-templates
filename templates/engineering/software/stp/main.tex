@@ -1,0 +1,146 @@
+%% TEMPLATE: Software Test Plan (STP)
+%% SOURCE: DI-IPSC-81438 (Software Test Plan), ASSIST database. Verified 2026-08-14.
+%% DID: DI-IPSC-81438
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Software Test Plan}
+\DocShortName{[ACR]-STP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Developer Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Software Test Lead]}{Software Test Lead}{[Developer Organization]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{STP}{Software Test Plan}
+  \acro{CSCI}{Computer Software Configuration Item}
+  \acro{SRS}{Software Requirements Specification}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-IPSC-81438. Verify required content against the
+  DID as tailored in the CDRL. The STP plans \emph{qualification} testing ---
+  the formal demonstration that each CSCI meets its SRS/IRS requirements ---
+  as distinct from developer unit and integration testing described in the SDP.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the system, the CSCIs covered, and the qualification testing this
+  plan governs; summarize the document and its relationship to the SDP, STDs,
+  and STRs. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Identification}
+\subsection{System Overview}
+\subsection{Document Overview}
+\subsection{Relationship to Other Plans}
+
+\section{Referenced Documents}
+
+\section{Software Test Environment}
+\begin{guidance}
+  For each intended test site: software items (including test drivers,
+  simulators, data), hardware and firmware, other materials, security and
+  proprietary constraints, installation and control of the environment, the
+  organizations participating, and orientation/training needs. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Test Site: [name]}
+\subsubsection{Software Items}
+\begin{longtable}{|p{1.6in}|p{2.0in}|p{0.9in}|p{1.0in}|}
+  \hline
+  \textbf{Item} & \textbf{Purpose} & \textbf{Version} &
+  \textbf{Source}\\\hline\endhead
+  [CSCI under test] & [qualification article] & [build] & [CM baseline]\\\hline
+  [simulator] & [external interface stimulation] & [ver] & [GFE]\\\hline
+\end{longtable}
+\subsubsection{Hardware and Firmware Items}
+\subsubsection{Installation, Control, and Security}
+\subsubsection{Participating Organizations}
+
+\section{Test Identification}
+\begin{guidance}
+  Define test levels (CSCI qualification, system-level support), test classes
+  (e.g., timing, erroneous input, capacity, recovery), and general conditions
+  applying to all tests. Then identify every planned test in the table below;
+  each test named here must have a corresponding STD test description and
+  must cover every SRS requirement at least once (reconcile with the
+  traceability section). Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Test Levels and Classes}
+\subsection{General Test Conditions}
+\subsection{Planned Qualification Tests}
+\begin{longtable}{|p{0.9in}|p{1.7in}|p{1.6in}|p{1.2in}|}
+  \hline
+  \textbf{Test ID} & \textbf{Test Name / Objective} &
+  \textbf{SRS Requirements Covered} & \textbf{Method / Class}\\\hline\endhead
+  [QT-01] & [initialization and modes] & [SRS-0010--SRS-0040] &
+    [Test; nominal]\\\hline
+  [QT-02] & [erroneous input handling] & [SRS-0050, SRS-0110] &
+    [Test; erroneous input]\\\hline
+  [QT-03] & [capacity and timing] & [SRS-0200--SRS-0230] &
+    [Test; capacity/timing]\\\hline
+\end{longtable}
+
+\section{Test Schedules}
+\begin{guidance}
+  Schedule each test activity from dry run through formal run and retest
+  windows; keep consistent with the SDP builds plan and the IMS. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{1.6in}|p{1.1in}|p{1.1in}|p{0.9in}|}
+  \hline
+  \textbf{Test ID} & \textbf{Activity} & \textbf{Start} & \textbf{Finish} &
+  \textbf{Site}\\\hline\endhead
+  [QT-01] & [dry run] & [date] & [date] & [site]\\\hline
+  [QT-01] & [formal run] & [date] & [date] & [site]\\\hline
+\end{longtable}
+
+\section{Requirements Traceability}
+\begin{guidance}
+  Two-way trace: each test to the SRS/IRS requirements it addresses, and each
+  requirement to the test(s) covering it. If the program maintains a VCRM,
+  reference it as the authoritative map instead of duplicating it here.
+  Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-IPSC-81438 as tailored in the CDRL.
+  \item[$\square$] Every SRS/IRS requirement is covered by at least one planned test.
+  \item[$\square$] Every planned test has (or is scheduled to have) an STD description.
+  \item[$\square$] Test environment items are configuration-managed with versions stated.
+  \item[$\square$] Schedule consistent with SDP builds plan and the IMS.
+  \item[$\square$] Traceability reconciled with the VCRM (if maintained separately).
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81438, \emph{Software Test Plan (STP)}.
+  \item DI-IPSC-81427, \emph{Software Development Plan (SDP)}.
+  \item [Software Requirements Specification(s), version, date].
+\end{referencelist}
+\end{document}

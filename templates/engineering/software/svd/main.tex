@@ -1,0 +1,149 @@
+%% TEMPLATE: Software Version Description (SVD)
+%% SOURCE: DI-IPSC-81442 (Software Version Description), ASSIST database. Verified 2026-08-14.
+%% DID: DI-IPSC-81442
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Software Version Description}
+\DocShortName{[ACR]-SVD}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Developer Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Software Lead]}{Software Development Lead}{[Developer Organization]}
+\AddSignature{[Configuration Manager]}{Configuration Manager}{[Organization]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SVD}{Software Version Description}
+  \acro{CSCI}{Computer Software Configuration Item}
+  \acro{PR}{Problem Report}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-IPSC-81442. Verify required content against the
+  DID as tailored in the CDRL. The SVD identifies and describes exactly one
+  released software version --- the recipient must be able to inventory,
+  install, and regenerate the release from this document alone.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the exact version released (CSCI name, version/build identifier,
+  release date), the system it belongs to, and the purpose of this document.
+  Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Identification}
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Version Description}
+\subsection{Inventory of Materials Released}
+\begin{guidance}
+  Every physical and electronic item in the release: media/files, checksums,
+  and handling instructions (marking, duplication, license restrictions).
+  A recipient checks this table item-by-item on receipt. Verify against the
+  DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{0.9in}|p{1.5in}|p{1.4in}|}
+  \hline
+  \textbf{Item (File / Media)} & \textbf{Version} &
+  \textbf{Checksum (SHA-256)} & \textbf{Handling / Restrictions}\\\hline\endhead
+  [csci\_build.img] & [n.n.n] & [hash] & [CUI; no further dissemination]\\\hline
+  [install\_guide.pdf] & [n.n] & [hash] & [none]\\\hline
+  [sbom.spdx.json] & [n.n.n] & [hash] & [none]\\\hline
+\end{longtable}
+\subsection{Inventory of Software Contents}
+\begin{guidance}
+  Computer files that make up the version itself (source, executables, data,
+  build scripts), sufficient to regenerate the build. Reference the CM
+  baseline/tag rather than duplicating long listings. Verify against the DID
+  as tailored in the CDRL.
+\end{guidance}
+\subsection{Changes Installed}
+\begin{guidance}
+  All changes since the previous version: problem reports resolved and
+  enhancements installed, with the affected requirements or components.
+  Applies to second and later versions. Verify against the DID as tailored
+  in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{2.4in}|p{1.0in}|p{1.2in}|}
+  \hline
+  \textbf{Change / PR} & \textbf{Description} & \textbf{Type} &
+  \textbf{Affected Items}\\\hline\endhead
+  [PR-014] & [mode transition table corrected] & [defect fix] &
+    [SRS-0030; mode\_mgr]\\\hline
+  [ECP-007] & [new operator display page] & [enhancement] & [ui\_svc]\\\hline
+\end{longtable}
+\subsection{Adaptation Data}
+\begin{guidance}
+  Site-unique data in this version (configuration files, parameters, mission
+  data) and instructions for adapting to each site. State explicitly if none.
+  Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{2.2in}|p{1.8in}|}
+  \hline
+  \textbf{Adaptation Item} & \textbf{Purpose / Values} &
+  \textbf{Applicable Site(s)}\\\hline\endhead
+  [site\_config.yaml] & [antenna coordinates, channel plan] & [Site A]\\\hline
+\end{longtable}
+\subsection{Related Documents}
+\subsection{Installation Instructions}
+\begin{guidance}
+  Step-by-step installation and checkout, including procedures to verify a
+  successful install and to roll back to the prior version. Verify against
+  the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Possible Problems and Known Errors}
+\begin{guidance}
+  All known problems open in this version, with operational workarounds.
+  ``None'' claims are checked against the PR database. Verify against the
+  DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{2.2in}|p{0.9in}|p{1.4in}|}
+  \hline
+  \textbf{PR No.} & \textbf{Known Problem} & \textbf{Severity} &
+  \textbf{Workaround}\\\hline\endhead
+  [PR-021] & [display refresh lag above 500 tracks] & [3] &
+    [filter track display]\\\hline
+\end{longtable}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-IPSC-81442 as tailored in the CDRL.
+  \item[$\square$] Inventory matches the delivered media/files exactly, with checksums.
+  \item[$\square$] Version identifiers match CM baseline tags.
+  \item[$\square$] Changes-installed table reconciled with the PR/ECP databases.
+  \item[$\square$] Known-problems table reconciled with open PRs for this build.
+  \item[$\square$] Installation instructions include verification and rollback.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81442, \emph{Software Version Description (SVD)}.
+  \item [Software Development Plan and CM Plan, version, date].
+  \item [Software product baseline / build record for this version].
+\end{referencelist}
+\end{document}

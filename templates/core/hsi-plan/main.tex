@@ -1,0 +1,157 @@
+%% TEMPLATE: Human Systems Integration (HSI) Plan
+%% SOURCE: DoW HSI Guidebook, May 2022; DoWI 5000.95, Human Systems Integration in Defense Acquisition. Verified 2026-08-14.
+%% DID: n/a (program plan; some components levy DI-HFAC DIDs on contractor HSI products)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Human Systems Integration Plan}
+\DocShortName{[ACR]-HSIP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[HSI Lead]}{HSI Lead / Practitioner}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{FP\&S}{Force Protection and Survivability}
+  \acro{HFE}{Human Factors Engineering}
+  \acro{SOH}{Safety and Occupational Health}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the DoW HSI Guidebook (May 2022) and DoWI 5000.95. The
+  HSI Plan is the PM's tool for integrating human considerations into systems
+  engineering; it should be coordinated with the SEP (many programs publish it
+  as a SEP annex). Reviewers look for domain trade-offs, not seven stovepiped
+  essays.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose of the plan, the system and its operational users, relationship to
+  the SEP/TEMP/LCSP, and the HSI goal: optimize total system performance and
+  minimize total ownership cost by addressing the human as part of the system.
+\end{guidance}
+\subsection{System Description and Target Audience}
+[System summary and the target audience description: who operates, maintains,
+and supports the system, with aptitude/skill baseline.]
+\subsection{HSI Strategy and Integration with Systems Engineering}
+[How HSI requirements enter the technical baseline, reviews at which HSI is
+assessed (SRR, PDR, CDR, TRR), and how domain trade-offs are adjudicated.]
+
+\section{HSI Organization, Roles, and Resources}
+\begin{guidance}
+  Identify the HSI lead, domain practitioners, working-group structure, and
+  funding. Reviewers look for a named HSI lead with access to the chief
+  engineer and for HSI tasks resourced in the IMS, not unfunded intentions.
+\end{guidance}
+[Organization, membership, meeting battle rhythm, and resources.]
+
+\section{HSI Domains}
+\begin{guidance}
+  Address each domain below: requirements and constraints, analyses planned or
+  completed, issues and risks, and linkage to design decisions. Mark a domain
+  ``no significant issues'' only with supporting analysis. Document trade-offs
+  that cross domains (e.g., reduced manpower increasing training burden).
+\end{guidance}
+\subsection{Manpower}
+[Required numbers of personnel (operators, maintainers, support) versus wartime
+and peacetime authorizations; manpower drivers and constraints.]
+\subsection{Personnel}
+[Cognitive and physical aptitudes, skills, and experience required; recruitment
+and retention implications; target-audience gaps.]
+\subsection{Training}
+[Training concept and pipeline, new-equipment training, training devices and
+simulators, and how training analyses feed the LCSP.]
+\subsection{Human Factors Engineering}
+[Human-machine interface design standards (e.g., MIL-STD-1472), anthropometric
+accommodation, workload and usability analyses, mockups and user assessments.]
+\subsection{Safety and Occupational Health}
+[System safety integration (MIL-STD-882E), health hazard assessment, noise,
+vibration, toxicity exposure; coordination with the PESHE.]
+\subsection{Force Protection and Survivability}
+[Protection of the human operator: egress, CBRN protection, ballistic
+protection, fratricide prevention, and crash/impact survivability.]
+\subsection{Habitability}
+[Living and working environment: berthing, sanitation, ventilation, lighting,
+and personnel-support services affecting performance and retention.]
+
+\section{HSI Requirements and Criteria Traceability}
+\begin{guidance}
+  Trace HSI-related requirements (including any HSI-relevant KPP/KSA such as
+  System Training or Force Protection) from the capability document into the
+  system specification and verification plan.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.4in}|p{1.5in}|p{1.3in}|}
+  \hline
+  \textbf{HSI Requirement} & \textbf{Source} &
+  \textbf{Spec Reference} & \textbf{Verification}\\\hline\endhead
+  [requirement] & [CDD/CPD/std] & [spec para] & [method/event]\\\hline
+\end{longtable}
+
+\section{HSI Issue and Risk Tracking}
+\begin{guidance}
+  Maintain a live register of HSI issues and risks by domain, with owners and
+  closure criteria; summarize the current register here. Reviewers look for
+  issues actually being burned down between reviews, and for high-driver items
+  reflected in the program RIO register.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.0in}|p{1.7in}|p{0.9in}|p{0.8in}|p{0.7in}|}
+  \hline
+  \textbf{ID} & \textbf{Domain} & \textbf{Issue / Risk} &
+  \textbf{Mitigation} & \textbf{Owner} & \textbf{Status}\\\hline\endhead
+  [HSI-001] & [HFE] & [description] & [action] & [name] & [open]\\\hline
+  [HSI-002] & [Manpower] & [description] & [action] & [name] & [open]\\\hline
+\end{longtable}
+
+\section{HSI in Test and Evaluation}
+\begin{guidance}
+  Identify HSI measures in the TEMP, human-in-the-loop test events, and how
+  usability/workload findings feed corrective action. Cite the TEMP sections
+  rather than duplicating them.
+\end{guidance}
+[HSI test measures, events, and data feedback loop.]
+
+\section{Plan Maintenance}
+[Update triggers (milestones, design reviews, requirement changes) and
+configuration control of this plan.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] All seven HSI domains addressed with analysis or documented rationale for ``no significant issues.''
+  \item[$\square$] Named HSI lead and resourced tasks appear in the IMS.
+  \item[$\square$] Cross-domain trade-offs documented (manpower/training/HFE interactions).
+  \item[$\square$] HSI requirements traced to the system specification and verification events.
+  \item[$\square$] Issue tracker current; high drivers mirrored in the program risk register.
+  \item[$\square$] Consistency check against SEP, TEMP, LCSP, and PESHE completed.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.95, \emph{Human Systems Integration in Defense Acquisition}.
+  \item DoW \emph{Human Systems Integration Guidebook}, May 2022.
+  \item MIL-STD-1472, \emph{Human Engineering}; MIL-STD-882E, \emph{System Safety}.
+\end{referencelist}
+\end{document}

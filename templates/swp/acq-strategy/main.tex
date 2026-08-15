@@ -1,0 +1,138 @@
+%% TEMPLATE: Software Acquisition Strategy — Software Acquisition Pathway
+%% SOURCE: DoWI 5000.87, Operation of the Software Acquisition Pathway, 2 Oct 2020. Verified 2026-08-14.
+%% DID: n/a (pathway artifact; no DID)
+\documentclass[swp]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Software Acquisition Strategy}
+\DocShortName{[ACR]-SAS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Decision Authority]}{Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MVP}{Minimum Viable Product}
+  \acro{MVCR}{Minimum Viable Capability Release}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  DoWI 5000.87 requires a tailored acquisition strategy approved by the
+  decision authority before the execution phase. Keep it lean --- this is a
+  strategy, not a compiled plan. It must show how the program will deliver an
+  MVCR within one year of the first obligation of funds for development and
+  sustain a continuing release cadence thereafter.
+\end{guidance}
+
+\section{Program Overview}
+\begin{guidance}
+  Summarize the capability need (cite the CNS), the pathway path chosen
+  (applications or embedded), and the current phase (planning or execution).
+\end{guidance}
+[Summarize the need, path (applications/embedded), and phase.]
+
+\section{MVP and MVCR Definition}
+\begin{guidance}
+  Define the Minimum Viable Product used to learn from users, and the Minimum
+  Viable Capability Release that delivers warfighter/end-user value in an
+  operational environment. State scope, target users, and acceptance basis for
+  each, and how they trace to CNS priorities.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.5in}|p{1.2in}|p{1.1in}|}
+  \hline
+  \textbf{Item} & \textbf{Scope (capabilities included)} & \textbf{Users} &
+  \textbf{Target Date}\\\hline\endhead
+  [MVP] & [scope] & [users] & [date]\\\hline
+  [MVCR] & [scope] & [users] & [date]\\\hline
+\end{longtable}
+
+\section{Architecture Approach}
+\begin{guidance}
+  Describe the modular open systems approach: architecture style, API and
+  data strategy, hosting environment (cloud/on-prem/embedded target), reuse
+  of enterprise services, and how the architecture enables independent,
+  frequent releases.
+\end{guidance}
+[Describe architecture style, APIs/data, hosting, enterprise services, MOSA.]
+
+\section{DevSecOps Approach}
+\begin{guidance}
+  Describe the software factory / pipeline: environments, CI/CD stages,
+  automated test and security gates (SAST/DAST, SBOM), authorization approach
+  (e.g., continuous ATO), and path to production. Reviewers look for security
+  and test automation built into the pipeline, not bolted on.
+\end{guidance}
+[Describe pipeline stages, environments, security gates, and authorization.]
+
+\section{Contracting Approach}
+\begin{guidance}
+  Summarize contract types and vehicles, how contracts incentivize iterative
+  delivery (e.g., modular contracting, evaluation of software factory
+  maturity), data rights strategy, and government/contractor team composition.
+\end{guidance}
+[Summarize vehicles, contract types, incentives, and data rights.]
+
+\section{Release Cadence Commitments}
+\begin{guidance}
+  State the cadence commitments: MVCR delivered within one year of the first
+  obligation of funds for development, and new capability released to users
+  at least annually thereafter (target a faster internal iteration cadence).
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[MVCR no later than one year after first obligation of development funds: date]
+  \item {}[Capability releases to users at least annually; target cadence: [n] weeks]
+  \item {}[Internal iteration length: [n] weeks]
+\end{itemize}
+
+\section{Metrics}
+\begin{guidance}
+  Identify the metrics baseline used to manage the program and inform value
+  assessments: e.g., deployment frequency, lead time, change failure rate,
+  time to restore, user satisfaction, and cost per release. State collection
+  method and reporting cadence.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.6in}|p{1.3in}|p{0.9in}|}
+  \hline
+  \textbf{Metric} & \textbf{Definition / Source} & \textbf{Target} &
+  \textbf{Cadence}\\\hline\endhead
+  [metric] & [definition, tool] & [target] & [cadence]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] MVP and MVCR scoped, dated, and traceable to CNS priorities.
+  \item[$\square$] MVCR date within one year of first obligation of development funds.
+  \item[$\square$] Pipeline description includes automated test and security gates.
+  \item[$\square$] Contracting approach supports iterative delivery and data rights.
+  \item[$\square$] Metrics have definitions, sources, and reporting cadence.
+  \item[$\square$] Decision authority approval signature obtained.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway},
+    2 October 2020.
+  \item DoW CIO, \emph{DoW Enterprise DevSecOps Fundamentals}.
+  \item USD(A\&S), \emph{Software Acquisition Pathway Guidance} (AAF website).
+\end{referencelist}
+\end{document}

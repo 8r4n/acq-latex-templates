@@ -1,0 +1,153 @@
+%% TEMPLATE: Programmatic Environment, Safety, and Occupational Health Evaluation (PESHE)
+%% SOURCE: DoWI 5000.88, Engineering of Defense Systems; MIL-STD-882E. Verified 2026-08-14.
+%% DID: n/a (regulatory program document; NEPA schedule statutory for MDAPs)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Programmatic Environment, Safety, and Occupational Health Evaluation}
+\DocShortName{[ACR]-PESHE}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[ESOH Lead]}{ESOH / System Safety Lead}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{EA}{Environmental Assessment}
+  \acro{EIS}{Environmental Impact Statement}
+  \acro{ESOH}{Environment, Safety, and Occupational Health}
+  \acro{HAZMAT}{Hazardous Materials}
+  \acro{NEPA}{National Environmental Policy Act}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template supports the PESHE required by DoWI 5000.88. The PESHE is the
+  PM's evaluation of how ESOH risks are managed through the MIL-STD-882E
+  process --- it summarizes and points to the living hazard tracking system, it
+  does not replace it. Reviewers look for current risk acceptance at the
+  correct authority level and a NEPA/EO 12114 schedule that actually covers
+  planned program actions.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, system description, and the ESOH management strategy: how
+  MIL-STD-882E is applied, where hazard data lives (hazard tracking system),
+  and how ESOH integrates with systems engineering, the SEP, and the HSI Plan.
+\end{guidance}
+\subsection{System Description}
+[Brief system and lifecycle-use summary relevant to ESOH.]
+\subsection{ESOH Organization and Responsibilities}
+[ESOH/system safety lead, integrated product team, and interfaces to user and
+installation environmental offices.]
+
+\section{ESOH Risk Management}
+\begin{guidance}
+  Describe the hazard analysis process (types of analyses performed, data
+  sources) and the risk acceptance chain per MIL-STD-882E: high risks accepted
+  by the CAE, serious by the PEO, medium/low at PM level, each with user
+  representative concurrence. Summarize the current hazard register below;
+  full records remain in the hazard tracking system.
+\end{guidance}
+\subsection{Hazard Analysis Approach}
+[Analyses performed: preliminary hazard analysis, subsystem/system hazard
+analyses, health hazard assessment, O\&SHA; tracking system used.]
+\subsection{Current ESOH Risk Summary}
+\begin{longtable}{|p{0.5in}|p{1.7in}|p{0.9in}|p{1.1in}|p{1.2in}|}
+  \hline
+  \textbf{ID} & \textbf{Hazard} & \textbf{Risk Level} &
+  \textbf{Acceptance Authority} & \textbf{Status / Mitigation}\\\hline\endhead
+  [H-001] & [hazard description] & \riskH{[High]} & [CAE] & [open --- mitigation]\\\hline
+  [H-002] & [hazard description] & \riskS{[Serious]} & [PEO] & [accepted date]\\\hline
+  [H-003] & [hazard description] & \riskM{[Medium]} & [PM] & [accepted date]\\\hline
+  [H-004] & [hazard description] & \riskL{[Low]} & [PM] & [accepted date]\\\hline
+\end{longtable}
+\begin{guidance}[Reviewer looks for]
+  Every high/serious risk formally accepted (or on a dated path to acceptance)
+  before the next milestone or fielding decision, with user-representative
+  concurrence documented.
+\end{guidance}
+
+\section{NEPA and EO 12114 Compliance}
+\begin{guidance}
+  List every program action that may trigger NEPA (testing, basing, fielding,
+  demilitarization) or EO 12114 (actions abroad/global commons), the analysis
+  type, proponent, and start/completion dates. For MDAPs this schedule is a
+  statutory PESHE element. Dates must precede the actions they cover.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.0in}|p{1.0in}|p{0.9in}|p{1.1in}|}
+  \hline
+  \textbf{Proposed Action} & \textbf{Analysis Type} &
+  \textbf{Proponent} & \textbf{Start} & \textbf{Completion}\\\hline\endhead
+  [DT at Range X] & [CATEX/EA/EIS] & [office] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [Fielding at Site Y] & [EA] & [office] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [OCONUS testing] & [EO 12114 review] & [office] & [Mon YYYY] & [Mon YYYY]\\\hline
+\end{longtable}
+
+\section{Hazardous Materials Management}
+\begin{guidance}
+  Describe the HAZMAT management approach: identification and minimization in
+  design, the tracked-materials list (including ozone-depleting substances and
+  emerging contaminants such as PFAS), demilitarization and disposal
+  considerations, and contract language flowing HAZMAT reporting to the
+  contractor.
+\end{guidance}
+\subsection{HAZMAT Minimization and Tracking}
+[Process for evaluating alternatives, approval of HAZMAT use, and the
+authoritative HAZMAT list location.]
+\subsection{Demilitarization and Disposal}
+[End-of-life ESOH considerations and responsible organizations.]
+
+\section{Safety Releases and Certifications}
+[Safety releases required before developmental/operational testing with
+personnel, plus ESOH-related certifications (airworthiness, explosives safety,
+laser safety) and their status.]
+
+\section{ESOH in Contracts and Test}
+[SOW/CDRL items levying ESOH requirements on contractors; ESOH data collection
+during T\&E and mishap reporting interfaces.]
+
+\section{PESHE Maintenance}
+[Update triggers (milestones, design changes, new hazards, NEPA outcomes) and
+document ownership.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Risk summary matches the hazard tracking system as of the document date.
+  \item[$\square$] High and serious risks show acceptance authority at CAE/PEO level with user concurrence.
+  \item[$\square$] NEPA/EO 12114 schedule covers all planned test, basing, and fielding actions with dates preceding the actions.
+  \item[$\square$] HAZMAT list current; PFAS/ODS items explicitly dispositioned.
+  \item[$\square$] Safety releases identified for every test event involving personnel.
+  \item[$\square$] Consistency check against SEP, TEMP, LCSP, and HSI Plan completed.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item MIL-STD-882E, \emph{Department of War Standard Practice: System Safety}.
+  \item 42 U.S.C.\ \S 4321 et seq.\ (NEPA); Executive Order 12114,
+    \emph{Environmental Effects Abroad of Major Federal Actions}.
+\end{referencelist}
+\end{document}

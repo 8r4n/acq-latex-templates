@@ -1,0 +1,135 @@
+%% TEMPLATE: Performance Work Statement (PWS)
+%% SOURCE: FAR Subpart 37.6 (Performance-Based Acquisition); MIL-HDBK-245E PWS conventions. Verified 2026-08-14.
+%% DID: n/a (solicitation/contract document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Performance Work Statement}
+\DocShortName{[ACR]-PWS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{A}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AQL}{Acceptable Quality Level}
+  \acro{PWS}{Performance Work Statement}
+  \acro{QASP}{Quality Assurance Surveillance Plan}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  A PWS states required \emph{results} in measurable terms, not how to do the
+  work (FAR 37.602). Every performance objective needs a measurable standard,
+  an acceptable quality level, and a surveillance method that appears in the
+  companion QASP (\texttt{templates/contracting/qasp}). Your contracting
+  officer owns the final format and how the PWS integrates with the contract
+  schedule.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Background}
+[Brief description of the mission and why the services are required.]
+\subsection{Scope}
+[Bound the services: functions covered, locations, period of performance,
+and what is excluded.]
+\subsection{Applicable Documents}
+[Only documents that constrain performance, with revision and date.]
+
+\section{General Requirements}
+\subsection{Hours of Operation and Place of Performance}
+\subsection{Government-Furnished Property, Facilities, and Services}
+\subsection{Contractor-Furnished Items}
+\subsection{Security, Safety, and Cybersecurity Requirements}
+\begin{guidance}
+  State constraints as conditions of performance. Resist converting them into
+  how-to instructions --- if a paragraph tells the contractor \emph{how},
+  rewrite it as an outcome or delete it.
+\end{guidance}
+
+\section{Performance Requirements}
+\begin{guidance}
+  One numbered task per objective, in ``shall'' form describing the outcome.
+  The summary matrix below is the contractual heart of the PWS: each row pairs
+  an objective with its standard, AQL, and the surveillance method the QASP
+  will implement. Rows here and in the QASP surveillance matrix must match
+  one-for-one.
+\end{guidance}
+\subsection{[Service Task 1]}
+The contractor shall [outcome-oriented task statement].
+\subsection{[Service Task 2]}
+The contractor shall [outcome-oriented task statement].
+\subsection{Performance Requirements Summary}
+\begin{longtable}{|p{1.25in}|p{1.35in}|p{0.7in}|p{1.15in}|p{1.0in}|}
+  \hline
+  \textbf{Performance Objective (PWS ref)} & \textbf{Performance Standard} &
+  \textbf{AQL} & \textbf{Surveillance Method (per QASP)} &
+  \textbf{Incentive / Remedy}\\\hline\endhead
+  [3.1 objective] & [measurable standard, e.g., resolved within X hours] &
+  [e.g., 95\%] & [100\% inspection / random sampling / periodic inspection /
+  customer feedback] & [e.g., payment deduction per QASP]\\\hline
+  [3.2 objective] & [standard] & [AQL] & [method] & [incentive / remedy]\\\hline
+  [3.x objective] & [standard] & [AQL] & [method] & [incentive / remedy]\\\hline
+\end{longtable}
+
+\section{Deliverables and Reporting}
+\begin{guidance}
+  Reports and data required of the contractor, each tied to the task that
+  generates it. On DoW contracts, order recurring data via the CDRL where your
+  contracting officer directs.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.0in}|p{1.4in}|p{1.6in}|}
+  \hline
+  \textbf{Deliverable} & \textbf{PWS Ref} & \textbf{Frequency / Due} &
+  \textbf{Submit To}\\\hline\endhead
+  [monthly status report] & [3.x] & [monthly, 10th workday] & [COR]\\\hline
+\end{longtable}
+
+\section{Quality Assurance}
+The Government will evaluate contractor performance under the Quality
+Assurance Surveillance Plan (QASP). The QASP is a Government-owned document
+maintained by the [COR/contracting officer]; surveillance methods are
+summarized in the Performance Requirements Summary above.
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every requirement is outcome-based and measurable; no
+    how-to direction remains.
+  \item[$\square$] Every objective has a standard, an AQL, and a surveillance
+    method.
+  \item[$\square$] Performance Requirements Summary rows match the QASP
+    surveillance matrix one-for-one.
+  \item[$\square$] Deliverables trace to generating tasks (and to CDRLs where
+    used).
+  \item[$\square$] Constraints (security, safety, GFP) are current and
+    coordinated.
+  \item[$\square$] Contracting officer has approved format and incentive
+    structure.
+\end{itemize}
+
+\begin{referencelist}
+  \item FAR Subpart 37.6, \emph{Performance-Based Acquisition}.
+  \item MIL-HDBK-245E, \emph{Preparation of Statement of Work (SOW)}.
+  \item DoW, \emph{Guidebook for the Acquisition of Services}.
+\end{referencelist}
+\end{document}

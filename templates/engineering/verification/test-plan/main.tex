@@ -1,0 +1,153 @@
+%% TEMPLATE: Test Plan
+%% SOURCE: DI-NDTI-80808 (Plan, Test), ASSIST database; DoWI 5000.89. Verified 2026-08-14.
+%% DID: DI-NDTI-80808
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Test Plan}
+\DocShortName{[ACR]-TP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Test Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Test Director]}{Test Director}{[Test Organization]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{UUT}{Unit Under Test}
+  \acro{TRR}{Test Readiness Review}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-NDTI-80808. The DID is almost always tailored ---
+  verify the required content and section order against the DID as tailored
+  in the CDRL before submission, and mark inapplicable sections ``Not
+  applicable'' with rationale rather than deleting them.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the test program, the item(s) to be tested, the purpose of the
+  testing, and the relationship of this plan to the TEMP, VCRM, and any
+  higher-level test strategy. Verify required identification content against
+  the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Identification}
+\subsection{Purpose and Objectives Summary}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+\begin{guidance}
+  List every document invoked in this plan by number, title, revision, and
+  date. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Test Items}
+\begin{guidance}
+  Describe each configuration item, article, or software build under test,
+  including part/serial numbers, configuration baseline, and differences from
+  the production configuration. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.1in}|p{1.7in}|p{1.3in}|p{1.4in}|}
+  \hline
+  \textbf{Test Item} & \textbf{Configuration / Build} &
+  \textbf{Part/Serial No.} & \textbf{Delta from Production}\\\hline\endhead
+  [UUT-1] & [baseline id] & [S/N] & [differences]\\\hline
+\end{longtable}
+
+\section{Test Approach}
+\begin{guidance}
+  For each test objective: the requirement(s) verified (cite VCRM rows), the
+  method, entry and exit criteria, success criteria, and the data required.
+  One subsection per objective. Verify objective coverage against the DID as
+  tailored in the CDRL and the VCRM.
+\end{guidance}
+\subsection{Objective 1: [title]}
+\textbf{Requirements verified:} [IDs]. \textbf{Method:} [I/A/D/T].
+\textbf{Success criteria:} [criteria]. \textbf{Data required:} [data].
+\subsection{Objective 2: [title]}
+\textbf{Requirements verified:} [IDs]. \textbf{Method:} [I/A/D/T].
+\textbf{Success criteria:} [criteria]. \textbf{Data required:} [data].
+
+\section{Resources, Facilities, and Equipment}
+\begin{guidance}
+  Identify test facilities and ranges, support equipment, instrumentation
+  (with calibration requirements), personnel by role and quantity, and any
+  long-lead resources. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.9in}|p{1.0in}|p{1.2in}|}
+  \hline
+  \textbf{Resource} & \textbf{Description / Use} & \textbf{Quantity} &
+  \textbf{Source / Status}\\\hline\endhead
+  [facility] & [use] & [qty] & [confirmed / requested]\\\hline
+  [instrumentation] & [measurement, accuracy] & [qty] & [cal due date]\\\hline
+\end{longtable}
+
+\section{Safety}
+\begin{guidance}
+  Summarize test hazards, controls, and residual risk acceptance; reference
+  the safety release / SSWG concurrence and any range safety approvals
+  required before test start. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Schedule}
+\begin{guidance}
+  Show major test events from TRR through report delivery, with entry
+  criteria for each. Keep dates consistent with the IMS. Verify against the
+  DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.1in}|p{1.1in}|p{1.8in}|}
+  \hline
+  \textbf{Event} & \textbf{Start} & \textbf{Finish} &
+  \textbf{Entry Criteria}\\\hline\endhead
+  [Test Readiness Review] & [date] & [date] & [procedures approved]\\\hline
+  [Test execution] & [date] & [date] & [TRR complete, safety release]\\\hline
+  [Test report delivered] & [date] & [date] & [data reduction complete]\\\hline
+\end{longtable}
+
+\section{Data Management and Reporting}
+\begin{guidance}
+  State how test data are recorded, reduced, protected, and retained, and the
+  reports produced (quick-look, final). Verify against the DID as tailored in
+  the CDRL.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-NDTI-80808 as tailored in the CDRL.
+  \item[$\square$] Every objective traces to VCRM requirement rows.
+  \item[$\square$] Success and entry/exit criteria are quantitative where possible.
+  \item[$\square$] Resources confirmed or shown with request status and need date.
+  \item[$\square$] Safety release path identified and scheduled before test start.
+  \item[$\square$] Schedule consistent with the current IMS and TEMP.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-NDTI-80808, \emph{Plan, Test}.
+  \item DoWI 5000.89, \emph{Test and Evaluation}.
+  \item [Program TEMP, version, date].
+  \item [Governing specification and VCRM, version, date].
+\end{referencelist}
+\end{document}

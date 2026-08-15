@@ -1,0 +1,162 @@
+%% TEMPLATE: Cooperative Vulnerability Identification (CVI) Test Plan and Report Shell
+%% SOURCE: DoW Cyber DT&E Guidebook v3.1; DoWM 5000.103. Verified 2026-08-14.
+%% DID: n/a (cyber T&E working product)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Cooperative Vulnerability Identification Test Plan and Report}
+\DocShortName{[ACR]-CVI}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Cyber DT\&E team / Chief Developmental Tester]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Vulnerability data is normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[CVI Team Lead]}{CVI Team Lead}{[Office]}
+\AddSignature{[CDT]}{Chief Developmental Tester}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ACD}{Adversarial Cybersecurity DT\&E}
+  \acro{CVI}{Cooperative Vulnerability Identification}
+  \acro{CTT}{Cyber Table Top}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  CVI is a cooperative, overt activity: the test team works with the program
+  and developers, with full system knowledge, to find and characterize
+  vulnerabilities so they can be fixed before adversarial (ACD) testing.
+  Part~I is the plan (complete before the event); Part~II is the report shell
+  (complete after). Scope should trace to the TEMP cyber annex attack surface
+  and CTT follow-on items.
+\end{guidance}
+
+\part{Test Plan}
+
+\section{Purpose and Objectives}
+\begin{guidance}
+  State the CVI event's objectives: which attack surface elements and CTT
+  items are examined, what characterization is needed (exploitability, access
+  required, mission relevance), and which decision the results support (e.g.,
+  ACD readiness, design review).
+\end{guidance}
+
+\section{Scope and Boundary}
+\begin{guidance}
+  Define exactly what is in and out: system configuration and software
+  baseline under test, enclaves/subsystems, interfaces, and supporting
+  infrastructure. Distinguish the test boundary from the RMF authorization
+  boundary where they differ. List exclusions with rationale.
+\end{guidance}
+\subsection{Configuration Under Test}
+\subsection{In-Scope and Excluded Elements}
+
+\section{Test Environment}
+\begin{guidance}
+  Describe the environment (lab, testbed, cyber range, or fielded article),
+  its fidelity to the operational configuration, instrumentation and data
+  capture, connectivity restrictions, and restoration plan. Note any approvals
+  required to operate tools in the environment (e.g., range authorization,
+  IATT for connected testing).
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{4.1in}|}
+  \hline
+  \textbf{Element} & \textbf{Description}\\\hline\endhead
+  Environment & [lab / range / testbed; location]\\\hline
+  Fidelity deltas & [differences from operational configuration]\\\hline
+  Instrumentation & [data capture, logging]\\\hline
+  Tools & [assessment tool list; approval status]\\\hline
+  Restoration & [re-image / rollback plan]\\\hline
+\end{longtable}
+
+\section{Methodology and Schedule}
+\begin{guidance}
+  Cooperative methods by objective: architecture review, configuration
+  analysis, scanning, and hands-on exploration with developer support. Include
+  the event schedule, halt criteria, and daily deconfliction with the program.
+\end{guidance}
+
+\section{Team, Roles, and Data Handling}
+\begin{guidance}
+  Team composition and clearances, program/developer support required, and
+  handling of vulnerability data (markings, storage, who may see raw findings
+  before adjudication).
+\end{guidance}
+
+\part{Test Report}
+
+\section{Execution Summary}
+\begin{guidance}
+  What was actually tested vs.\ planned, environment deviations, and test
+  hours/coverage achieved. Note objectives not met and why.
+\end{guidance}
+
+\section{Vulnerability Findings}
+\begin{guidance}
+  One row per finding. Severity may use CVSS or program-defined levels ---
+  state the scale. ``Mission relevance'' links the finding to threads from the
+  CTT or the evaluation framework; findings with mission effect are ACD
+  candidates if unremediated.
+\end{guidance}
+\begin{longtable}{|p{0.6in}|p{1.7in}|p{0.7in}|p{1.2in}|p{1.3in}|}
+  \hline
+  \textbf{ID} & \textbf{Vulnerability / Conditions} & \textbf{Severity} &
+  \textbf{Access Required} & \textbf{Mission Relevance}\\\hline\endhead
+  CVI-001 & [vulnerability, component, how found] & [level] & [local/adjacent/remote; privileges] & [thread / effect]\\\hline
+  CVI-002 & [vulnerability] & [level] & [access] & [relevance]\\\hline
+\end{longtable}
+
+\section{Remediation Tracking}
+\begin{guidance}
+  Every finding gets a disposition: fix (with owner and date), mitigate,
+  accept (by whom), or carry to ACD as a known condition. RMF-relevant
+  findings on authorized systems also feed the POA\&M --- record the
+  cross-reference so eMASS stays reconciled.
+\end{guidance}
+\begin{longtable}{|p{0.6in}|p{1.3in}|p{1.1in}|p{1.2in}|p{1.2in}|}
+  \hline
+  \textbf{ID} & \textbf{Disposition} & \textbf{Owner / Due} &
+  \textbf{Verification Method} & \textbf{POA\&M Ref}\\\hline\endhead
+  CVI-001 & [fix / mitigate / accept / carry to ACD] & [owner, date] & [retest / scan / review] & [ref or n/a]\\\hline
+\end{longtable}
+
+\section{Conclusions and ACD Readiness}
+\begin{guidance}
+  Assess whether the system is ready for adversarial testing: open findings an
+  ACD team would trivially exploit, residual unknowns, and recommended ACD
+  objectives derived from this event.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Plan: scope traces to TEMP cyber annex attack surface and CTT follow-on items.
+  \item[$\square$] Plan: environment fidelity deltas and tool approvals documented.
+  \item[$\square$] Report: every finding has severity, access required, and mission relevance.
+  \item[$\square$] Report: every finding has a disposition, owner, and verification method.
+  \item[$\square$] RMF-relevant findings cross-referenced to POA\&M/eMASS.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW, \emph{Cyber DT\&E Guidebook}, Version 3.1.
+  \item DoWM 5000.103, \emph{Cyberspace Test and Evaluation}.
+  \item DoWI 5000.89, \emph{Test and Evaluation}.
+\end{referencelist}
+\end{document}

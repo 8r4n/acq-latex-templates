@@ -1,0 +1,59 @@
+%% TEMPLATE: Desk card — Contracting Officer / COR
+%% SOURCE: docs/roles/raci.csv (generated data); PLAN-role-guidance.md. Verified 2026-08-14.
+%% DID: n/a
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\author[Role desk card]{DoW Acquisition Template Library}
+\date[2026-08-14]{2026-08-14}
+
+\begin{document}
+
+\begin{frame}{Contracting Officer / COR --- document quick reference}
+  \quadchart
+    {You own}{%
+      \begin{itemize}\tiny
+        \item Acquisition Plan: \texttt{templates/contracting/acq-plan}
+        \item Market Research: \texttt{templates/contracting/market-research}
+        \item RFP Sections L\&M: \texttt{templates/contracting/rfp-lm}
+        \item PWS: \texttt{templates/contracting/pws}
+        \item SOW: \texttt{templates/contracting/sow}
+        \item Source Selection Plan: \texttt{templates/contracting/ssp}
+        \item QASP: \texttt{templates/contracting/qasp}
+        \item +5 more, see raci.md
+      \end{itemize}}
+    {Next due when}{%
+      \begin{itemize}\tiny
+        \item Market research: RFI, Market Research Report
+        \item Pre-solicitation: Acquisition Plan
+        \item Solicitation development: PWS/SOW/SOO, RFP L\&M
+        \item Pre-RFP release: SSP; pre-award: J\&A
+        \item Contract award: QASP; each action: D\&F memo
+      \end{itemize}}
+    {You contribute to}{%
+      \begin{itemize}\tiny
+        \item Acquisition Strategy (PM)
+        \item IP Strategy (PM)
+        \item IGCE (BFM)
+        \item PPP (PPL)
+        \item TDP Option Worksheet (CDM)
+      \end{itemize}}
+    {Top quality checks}{%
+      \begin{itemize}\tiny
+        \item Sections L\&M evaluation factors match the SSP verbatim
+        \item Every PWS/SOW task has a QASP surveillance method
+        \item J\&A authority citation matches the exception facts
+        \item Data rights asserted in the rights matrix before award
+        \item IGCE current and funding confirmed before solicitation
+      \end{itemize}}
+\end{frame}
+
+\begin{frame}{Pointers}
+  \begin{itemize}\scriptsize
+    \item Role guide: \texttt{docs/roles/ko.md}
+    \item Master RACI matrix: \texttt{docs/roles/raci.md}
+    \item Build any template: \texttt{make one T=templates/briefings/desk-cards/ko}
+    \item Guidance boxes in document templates disappear with the \texttt{[final]} class option.
+  \end{itemize}
+\end{frame}
+\end{document}

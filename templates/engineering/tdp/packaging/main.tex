@@ -1,0 +1,133 @@
+%% TEMPLATE: Packaging Data Sheets (MIL-STD-2073 codes)
+%% SOURCE: MIL-STD-31000B, Technical Data Packages; MIL-STD-2073-1, Standard Practice for Military Packaging. Verified 2026-08-14.
+%% DID: DI-PACK-80121 (Special Packaging Instructions); DI-SESS-80776 (packaging data as TDP element)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Packaging Data Sheets}
+\DocShortName{[ACR]-PKG}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Packaging Activity, CAGE {[XXXXX]}]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Name]}{Packaging Specialist}{[Packaging Activity]}
+\AddSignature{[Name]}{Logistics Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ESD}{Electrostatic Discharge}
+  \acro{QUP}{Quantity per Unit Pack}
+  \acro{SPI}{Special Packaging Instruction}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Packaging data is a TDP element: it tells any future buyer how each item is
+  preserved, packed, and marked. MIL-STD-2073-1 expresses military packaging
+  as coded data (method of preservation, cleaning/drying, preservative,
+  wrapping, cushioning, unit container, packing levels). Enter the codes from
+  the current MIL-STD-2073-1 appendices/tables --- do not invent codes --- and
+  write an SPI (Appendix~\ref{app:spi} skeleton) only where coded data cannot
+  describe the pack.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the items covered (by part number), the contract, and whether
+  commercial packaging (ASTM D3951) or military packaging (MIL-STD-2073-1)
+  applies to each. Many contracts mix the two; say which items get which.
+\end{guidance}
+These data sheets cover the items of assembly [D-100001] delivered under
+contract [number]. Items marked ``commercial'' are packaged per ASTM D3951.
+
+\section{Preservation Data (MIL-STD-2073-1 Codes)}
+\begin{guidance}
+  One row per item. Column codes per MIL-STD-2073-1: MOP = method of
+  preservation (e.g., 10 minimum protection, 41 waterproof bag, 51
+  watervaporproof bag with desiccant); CD = cleaning/drying procedure; PM =
+  preservative material; WM = wrap; CS/TH = cushioning material and thickness;
+  UC = unit container. Validate every code against the standard's tables.
+\end{guidance}
+{\small
+\begin{longtable}{|p{1.05in}|p{0.4in}|p{0.4in}|p{0.35in}|p{0.35in}|p{0.35in}|p{0.55in}|p{0.45in}|p{0.85in}|}
+  \hline
+  \textbf{Part No.} & \textbf{QUP} & \textbf{MOP} & \textbf{CD} & \textbf{PM} &
+  \textbf{WM} & \textbf{CS/TH} & \textbf{UC} & \textbf{Remarks}\\\hline\endhead
+  [D-100001] & [001] & [51] & [1] & [00] & [CD] & [BC/B] & [D4] & [desiccant per MIL-D-3464]\\\hline
+  [D-100002-1] & [001] & [41] & [1] & [00] & [XB] & [BB/A] & [D1] & [remarks]\\\hline
+  [VND-4402] & [010] & [41] & [5] & [00] & [JC] & [HA/B] & [E1] & [ESD-protective per MIL-PRF-81705]\\\hline
+  [M83248/1-012] & [025] & [10] & [1] & [00] & [00] & [00] & [AA] & [commercial bag acceptable]\\\hline
+\end{longtable}
+}
+
+\section{Packing Data}
+\begin{guidance}
+  Levels per MIL-STD-2073-1: Level A (most severe distribution environments),
+  Level B (known favorable environments), and minimal/commercial. Give the
+  shipping container code and level applicability per item.
+\end{guidance}
+\begin{longtable}{|p{1.25in}|p{1.05in}|p{1.05in}|p{1.1in}|p{1.05in}|}
+  \hline
+  \textbf{Part No.} & \textbf{Level A Container} & \textbf{Level B Container} &
+  \textbf{Minimal / Comm.} & \textbf{Remarks}\\\hline\endhead
+  [D-100001] & [code] & [code] & [ASTM D3951] & [remarks]\\\hline
+  [D-100002-1] & [code] & [code] & [ASTM D3951] & [remarks]\\\hline
+\end{longtable}
+
+\section{Special Requirements}
+\begin{guidance}
+  ESD-sensitive items (MIL-PRF-81705 barrier, unit-pack ESD marking),
+  hazardous materials (49 CFR / AFMAN 24-204), shelf-life items, and physical
+  security or CUI handling constraints on the pack.
+\end{guidance}
+
+\section{Marking}
+\begin{guidance}
+  Unit pack, intermediate, and exterior container marking per MIL-STD-129
+  (identification, contract data, serial/lot, bar codes/2D symbols); item-level
+  IUID marking is covered by the MIL-STD-130 marking plan, not here.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Special Packaging Instruction Skeleton}\label{app:spi}
+\begin{guidance}
+  Use only where coded data cannot describe the pack. Include: item
+  identification, pack design drawing/figure references, step-by-step
+  preservation and packing procedure, materials list, and container marking.
+\end{guidance}
+SPI [SPI-4001] for [part number]: [procedure steps].
+
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every deliverable item has a preservation row and a packing row (or a documented commercial-packaging decision).
+  \item[$\square$] All codes verified against the current MIL-STD-2073-1 revision tables.
+  \item[$\square$] ESD, hazmat, and shelf-life items flagged with the special requirements applied.
+  \item[$\square$] QUP values consistent with unit-of-issue in provisioning data.
+  \item[$\square$] SPIs exist for every item whose pack cannot be fully coded.
+  \item[$\square$] Marking section consistent with MIL-STD-129 revision cited in the contract.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-2073-1, \emph{Standard Practice for Military Packaging}.
+  \item MIL-STD-129, \emph{Military Marking for Shipment and Storage}.
+  \item ASTM D3951, \emph{Standard Practice for Commercial Packaging}.
+  \item DI-PACK-80121, \emph{Special Packaging Instruction}.
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+\end{referencelist}
+\end{document}

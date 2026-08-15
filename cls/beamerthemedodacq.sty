@@ -1,0 +1,53 @@
+%% beamerthemedodacq.sty — beamer theme for milestone/decision reviews and
+%% technical review decks (LaTeX counterpart to the AAF PPTX IPR template).
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemedodacq}[2026/08/14 v0.1 DoW acquisition review theme]
+\mode<presentation>
+
+\definecolor{dodblue}{RGB}{0,48,99}
+\definecolor{dodgold}{RGB}{173,135,44}
+\definecolor{cuipurple}{RGB}{80,43,124}
+
+\usecolortheme{whale}
+\setbeamercolor{structure}{fg=dodblue}
+\setbeamercolor{frametitle}{bg=dodblue,fg=white}
+\setbeamercolor{title}{fg=dodblue}
+\setbeamercolor{alerted text}{fg=dodgold}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[square]
+
+%% CUI / distribution banner: \DeckMarking{CUI} or \DeckMarking{} for none.
+\def\dodb@marking{}
+\newcommand\DeckMarking[1]{\def\dodb@marking{#1}}
+\newcommand\dodb@banner{\ifx\dodb@marking\@empty\else
+  {\bfseries\color{cuipurple}\dodb@marking}\fi}
+
+\setbeamertemplate{headline}{%
+  \vskip2pt\centering\dodb@banner\vskip2pt}
+\setbeamertemplate{footline}{%
+  \leavevmode\hbox{%
+    \begin{beamercolorbox}[wd=.33\paperwidth,ht=2.4ex,dp=1ex,left]{structure}%
+      \hspace{1em}\tiny\insertshortauthor\ \textbar\ \insertshortdate
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.34\paperwidth,ht=2.4ex,dp=1ex,center]{structure}%
+      \tiny\dodb@banner
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.33\paperwidth,ht=2.4ex,dp=1ex,right]{structure}%
+      \tiny\insertframenumber\ /\ \inserttotalframenumber\hspace{1em}
+    \end{beamercolorbox}}}
+
+%% Quad chart helper: four titled quadrants on one frame.
+\newcommand\quadchart[8]{% {t1}{body1}{t2}{body2}{t3}{body3}{t4}{body4}
+  \begin{columns}[t]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{#1}\footnotesize #2\end{block}
+      \begin{block}{#5}\footnotesize #6\end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{#3}\footnotesize #4\end{block}
+      \begin{block}{#7}\footnotesize #8\end{block}
+    \end{column}
+  \end{columns}}
+
+\mode<all>
+\endinput

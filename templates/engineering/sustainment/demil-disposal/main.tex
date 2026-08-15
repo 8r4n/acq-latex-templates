@@ -1,0 +1,138 @@
+%% TEMPLATE: Demilitarization and Disposal Plan
+%% SOURCE: DoWM 4160.28 (Defense Demilitarization, Vols 1-3) conventions; DoWM 4160.21 (Defense Materiel Disposition); DoWI 4160.28. Verified 2026-08-14.
+%% DID: per CDRL where the plan is contractor-delivered; otherwise a program-office life-cycle document per the LCSP.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Demilitarization and Disposal Plan}
+\DocShortName{[ACR]-DEMIL}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Product Support Manager / Item Manager]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Product Support Manager]}{Product Support Manager}{[Org]}
+\AddSignature{[Demil Coordinator]}{Component Demilitarization Coordinator}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{DEMIL}{Demilitarization}
+  \acro{HAZMAT}{Hazardous Materials}
+  \acro{MLI}{Munitions List Item}
+  \acro{CCLI}{Commerce Control List Item}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, end items and major components covered, and the planning horizon
+  (interim losses through end-of-life fleet retirement). State that demil and
+  disposal planning is a design consideration (DoWI 5000.88/5000.91) and that
+  execution follows DoWM 4160.28 and DoWM 4160.21. Reviewers look for demil
+  requirements identified early enough to influence design and data.
+\end{guidance}
+
+\section{Regulatory Framework and Responsibilities}
+\begin{guidance}
+  Applicable issuances (DoWI/DoWM 4160.28 volumes, DoWM 4160.21 volumes,
+  Component supplements), the Component demil coordinator, DLA Disposition
+  Services' role, and program office responsibilities for assigning and
+  maintaining demil codes in the federal catalog.
+\end{guidance}
+
+\section{Demilitarization Coding}
+\begin{guidance}
+  Assign a demil code and, where applicable, an integrity code to every NSN
+  per DoWM 4160.28 Vol 2. Justify each assignment by the item's MLI/CCLI
+  status and inherent military offensive/defensive capability. Codes below are
+  the standard set (A through Q); consult Vol 2 for authoritative definitions.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{0.9in}|p{0.6in}|p{0.6in}|p{1.9in}|}
+  \hline \textbf{Item} & \textbf{NSN} & \textbf{Demil Code} &
+  \textbf{Integrity Code} & \textbf{Rationale (MLI/CCLI)}\\\hline\endhead
+  [end item] & [NSN] & [A--Q] & [code] & [USML category / EAR; capability
+  removed by ...]\\\hline
+  [component] & [NSN] & [A--Q] & [code] & [rationale]\\\hline
+\end{longtable}
+
+\section{Demilitarization Methods}
+\begin{guidance}
+  For items requiring destruction or key-point demil: approved methods
+  (mutilation, crushing, shredding, key-point destruction), who performs them
+  (unit, depot, DLA Disposition Services), verification/certification
+  requirements, and any demil-as-condition-of-sale considerations.
+\end{guidance}
+
+\section{Hazardous Materials Disposition}
+\begin{guidance}
+  Identify HAZMAT and items of environmental concern in the system (batteries,
+  radioactive sources, ozone-depleting substances, energetics, composites) and
+  the disposition path and regulatory driver for each. Cross-reference the
+  hazardous materials management data from the ESOH/system safety effort.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.3in}|p{1.5in}|p{1.5in}|}
+  \hline \textbf{Material / Item} & \textbf{Location in System} &
+  \textbf{Disposition Path} & \textbf{Regulatory Driver}\\\hline\endhead
+  [lithium batteries] & [where] & [certified recycler via DLA] & [RCRA/DOT]\\\hline
+  [energetics] & [where] & [demil facility] & [DoWM 4160.28 Vol 3]\\\hline
+\end{longtable}
+
+\section{Data, Security, and Trade Security Controls}
+\begin{guidance}
+  Disposition of classified/CUI components and storage media (sanitization
+  standards), anti-tamper and CPI end-of-life handling per the PPP, and trade
+  security control screening for transfers outside DoW control.
+\end{guidance}
+
+\section{Disposal Schedule and Resources}
+\begin{guidance}
+  Projected retirement/disposal quantities by fiscal year, turn-in points,
+  transportation, estimated demil/disposal costs and funding source, and
+  reutilization/transfer/donation/sale screening sequence before disposal.
+\end{guidance}
+\begin{longtable}{|p{1.1in}|p{1in}|p{1.2in}|p{1.1in}|p{1.2in}|}
+  \hline \textbf{FY} & \textbf{Quantity} & \textbf{Activity / Site} &
+  \textbf{Est.\ Cost} & \textbf{Funding Source}\\\hline\endhead
+  [FY] & [qty, item] & [depot / DLA Disposition Services] & [\$] &
+  [appropriation]\\\hline
+\end{longtable}
+
+\section{Recordkeeping and Certification}
+\begin{guidance}
+  Demil certification and verification documentation, retention requirements,
+  and how demil code changes are processed through the Component demil
+  coordinator over the life cycle.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every cataloged item has a demil code with MLI/CCLI-based rationale.
+  \item[$\square$] Demil methods and performing activities identified for codes requiring destruction.
+  \item[$\square$] HAZMAT disposition table reconciled with the ESOH hazardous materials data.
+  \item[$\square$] CPI/AT and classified component end-of-life handling consistent with the PPP.
+  \item[$\square$] Disposal schedule costs have an identified funding source.
+  \item[$\square$] Coordination with the Component demil coordinator and DLA Disposition Services documented.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 4160.28, \emph{DoW Demilitarization Program}; DoWM 4160.28,
+    \emph{Defense Demilitarization}, Volumes 1--3.
+  \item DoWM 4160.21, \emph{Defense Materiel Disposition}, Volumes 1--4.
+  \item DoWI 5000.91, \emph{Product Support Management for the Adaptive
+    Acquisition Framework} (disposal planning in the LCSP).
+\end{referencelist}
+\end{document}

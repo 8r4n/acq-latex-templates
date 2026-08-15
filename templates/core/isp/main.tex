@@ -1,0 +1,146 @@
+%% TEMPLATE: Information Support Plan (ISP)
+%% SOURCE: DoWI 8330.01, Interoperability of Information Technology (IT), Including National Security Systems (NSS). Verified 2026-08-14.
+%% DID: n/a (regulatory document; format per DoWI 8330.01 and component ISP guidance)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Information Support Plan}
+\DocShortName{[ACR]-ISP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\AddSignature{[Component CIO rep]}{Component CIO Representative}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{JITC}{Joint Interoperability Test Command}
+  \acro{NR KPP}{Net-Ready Key Performance Parameter}
+  \acro{IER}{Information Exchange Requirement}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template supports the ISP required by DoWI 8330.01 for IT and National
+  Security Systems that exchange information. The ISP documents the system's
+  information needs and dependencies so external providers can plan support and
+  so interoperability certification (JITC) can be scoped. Register and staff
+  the ISP through the designated DoW repository/staffing tool per current CIO
+  direction; this file is the authoring source.
+\end{guidance}
+
+\section{System Description and Operational Context}
+\begin{guidance}
+  Describe the system, its missions, and the operational environment; identify
+  the architecture views (DoWAF viewpoints) that substantiate this ISP and
+  where they are maintained. Reviewers expect consistency between this
+  narrative, the architecture data, and the capability documents.
+\end{guidance}
+\subsection{System Overview}
+[System summary, increments/configurations covered by this ISP.]
+\subsection{Supporting Architecture Data}
+[DoWAF views produced (e.g., OV-1 through SV-6 equivalents), repository, and
+currency.]
+
+\section{Net-Ready Requirements}
+\begin{guidance}
+  State the NR KPP (or equivalent interoperability requirement) from the
+  validated capability document and decompose its attributes: support to
+  military operations, entry and management on the network, and effective
+  information exchange. Show how each attribute will be verified.
+\end{guidance}
+[NR KPP statement, attributes, and verification approach.]
+
+\section{Information Exchanges and Dependencies}
+\begin{guidance}
+  Identify every significant information exchange: producer, consumer, content,
+  standard/format, transport, periodicity, and criticality. Flag dependencies
+  on external systems and services (including joint/coalition partners) and
+  what happens operationally when each dependency is unavailable. This table is
+  the heart of the ISP --- reviewers trace it to the SV-6-equivalent data.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.1in}|p{1.1in}|p{1.3in}|p{0.9in}|p{0.7in}|}
+  \hline
+  \textbf{IER} & \textbf{Producer} & \textbf{Consumer} &
+  \textbf{Content / Standard} & \textbf{Transport} & \textbf{Crit.}\\\hline\endhead
+  [IER-1] & [system/node] & [system/node] & [message set / std] & [network] & [high]\\\hline
+  [IER-2] & [system/node] & [system/node] & [message set / std] & [network] & [med]\\\hline
+\end{longtable}
+
+\section{Interfaces}
+\begin{guidance}
+  Enumerate external interfaces with their controlling documents (ICDs/IDDs),
+  the responsible engineering organizations on both sides, and status. Include
+  planned interfaces with systems still in development and note schedule
+  dependencies.
+\end{guidance}
+\begin{longtable}{|p{0.6in}|p{1.4in}|p{1.3in}|p{1.2in}|p{0.9in}|}
+  \hline
+  \textbf{IF ID} & \textbf{External System} & \textbf{Controlling Document} &
+  \textbf{Interface Owner} & \textbf{Status}\\\hline\endhead
+  [IF-01] & [system] & [ICD number/rev] & [org] & [baselined]\\\hline
+  [IF-02] & [system] & [ICD in work] & [org] & [in development]\\\hline
+\end{longtable}
+
+\section{Spectrum and Bandwidth Requirements}
+\begin{guidance}
+  Summarize spectrum-dependent functions, frequency bands, and the status of
+  spectrum supportability (DD Form 1494 / equipment spectrum certification per
+  DoWI 4650.01) --- reference the program SSRA rather than duplicating it.
+  Provide the end-to-end bandwidth demand this system places on networks it
+  rides, with peak/sustained estimates and the basis of estimate.
+\end{guidance}
+[Bands used, certification status, network bandwidth demand and basis.]
+
+\section{Interoperability Test and Certification}
+\begin{guidance}
+  Link ISP content to the interoperability test strategy: which IERs and
+  interfaces are verified at which DT/OT events, the JITC certification plan
+  and schedule, and how certification currency will be maintained after
+  fielding. The TEMP and this section must agree.
+\end{guidance}
+[Test events, JITC engagement status, certification and recertification plan.]
+
+\section{Issues and Risks}
+[Unresolved information-support dependencies, external-program schedule
+misalignments, and mitigation plans; mirror high drivers in the risk register.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] ISP registered and staffed in the designated DoW repository per current CIO guidance.
+  \item[$\square$] NR KPP text matches the validated capability document.
+  \item[$\square$] Every IER traces to architecture data; criticality and transport identified.
+  \item[$\square$] Interface table complete with controlling ICDs and owning organizations.
+  \item[$\square$] Spectrum certification status current and consistent with the SSRA.
+  \item[$\square$] Interoperability certification events appear in the TEMP and IMS.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 8330.01, \emph{Interoperability of Information Technology (IT),
+    Including National Security Systems (NSS)}.
+  \item DoWI 4650.01, \emph{Policy and Procedures for Management and Use of the
+    Electromagnetic Spectrum}.
+  \item CJCSI 5123.01 series (JCIDS; NR KPP requirements).
+\end{referencelist}
+\end{document}

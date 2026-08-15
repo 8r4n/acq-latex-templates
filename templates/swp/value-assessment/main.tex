@@ -1,0 +1,114 @@
+%% TEMPLATE: Value Assessment (Annual) — Software Acquisition Pathway
+%% SOURCE: DoWI 5000.87, Operation of the Software Acquisition Pathway, 2 Oct 2020. Verified 2026-08-14.
+%% DID: n/a (pathway artifact; no DID)
+\documentclass[swp]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Value Assessment}
+\DocShortName{[ACR]-VA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Sponsor Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{VA}{Value Assessment}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  DoWI 5000.87 requires the operational sponsor to conduct a value assessment
+  at least annually, judging whether the mission value delivered justifies the
+  investment. Write it from the sponsor's perspective, grounded in the
+  measures defined in the CNS and the program metrics baseline. Keep it short
+  and evidence-based.
+\end{guidance}
+
+\section{Assessment Scope and Period}
+\begin{guidance}
+  Identify the assessment period, the releases fielded during it, and the
+  user communities consulted.
+\end{guidance}
+[State the period covered, releases assessed, and users consulted.]
+
+\section{Capabilities Delivered vs. Planned}
+\begin{guidance}
+  Compare what the roadmap committed for the period against what was actually
+  delivered and adopted. Explain significant variances (descoped, delayed,
+  added) and their mission impact.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.1in}|p{1.1in}|p{0.8in}|p{1.1in}|}
+  \hline
+  \textbf{Capability} & \textbf{Planned} & \textbf{Delivered} &
+  \textbf{Adopted?} & \textbf{Variance / Impact}\\\hline\endhead
+  [capability] & [planned date] & [actual date] & [Y/N/partial] & [note]\\\hline
+\end{longtable}
+
+\section{User Value Evidence}
+\begin{guidance}
+  Present evidence that fielded capability produced mission value: user
+  satisfaction results, operational vignettes, time saved, workarounds
+  retired, mission tasks newly enabled. Cite the data source for each claim.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[User satisfaction: score, instrument, sample size]
+  \item {}[Operational outcome: what improved, by how much, per which data]
+  \item {}[Workarounds or legacy systems retired]
+\end{itemize}
+
+\section{Metrics Trends}
+\begin{guidance}
+  Show the trend for each baseline metric over the period (delivery
+  performance, quality, adoption, cost). Flag adverse trends and the
+  corrective actions under way.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.0in}|p{1.0in}|p{0.9in}|p{1.2in}|}
+  \hline
+  \textbf{Metric} & \textbf{Prior Period} & \textbf{This Period} &
+  \textbf{Target} & \textbf{Trend / Action}\\\hline\endhead
+  [metric] & [value] & [value] & [target] & [trend, action]\\\hline
+\end{longtable}
+
+\section{Cost of Delay and Investment Judgment}
+\begin{guidance}
+  Estimate the mission or dollar cost of delayed or undelivered capability
+  (e.g., continued legacy sustainment, manual workarounds, mission risk).
+  Conclude with the sponsor's judgment: does delivered value justify continued
+  investment, and what changes to priorities, funding, or cadence are
+  recommended?
+\end{guidance}
+[Estimate cost of delay and state the sponsor's continue/adjust judgment
+with recommended actions.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Assessment led by the operational sponsor, not the program office.
+  \item[$\square$] Delivered-vs-planned table reconciled against the roadmap of record.
+  \item[$\square$] Every value claim cites a data source.
+  \item[$\square$] Metrics trends cover the full baseline; adverse trends have actions.
+  \item[$\square$] Clear continue/adjust recommendation recorded and dated.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway},
+    2 October 2020.
+  \item USD(A\&S), \emph{Software Acquisition Pathway Guidance} (AAF website).
+\end{referencelist}
+\end{document}

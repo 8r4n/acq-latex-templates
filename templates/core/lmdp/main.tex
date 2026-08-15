@@ -1,0 +1,158 @@
+%% TEMPLATE: Lifecycle Mission Data Plan (LMDP)
+%% SOURCE: Intelligence Support to Acquisition, Technology, and Advanced Analytics Framework (ISTAAF) Guidebook; DoWD 5250.01, Management of Intelligence Mission Data (IMD) in DoW Acquisition. Verified 2026-08-14.
+%% DID: n/a (program plan; format per component intelligence-support guidance)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Lifecycle Mission Data Plan}
+\DocShortName{[ACR]-LMDP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% LMDPs routinely carry CUI or classified annexes: compile with
+% \documentclass[mca,cui]{dodacqdoc} and publish classified detail separately.
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Intel Lead]}{Program Intelligence Lead}{[Program Office]}
+\AddSignature{[Component Intel]}{Component Intelligence Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{EWIR}{Electronic Warfare Integrated Reprogramming}
+  \acro{GEOINT}{Geospatial Intelligence}
+  \acro{IMD}{Intelligence Mission Data}
+  \acro{MIDB}{Modernized Integrated Database}
+  \acro{OOB}{Order of Battle}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the ISTAAF Guidebook and DoWD 5250.01. The LMDP is the
+  program's contract with the intelligence production community: it documents
+  what Intelligence Mission Data the system needs to function, when, at what
+  fidelity, and who produces it. Reviewers look for specificity --- data types
+  tied to system functions, not a generic list of intelligence disciplines.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose of the plan, the IMD-dependent system functions (mission planning,
+  sensing, signature-dependent processing, EW self-protection, targeting), and
+  the plan's relationship to the program's threat support (e.g., validated
+  threat modules) and the TEMP. State the update cadence.
+\end{guidance}
+\subsection{System Overview and IMD-Dependent Functions}
+[Which subsystems consume IMD and what breaks without it.]
+\subsection{Intelligence Support Organization}
+[Program intelligence lead, supporting component intelligence organization,
+and production-community counterparts.]
+
+\section{Intelligence Mission Data Dependencies}
+\begin{guidance}
+  For each IMD functional area below, identify the specific data the system
+  requires: parameters, coverage (threat systems, regions), fidelity, format,
+  classification, and refresh rate. Cite the authoritative production source.
+  Reviewers cross-check this section against the mission-data loads actually
+  planned for test and fielding.
+\end{guidance}
+\subsection{Signatures}
+[Radar, IR, acoustic, EO/MSI signatures required; target sets; fidelity and
+measurement conditions.]
+\subsection{Electronic Warfare Integrated Reprogramming (EWIR)}
+[Emitter parametrics and modes required for EW/self-protection reprogramming;
+reprogramming timeline the system must support.]
+\subsection{Order of Battle}
+[OOB categories and regions required for mission planning and simulation.]
+\subsection{Geospatial Intelligence (GEOINT)}
+[Imagery, terrain, geodetic, and safety-of-navigation products; formats and
+accuracy requirements.]
+\subsection{Characteristics and Performance / MIDB}
+[Threat characteristics-and-performance data and MIDB-resident records the
+system or its planning tools query.]
+
+\subsection{IMD Dependency Summary}
+\begin{longtable}{|p{0.9in}|p{1.5in}|p{1.1in}|p{1.1in}|p{1.0in}|}
+  \hline
+  \textbf{IMD Area} & \textbf{Data Required} & \textbf{Consumer} &
+  \textbf{Fidelity / Format} & \textbf{Refresh}\\\hline\endhead
+  [Signatures] & [e.g., RF signatures, threat set X] & [subsystem] & [level/format] & [rate]\\\hline
+  [EWIR] & [emitter modes] & [EW suite] & [level/format] & [rate]\\\hline
+  [OOB] & [categories/regions] & [mission planning] & [level/format] & [rate]\\\hline
+  [GEOINT] & [products] & [nav/planning] & [level/format] & [rate]\\\hline
+  [MIDB] & [record types] & [planning tools] & [level/format] & [rate]\\\hline
+\end{longtable}
+
+\section{Production Requirements and Agreements}
+\begin{guidance}
+  Translate dependencies into production requirements: which production center
+  produces each dataset, existing versus new production, formal requests
+  submitted, and funding responsibility. Reviewers look for evidence
+  requirements were registered through the component IMD process --- an LMDP
+  that never left the program office funds nothing.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.4in}|p{1.1in}|p{0.9in}|p{0.9in}|}
+  \hline
+  \textbf{Requirement} & \textbf{Production Center} &
+  \textbf{Request / Agreement} & \textbf{Need Date} & \textbf{Status}\\\hline\endhead
+  [dataset] & [center] & [request ID / SLA] & [Mon YYYY] & [status]\\\hline
+\end{longtable}
+
+\section{IMD Gaps, Risks, and Mitigations}
+\begin{guidance}
+  Identify data the production community cannot deliver at the fidelity or
+  timeline required, the operational and test impact, and mitigations
+  (surrogate data, phased capability, collection requests). Map high-impact
+  gaps to the program risk register and to milestone criteria.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.6in}|p{1.5in}|p{1.5in}|p{0.6in}|}
+  \hline
+  \textbf{ID} & \textbf{Gap} & \textbf{Impact} &
+  \textbf{Mitigation} & \textbf{Risk}\\\hline\endhead
+  [G-01] & [missing dataset] & [function/test affected] & [mitigation] & [H/M/L]\\\hline
+\end{longtable}
+
+\section{IMD in Test and Evaluation}
+[Mission-data loads required for DT/OT events, who builds and validates them,
+and the linkage to TEMP resources and threat representation.]
+
+\section{Plan Maintenance}
+[Update triggers: milestone reviews, threat changes, production-community
+responses, and fielding decisions. Identify the office that maintains the plan.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every IMD-dependent system function maps to at least one dependency row.
+  \item[$\square$] Dependencies state fidelity, format, coverage, and refresh --- not just discipline names.
+  \item[$\square$] Production requirements registered with the component IMD process; request IDs recorded.
+  \item[$\square$] Need dates precede the test events and fielding dates they support.
+  \item[$\square$] Gaps carry operational/test impact and appear in the program risk register when high.
+  \item[$\square$] Classification review completed; classified detail moved to annex if required.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWD 5250.01, \emph{Management of Intelligence Mission Data (IMD) in
+    DoW Acquisition}.
+  \item OUSD(I\&S), \emph{Intelligence Support to Acquisition, Technology, and
+    Advanced Analytics Framework (ISTAAF) Guidebook}.
+  \item DoWI 5000.86, \emph{Acquisition Intelligence}.
+\end{referencelist}
+\end{document}

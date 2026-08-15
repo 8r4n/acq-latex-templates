@@ -1,0 +1,74 @@
+%% TEMPLATE: System/Subsystem Specification (SSS)
+%% SOURCE: MIL-STD-961E w/Change 4; DI-IPSC-81431A. Verified 2026-08-14.
+%% DID: DI-IPSC-81431A
+\documentclass[mca]{dodacqspec}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{System Specification}
+\DocShortName{[ACR]-SSS}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+\ReqPrefix{SSS}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\startmainmatter
+
+\begin{guidance}
+  MIL-STD-961E fixes the six top-level sections used below. Requirements use
+  \texttt{\textbackslash req} for auto-numbered IDs (increments of 10 so later
+  inserts don't renumber); every Section~3 requirement must map to a Section~4
+  verification in the VCRM.
+\end{guidance}
+
+\section{Scope}
+\subsection{Identification}
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Applicable Documents}
+\subsection{Government Documents}
+\subsection{Non-Government Documents}
+
+\section{Requirements}
+\subsection{Required States and Modes}
+\subsection{System Capability Requirements}
+\req[cap-speed]{The system shall [capability requirement with threshold value
+and units].}
+\req[cap-range]{The system shall [second capability requirement].}
+\subsection{System External Interface Requirements}
+\req[if-ext]{The system shall interface with [external system] in accordance
+with [ICD reference].}
+\subsection{Environmental Requirements}
+\subsection{Safety Requirements}
+\subsection{Security and Cybersecurity Requirements}
+\subsection{Design and Construction Constraints}
+\subsection{Personnel and Training}
+
+\section{Verification}
+\begin{guidance}
+  Methods: I = Inspection, A = Analysis, D = Demonstration, T = Test. The VCRM
+  below is the authoritative requirement-to-method map.
+\end{guidance}
+\subsection{Verification Cross-Reference Matrix}
+\begin{longtable}{|p{1.1in}|p{2.8in}|c|c|c|c|}
+  \hline
+  \textbf{Req ID} & \textbf{Requirement Summary} &
+  \textbf{\vmI} & \textbf{\vmA} & \textbf{\vmD} & \textbf{\vmT}\\\hline\endhead
+  \reqref{cap-speed} & [summary] & & & & X\\\hline
+  \reqref{cap-range} & [summary] & & X & & \\\hline
+  \reqref{if-ext}    & [summary] & X & & & \\\hline
+\end{longtable}
+
+\section{Packaging}
+
+\section{Notes}
+\subsection{Definitions}
+\subsection{Acronyms}
+\begin{acronymtable}\input{dodacronyms}\end{acronymtable}
+
+\end{document}

@@ -1,0 +1,192 @@
+%% TEMPLATE: Physical Configuration Audit (PCA) Package
+%% SOURCE: Systems Engineering Guidebook (Feb 2022) technical review criteria; IEEE 15288.2 conventions. Verified 2026-08-14
+%% DID: n/a
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Physical Configuration Audit (PCA) Package}
+\DocShortName{[ACR]-PCA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase / Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Audit Chair]}{Audit Chair}{[Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[CM Lead]}{Configuration Management Lead}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CI}{Configuration Item}
+  \acro{RID}{Review Item Discrepancy}
+  \acro{SVD}{Software Version Description}
+\end{acronymtable}
+\startmainmatter
+
+\section{Review Identification and Purpose}
+\begin{guidance}
+  The PCA examines the as-built configuration of the audited unit(s) against
+  the as-designed configuration documented in the technical data package,
+  verifying that the product and its documentation match and that the TDP is
+  adequate for production, acceptance, and sustainment (including
+  reprocurement where the Government holds rights). Successful completion
+  establishes (or validates) the product baseline. Reviewers look for
+  item-by-item audit evidence: drawings vs.\ hardware, SVDs vs.\ loaded
+  software, and acceptance test data for the audited serial numbers.
+\end{guidance}
+Audit: Physical Configuration Audit for [Program Name] ([ACR]).\par
+Date/location: [date], [production site/location]. Chair: [name,
+organization].\par
+Scope: [CIs and serial numbers audited]; baseline established/validated:
+product baseline ([TDP identifier, revision]).
+
+\section{Entry Criteria}
+\begin{guidance}
+  Prepopulated from SE Guidebook and MIL-HDBK-61 PCA conventions; tailor per
+  the SEP and CM plan. Record evidence artifact (with version) and status.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Entry Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  FCA complete; certification and residual actions available to the audit
+    team & [FCA certification] & [status]\\\hline
+  Technical data package complete, released, and under CM &
+    [TDP index/rev] & [status]\\\hline
+  As-built configuration records available for the audited serial numbers &
+    [as-built records] & [status]\\\hline
+  Approved engineering changes incorporated in both product and
+    documentation, or tracked to cut-in & [change status log] & [status]\\\hline
+  Acceptance test procedures and results available for the audited unit(s) &
+    [acceptance test data] & [status]\\\hline
+  Software version descriptions match the software loaded in the audited
+    unit(s) & [SVDs] & [status]\\\hline
+  Waivers and deviations affecting the audited unit(s) dispositioned &
+    [waiver/deviation log] & [status]\\\hline
+  Audit plan published: sampling approach, audited CIs, audit team, site
+    logistics & [PCA audit plan] & [status]\\\hline
+  Prior review/audit action items closed &
+    [action item log] & [status]\\\hline
+\end{longtable}
+
+\section{Data Package Index}
+\begin{guidance}
+  Map each required artifact to its repo template (or mark it an external
+  artifact) and note delivery status. Distribute the package no later than
+  [10] working days before the audit.
+\end{guidance}
+\begin{longtable}{|p{2.3in}|p{2.7in}|p{0.8in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Template / Source} & \textbf{Status}\\\hline\endhead
+  PCA briefing deck &
+    \texttt{templates/briefings/review-deck} & [status]\\\hline
+  Item detail specifications (product baseline) &
+    \texttt{templates/engineering/specs/sss} (per CI) & [status]\\\hline
+  Program Protection Plan (TDP protection/markings) &
+    \texttt{templates/core/ppp} & [status]\\\hline
+  Technical data package (drawings, models, parts lists) &
+    [external / CM system] & [status]\\\hline
+  As-built configuration records & [external / CM system] & [status]\\\hline
+  Acceptance test procedures and results & [external artifact] & [status]\\\hline
+  Software version descriptions & [external artifact] & [status]\\\hline
+  Engineering change / waiver / deviation logs & [external / CM system] & [status]\\\hline
+  FCA certification package & [external artifact] & [status]\\\hline
+  PCA audit plan and checklists & [external artifact] & [status]\\\hline
+\end{longtable}
+
+\section{Exit Criteria}
+\begin{guidance}
+  The board assesses each criterion and records the determination; unmet
+  criteria require a Category~1 RID or a chair-approved waiver with a closure
+  plan before audit certification.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Exit Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  As-built configuration matches the as-designed documentation for all
+    audited items; discrepancies documented & [audit findings] & [status]\\\hline
+  TDP judged accurate, complete, and adequate for production, acceptance,
+    and sustainment/reprocurement & [board assessment] & [status]\\\hline
+  Software loaded in the audited unit(s) matches the SVDs &
+    [software audit results] & [status]\\\hline
+  Acceptance test results demonstrate the audited unit(s) meet the product
+    baseline & [acceptance test data] & [status]\\\hline
+  All audit discrepancies dispositioned: corrected, waived, or on a funded
+    correction plan & [discrepancy log] & [status]\\\hline
+  Product baseline established/validated and under configuration control &
+    [CM baseline record] & [status]\\\hline
+  PCA certified; certification package signed &
+    [PCA certification] & [status]\\\hline
+  All RIDs dispositioned; action items assigned with due dates &
+    [RID log, \S 5] & [status]\\\hline
+\end{longtable}
+
+\section{Review Item Discrepancy and Action Item Log}
+\begin{guidance}
+  Severity: Category~1 (must be resolved before audit certification) or
+  Category~2 (resolution may proceed in parallel). Carry open items into the
+  program action-item system after audit closure.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.75in}|p{1.55in}|p{0.45in}|p{0.75in}|p{0.6in}|p{0.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Originator} & \textbf{Description} & \textbf{Sev.} &
+  \textbf{Assignee} & \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [PCA-001] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [PCA-002] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [PCA-003] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+\end{longtable}
+
+\section{Minutes and Decision Record}
+\begin{guidance}
+  Record attendance, items audited (with serial numbers), findings, and the
+  chair's certification determination. The signed certification, the audit
+  checklists, and the closed RID log constitute the closure evidence retained
+  per the CM plan.
+\end{guidance}
+\subsection{Attendance}
+[Attach roster: name, organization, role, audit-team member (Y/N).]
+\subsection{Summary of Audit Conduct and Findings}
+[Summarize items audited, sampling performed, and discrepancies found.]
+\subsection{Board Determination and Certification}
+Determination: [certified / certified with actions / not certified].\par
+Product baseline: [established/validated, effective date, CM record number].\par
+Chair signature/date: [signature block].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Review Package Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Audit sample covers every audited CI and serial number.
+  \item[$\square$] Data package distributed [10] working days before the audit.
+  \item[$\square$] TDP markings and data rights verified before distribution.
+  \item[$\square$] Audit discrepancies dispositioned and certification signed.
+  \item[$\square$] Product baseline entered in the CM system.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Systems Engineering Guidebook}, February 2022,
+    \S 3.12 (Physical Configuration Audit).
+  \item IEEE 15288.2-2014, \emph{Standard for Technical Reviews and Audits on
+    Defense Programs}.
+  \item MIL-HDBK-61B, \emph{Configuration Management Guidance}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+\end{referencelist}
+\end{document}

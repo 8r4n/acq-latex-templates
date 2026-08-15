@@ -1,0 +1,198 @@
+%% TEMPLATE: Production Readiness Review (PRR) Package
+%% SOURCE: Systems Engineering Guidebook (Feb 2022) technical review criteria; IEEE 15288.2 conventions. Verified 2026-08-14
+%% DID: n/a
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Production Readiness Review (PRR) Package}
+\DocShortName{[ACR]-PRR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase / Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Review Chair]}{Technical Review Chair}{[Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{FRP}{Full-Rate Production}
+  \acro{MRL}{Manufacturing Readiness Level}
+  \acro{RID}{Review Item Discrepancy}
+\end{acronymtable}
+\startmainmatter
+
+\section{Review Identification and Purpose}
+\begin{guidance}
+  The PRR assesses whether the design is ready for production and whether the
+  producer (prime and critical suppliers) has accomplished adequate production
+  planning: processes proven, supply chain in place, quality system effective,
+  and no unacceptable risk of breaching cost, schedule, performance, or
+  quality thresholds in production. Reviewers look for MRL evidence (target
+  MRL~8 at Milestone~C, MRL~9 at FRP), pilot-line or LRIP results, and a
+  stable product baseline. Conduct incrementally across EMD and repeat for
+  major suppliers where warranted.
+\end{guidance}
+Review: Production Readiness Review for [Program Name] ([ACR]).\par
+Date/location: [date], [location/virtual]. Chair: [name, organization].\par
+Scope: [system/CIs and production sites reviewed]; production decision
+supported: [Milestone C / LRIP / FRP decision].
+
+\section{Entry Criteria}
+\begin{guidance}
+  Prepopulated from SE Guidebook PRR conventions and the MRL Deskbook; tailor
+  per the SEP. Record evidence artifact (with version) and status.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Entry Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Product baseline stable; design changes under configuration control &
+    [CM baseline record] & [status]\\\hline
+  MRL assessment complete for the system and critical technologies
+    (target MRL~[8]) & [MRL assessment report] & [status]\\\hline
+  Manufacturing processes demonstrated on a pilot line or in LRIP &
+    [pilot line/LRIP results] & [status]\\\hline
+  Production plan complete: rates, facilities, tooling, test equipment &
+    [production plan] & [status]\\\hline
+  Supply chain established; long-lead and single-source items managed &
+    [supply chain analysis] & [status]\\\hline
+  Quality management system in place and audited at prime and critical
+    suppliers & [quality audit reports] & [status]\\\hline
+  Workforce hiring and training plans in place for planned rates &
+    [workforce plan] & [status]\\\hline
+  Key characteristics identified with process control plans &
+    [key characteristics list] & [status]\\\hline
+  DMSMS and counterfeit-prevention processes active &
+    [DMSMS plan] & [status]\\\hline
+  Production cost estimates current and consistent with the budget &
+    [cost estimate] & [status]\\\hline
+  Prior review action items affecting production closed &
+    [action item log] & [status]\\\hline
+\end{longtable}
+
+\section{Data Package Index}
+\begin{guidance}
+  Map each required artifact to its repo template (or mark it an external
+  artifact) and note delivery status. Distribute the package no later than
+  [10] working days before the review.
+\end{guidance}
+\begin{longtable}{|p{2.3in}|p{2.7in}|p{0.8in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Template / Source} & \textbf{Status}\\\hline\endhead
+  PRR briefing deck &
+    \texttt{templates/briefings/review-deck} & [status]\\\hline
+  Item detail specifications (product baseline) &
+    \texttt{templates/engineering/specs/sss} (per CI) & [status]\\\hline
+  Acquisition Strategy (production approach) &
+    \texttt{templates/core/as} & [status]\\\hline
+  Acquisition Program Baseline (production thresholds) &
+    \texttt{templates/core/apb} & [status]\\\hline
+  Program Protection Plan (supply chain risk management) &
+    \texttt{templates/core/ppp} & [status]\\\hline
+  MRL assessment report & [external artifact] & [status]\\\hline
+  Production plan and rate analysis & [external artifact] & [status]\\\hline
+  Pilot-line / LRIP build and yield data & [external artifact] & [status]\\\hline
+  Quality system audit reports & [external artifact] & [status]\\\hline
+  Supply chain / DMSMS analyses & [external artifact] & [status]\\\hline
+\end{longtable}
+
+\section{Exit Criteria}
+\begin{guidance}
+  The board assesses each criterion and records the determination; unmet
+  criteria require a Category~1 RID or a chair-approved waiver with a closure
+  plan before the review is closed.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Exit Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Design is producible at planned rates and cost with the demonstrated
+    processes & [board assessment] & [status]\\\hline
+  MRL threshold met or shortfalls carry funded maturation plans &
+    [MRL assessment, POA\&M] & [status]\\\hline
+  Manufacturing risks identified with acceptable mitigations; no unacceptable
+    production risk remains & [RIO register] & [status]\\\hline
+  Supply chain readiness confirmed, including critical suppliers &
+    [supplier readiness summary] & [status]\\\hline
+  Quality system deemed effective; escape and rework metrics acceptable &
+    [quality metrics] & [status]\\\hline
+  Tooling, test equipment, and facilities ready or on funded schedule &
+    [facilitization status] & [status]\\\hline
+  Production cost and schedule executable within the APB &
+    [cost/schedule assessment] & [status]\\\hline
+  Board concurs the program is ready for the [Milestone C / FRP] production
+    decision & [decision record] & [status]\\\hline
+  All RIDs dispositioned; action items assigned with due dates &
+    [RID log, \S 5] & [status]\\\hline
+\end{longtable}
+
+\section{Review Item Discrepancy and Action Item Log}
+\begin{guidance}
+  Severity: Category~1 (must be resolved before exit criteria are satisfied)
+  or Category~2 (resolution may proceed in parallel). Carry open items into
+  the program action-item system after review closure.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.75in}|p{1.55in}|p{0.45in}|p{0.75in}|p{0.6in}|p{0.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Originator} & \textbf{Description} & \textbf{Sev.} &
+  \textbf{Assignee} & \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [PRR-001] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [PRR-002] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [PRR-003] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+\end{longtable}
+
+\section{Minutes and Decision Record}
+\begin{guidance}
+  Record attendance, key discussion, the chair's determination, and any
+  conditions on the production-readiness finding. The signed decision record
+  and closed RID log constitute the closure evidence retained per the SEP.
+\end{guidance}
+\subsection{Attendance}
+[Attach roster: name, organization, role, board member (Y/N).]
+\subsection{Summary of Proceedings}
+[Summarize presentations, site-visit findings, and dissenting opinions.]
+\subsection{Board Determination}
+Determination: [production ready / ready with actions / not ready].\par
+Conditions: [list conditions or ``none''].\par
+Chair signature/date: [signature block].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Review Package Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] MRL assessment current and traceable to the MRL Deskbook criteria.
+  \item[$\square$] Data package distributed [10] working days before the review.
+  \item[$\square$] Critical-supplier readiness evidence included, not just prime.
+  \item[$\square$] Exit criteria dispositioned and decision record signed.
+  \item[$\square$] Open manufacturing risks carry funded mitigation plans.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Systems Engineering Guidebook}, February 2022,
+    \S 3.11 (Production Readiness Review).
+  \item IEEE 15288.2-2014, \emph{Standard for Technical Reviews and Audits on
+    Defense Programs}.
+  \item OSD Manufacturing Technology Program, \emph{Manufacturing Readiness
+    Level (MRL) Deskbook}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+\end{referencelist}
+\end{document}

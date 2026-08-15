@@ -1,0 +1,131 @@
+%% TEMPLATE: Plan of Action and Milestones (POA&M)
+%% SOURCE: DoWI 8510.01 (Risk Management Framework for DoW Systems); NIST SP 800-37 Rev.\ 2; eMASS POA\&M export conventions. Verified 2026-08-14.
+%% DID: n/a (RMF authorization package artifact)
+\documentclass[mca]{dodacqdoc}
+\usepackage{csvsimple} % renders poam.csv; the CSV round-trips with eMASS exports
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Plan of Action and Milestones}
+\DocShortName{[ACR]-POAM}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / ISSM]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% POA&Ms are normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[ISSM]}{Information System Security Manager}{[Office]}
+\AddSignature{[System Owner]}{System Owner / Program Manager}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{eMASS}{Enterprise Mission Assurance Support Service}
+  \acro{ISSM}{Information System Security Manager}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  eMASS is the system of record for the POA\&M; the AO tracks weaknesses and
+  milestone slippage there, not in this document. This template renders
+  \texttt{poam.csv} --- a flat file whose columns mirror the eMASS POA\&M
+  export --- so the same data can be reviewed in print, diffed in version
+  control, and re-imported. Edit the CSV, not the table. Keep fields free of
+  commas or add quoting consistent with your eMASS import profile.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose}
+\begin{guidance}
+  The POA\&M identifies each unremediated weakness, the corrective actions,
+  the resources required, milestones with dates, and current status. It is a
+  management tool: the AO's authorization conditions typically ride on these
+  milestones holding.
+\end{guidance}
+\subsection{System Identification}
+\begin{guidance}
+  System name, eMASS system ID, authorization status and expiration, and the
+  date this snapshot was exported from or reconciled with eMASS.
+\end{guidance}
+
+\section{Weakness Management Process}
+\begin{guidance}
+  Describe how items enter the POA\&M (assessment findings, scans, incidents,
+  vendor advisories), severity assignment (CAT I/II/III per DoW convention or
+  risk level per SP 800-30), the review cadence with the ISSM and AO staff,
+  and the closure/validation process (who verifies fixes and updates eMASS).
+\end{guidance}
+\subsection{Sources of Entries}
+\subsection{Severity and Prioritization}
+\subsection{Milestone Review and Closure}
+
+\section{Plan of Action and Milestones}
+\begin{guidance}
+  The table below is generated from \texttt{poam.csv}. Column order matches
+  the sample eMASS-style export: item, weakness, severity, mitigation,
+  resources, milestone date, status. Rows are illustrative; replace with the
+  current export. CAT I items and any milestone slipping more than 90 days
+  require AO notification.
+\end{guidance}
+
+\csvreader[
+  longtable={|p{0.55in}|p{1.15in}|p{0.5in}|p{1.2in}|p{0.85in}|p{0.7in}|p{0.6in}|},
+  table head=\hline
+    \textbf{Item} & \textbf{Weakness} & \textbf{Sev.} & \textbf{Mitigation} &
+    \textbf{Resources} & \textbf{Milestone} & \textbf{Status}\\\hline\endhead,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{poam.csv}{}{%
+  \csvcoli & \csvcolii & \csvcoliii & \csvcoliv & \csvcolv & \csvcolvi & \csvcolvii
+}
+
+\section{Resources and Funding}
+\begin{guidance}
+  Roll up the resource estimates from the table: funded vs.\ unfunded
+  corrective actions, the funding source or shortfall, and the impact if
+  unfunded items slip. Unfunded CAT I mitigations are an AO-level risk
+  decision --- say so explicitly.
+\end{guidance}
+
+\section{Milestone Status Summary}
+\begin{longtable}{|p{1.8in}|p{1.0in}|p{3.0in}|}
+  \hline
+  \textbf{Category} & \textbf{Count} & \textbf{Notes}\\\hline\endhead
+  Open --- on schedule & [n] & [notes]\\\hline
+  Open --- delayed & [n] & [items and revised dates; AO notified?]\\\hline
+  Completed (pending validation) & [n] & [validator, evidence]\\\hline
+  Closed this period & [n] & [validated in eMASS on date]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] CSV reconciled with the eMASS POA\&M export as of the stated date.
+  \item[$\square$] Every open assessment finding and scan-derived weakness has an item.
+  \item[$\square$] Each item has resources, a scheduled milestone date, and a status.
+  \item[$\square$] Delayed milestones show revised dates and AO notification where required.
+  \item[$\square$] Completed items have validation evidence recorded in eMASS.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 8510.01, \emph{Risk Management Framework for DoW Systems}.
+  \item NIST SP 800-37 Rev.\ 2, \emph{Risk Management Framework for Information
+    Systems and Organizations}.
+  \item OMB Memorandum M-02-01, \emph{Guidance for Preparing and Submitting
+    Security Plans of Action and Milestones}.
+\end{referencelist}
+\end{document}

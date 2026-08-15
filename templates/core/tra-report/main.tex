@@ -1,0 +1,147 @@
+%% TEMPLATE: Technology Readiness Assessment (TRA) Report
+%% SOURCE: DoW Technology Readiness Assessment (TRA) Guidance/Guidebook, OUSD(R&E); DoWI 5000.88. Verified 2026-08-14.
+%% DID: n/a (statutory for MDAPs at Milestone B; report format per TRA guidance)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Technology Readiness Assessment Report}
+\DocShortName{[ACR]-TRA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[TRA Team Lead]}{Independent Assessment Team Lead}{[Organization]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CTE}{Critical Technology Element}
+  \acro{TRL}{Technology Readiness Level}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the OUSD(R\&E) TRA guidance. A TRA is an
+  evidence-based assessment by subject-matter experts independent of the
+  program: TRL claims stand or fall on artifacts (test reports, demonstration
+  data in a relevant environment), not engineering judgment alone. For MDAPs,
+  statute requires demonstration that technology is sufficiently mature at
+  Milestone B.
+\end{guidance}
+
+\section{Executive Summary}
+\begin{guidance}
+  One page: number of CTEs, TRL conclusions, whether the maturity supports the
+  upcoming decision, and the principal maturation actions for any element below
+  the benchmark (typically TRL 6 at Milestone B).
+\end{guidance}
+[Summary of findings and overall maturity conclusion.]
+
+\section{Purpose, Scope, and Decision Supported}
+[The decision event this TRA informs, the system configuration assessed
+(baseline design as of a stated date), and what is excluded.]
+
+\section{Assessment Team and Independence}
+\begin{guidance}
+  Name the assessment team, their expertise, and their independence from the
+  program office and contractors. Describe the review process: evidence
+  requested, site visits/demonstrations witnessed, and how disagreements were
+  adjudicated. Reviewers discount TRAs assembled by the program office alone.
+\end{guidance}
+[Team composition, independence basis, and assessment process.]
+
+\section{Critical Technology Element Identification}
+\begin{guidance}
+  Document the CTE identification methodology: systematic review of the system
+  architecture/WBS asking whether each technology is new or novel, used in a
+  new environment, and whether the system depends on it to meet requirements.
+  Record what was considered and screened out, not just what was selected ---
+  reviewers probe the elements that were excluded.
+\end{guidance}
+\subsection{Methodology}
+[Screening questions, candidate list source (WBS/architecture), participants.]
+\subsection{CTE List and Rationale}
+\begin{longtable}{|p{0.5in}|p{1.6in}|p{1.7in}|p{1.7in}|}
+  \hline
+  \textbf{CTE} & \textbf{Element} & \textbf{Why Critical} &
+  \textbf{Why Novel / New Environment}\\\hline\endhead
+  [CTE-1] & [technology element] & [requirement it enables] & [novelty rationale]\\\hline
+  [CTE-2] & [technology element] & [requirement it enables] & [novelty rationale]\\\hline
+\end{longtable}
+
+\section{TRL Assessment}
+\begin{guidance}
+  For each CTE: the assessed TRL, the demonstration environment achieved
+  (laboratory, relevant, operational), and the specific evidence artifacts.
+  State the relevant environment definition used for this system --- a
+  frequent finding is a ``relevant environment'' claim that omits stressing
+  conditions. Where the team and the program disagree, record both positions.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.5in}|p{1.3in}|p{2.0in}|p{1.0in}|}
+  \hline
+  \textbf{CTE} & \textbf{TRL} & \textbf{Environment Demonstrated} &
+  \textbf{Evidence (artifact, date)} & \textbf{Program Position}\\\hline\endhead
+  [CTE-1] & [6] & [relevant environment] & [test report no., demo, date] & [concur]\\\hline
+  [CTE-2] & [5] & [laboratory] & [artifact, date] & [assessed TRL 6]\\\hline
+\end{longtable}
+\subsection{Assessment Detail by CTE}
+[For each CTE, a short narrative: what was demonstrated, under what conditions,
+scaling from demonstration article to intended configuration, and remaining
+unknowns.]
+
+\section{Technology Maturation Plans}
+\begin{guidance}
+  For every CTE below the benchmark TRL, summarize the maturation plan: the
+  demonstrations that will close the gap, exit criteria, schedule, funding, and
+  the fallback (alternative technology or descoped requirement) if maturation
+  fails. Maturation events must appear in the IMS before the decision they
+  gate.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.6in}|p{1.2in}|p{0.9in}|p{1.2in}|}
+  \hline
+  \textbf{CTE} & \textbf{Maturation Actions} & \textbf{Exit Criteria} &
+  \textbf{Complete} & \textbf{Fallback}\\\hline\endhead
+  [CTE-2] & [demo in relevant env.] & [conditions met] & [Mon YYYY] & [alternative]\\\hline
+\end{longtable}
+
+\section{Conclusions}
+[Overall maturity finding relative to the decision criteria, and the assessment
+team's recommendation.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Assessment team independence documented; program-office role limited to evidence provision.
+  \item[$\square$] CTE identification covers the full architecture/WBS with screened-out candidates recorded.
+  \item[$\square$] Every TRL claim cites a dated evidence artifact and the demonstration environment.
+  \item[$\square$] ``Relevant environment'' defined for this system and applied consistently.
+  \item[$\square$] Maturation plans funded, scheduled in the IMS, and carrying fallbacks.
+  \item[$\square$] Disagreements between team and program positions recorded, not suppressed.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Technology Readiness Assessment Guidance/Guidebook}
+    (current edition).
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item 10 U.S.C.\ \S 4252 (Milestone B technology-maturity determination for MDAPs).
+\end{referencelist}
+\end{document}

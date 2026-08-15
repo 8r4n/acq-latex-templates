@@ -1,0 +1,161 @@
+%% TEMPLATE: Trade Study Report
+%% SOURCE: DI-SESS-81998 (Trade Study Report); systems engineering
+%%         trade-study practice per SE guidebooks. Verified 2026-08-14.
+%% DID: DI-SESS-81998
+\documentclass[mca]{dodacqdoc}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Trade Study Report: [Trade Study Title]}
+\DocShortName{[ACR]-TSR}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MOE}{Measure of Effectiveness}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  A trade study is defensible when the criteria, weights, and scoring scale
+  were fixed \emph{before} scoring, the alternatives were evaluated
+  consistently, and the recommendation survives sensitivity analysis. Verify
+  content against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Executive Summary}
+\begin{guidance}
+  One page: the question, the alternatives, the recommended alternative, the
+  decisive discriminators, and the decision this study supports.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose and Decision Supported}
+\subsection{Background}
+\subsection{Scope and Ground Rules}
+
+\section{Referenced Documents}
+
+\section{Problem Statement, Requirements, and Constraints}
+\begin{guidance}
+  State the trade question precisely. List binding requirements
+  (pass/fail screens) separately from preference criteria (weighted). An
+  alternative failing a screen is eliminated before scoring.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{3.2in}|p{1.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Requirement / Constraint (screen)} &
+  \textbf{Source}\\\hline\endhead
+  [SCR-1] & [mandatory requirement] & [spec/para.]\\\hline
+  [SCR-2] & [constraint, e.g., cost ceiling, schedule need date] &
+    [source]\\\hline
+\end{longtable}
+
+\section{Alternatives Considered}
+\begin{longtable}{|p{0.7in}|p{1.4in}|p{2.6in}|p{1.1in}|}
+  \hline
+  \textbf{Alt ID} & \textbf{Name} & \textbf{Description} &
+  \textbf{Screen Result}\\\hline\endhead
+  [ALT-A] & [name] & [description] & [passed]\\\hline
+  [ALT-B] & [name] & [description] & [passed]\\\hline
+  [ALT-C] & [name] & [description] & [eliminated: SCR-2]\\\hline
+\end{longtable}
+\subsection{Alternatives Eliminated Before Scoring}
+
+\section{Evaluation Criteria and Weights}
+\begin{guidance}
+  Criteria must be independent, measurable, and traceable to MOEs or program
+  priorities. Record who approved the weights and when --- before scoring.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{1.5in}|p{0.6in}|p{1.5in}|p{1.4in}|}
+  \hline
+  \textbf{Crit} & \textbf{Criterion} & \textbf{Weight} &
+  \textbf{Measure} & \textbf{Rationale}\\\hline\endhead
+  [C1] & [performance criterion] & [0.30] & [MOE, units] & [rationale]\\\hline
+  [C2] & [cost] & [0.25] & [lifecycle cost, \$M] & [rationale]\\\hline
+  [C3] & [schedule] & [0.20] & [months to IOC] & [rationale]\\\hline
+  [C4] & [risk] & [0.15] & [risk rating] & [rationale]\\\hline
+  [C5] & [supportability] & [0.10] & [measure] & [rationale]\\\hline
+\end{longtable}
+
+\section{Evaluation Methodology}
+\begin{guidance}
+  Define the scoring scale (e.g., 1--5 anchored descriptions), data sources
+  for each score (test data, vendor data, analysis, expert judgment), and how
+  scores were normalized. Note independent review of scores.
+\end{guidance}
+
+\section{Weighted Evaluation Matrix}
+\begin{longtable}{|p{1.3in}|c|c|c|c|c|}
+  \hline
+  \textbf{Criterion} & \textbf{Wt} &
+  \multicolumn{2}{c|}{\textbf{[ALT-A]}} &
+  \multicolumn{2}{c|}{\textbf{[ALT-B]}}\\\hline
+  & & \textbf{Score} & \textbf{Wtd} & \textbf{Score} &
+  \textbf{Wtd}\\\hline\endhead
+  [C1 performance] & [0.30] & [4] & [1.20] & [3] & [0.90]\\\hline
+  [C2 cost]        & [0.25] & [3] & [0.75] & [4] & [1.00]\\\hline
+  [C3 schedule]    & [0.20] & [4] & [0.80] & [4] & [0.80]\\\hline
+  [C4 risk]        & [0.15] & [3] & [0.45] & [4] & [0.60]\\\hline
+  [C5 support]     & [0.10] & [4] & [0.40] & [3] & [0.30]\\\hline
+  \textbf{Total}   & 1.00 & & \textbf{[3.60]} & & \textbf{[3.60]}\\\hline
+\end{longtable}
+
+\section{Sensitivity Analysis}
+\begin{guidance}
+  Show whether the ranking changes under plausible perturbations: vary each
+  weight $\pm$[20]\%, vary uncertain scores across their ranges, and note the
+  break-even points. A recommendation that flips under small perturbations
+  must be flagged to the decision maker.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.6in}|p{2.0in}|}
+  \hline
+  \textbf{Perturbation} & \textbf{Resulting Ranking} &
+  \textbf{Observation}\\\hline\endhead
+  [C2 weight +20\%] & [B $>$ A] & [ranking flips at weight = 0.28]\\\hline
+  [C1 score of A $-$1] & [B $>$ A] & [sensitive to performance data]\\\hline
+\end{longtable}
+
+\section{Risk Considerations}
+
+\section{Recommendation and Conclusions}
+\begin{guidance}
+  State the recommended alternative, the decisive discriminators, residual
+  risks and follow-on actions, and the decision forum/date at which the
+  recommendation will be adjudicated.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Scoring Data and Backup}
+\begin{guidance}
+  Raw scores by evaluator, data sources per score, and meeting minutes
+  establishing weights.
+\end{guidance}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-SESS-81998 as tailored in the
+    CDRL.
+  \item[$\square$] Criteria, weights, and scale approved before scoring;
+    approval documented.
+  \item[$\square$] Every score cites a data source in the backup appendix.
+  \item[$\square$] Weighted totals arithmetic checked; weights sum to 1.00.
+  \item[$\square$] Sensitivity analysis covers all weights and the most
+    uncertain scores.
+  \item[$\square$] Eliminated alternatives documented with the failed
+    screen.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-SESS-81998, \emph{Trade Study Report}.
+  \item DoW \emph{Systems Engineering Guidebook} (decision analysis
+    process).
+  \item [Program SEP / decision analysis plan].
+\end{referencelist}
+\end{document}

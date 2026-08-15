@@ -1,0 +1,144 @@
+%% TEMPLATE: Source Selection Plan (SSP)
+%% SOURCE: DoW Source Selection Procedures (DPC memorandum, current edition); FAR Subpart 15.3. Verified 2026-08-14.
+%% DID: n/a (source selection sensitive when populated -- see FAR 2.101/3.104)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Source Selection Plan}
+\DocShortName{[ACR]-SSP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / Contracting Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Populated SSPs contain source selection information: compile with the cui
+% class option and mark accordingly before circulating.
+
+\AddSignature{[SSA Name]}{Source Selection Authority}{[Office]}
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SSA}{Source Selection Authority}
+  \acro{SSAC}{Source Selection Advisory Council}
+  \acro{SSEB}{Source Selection Evaluation Board}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The DoW Source Selection Procedures require an SSA-approved SSP before
+  solicitation release for competitive FAR Part 15 acquisitions. Verify the
+  current edition of the procedures and any Component supplement --- your
+  contracting officer owns the final format and approval routing. The SSP,
+  Section~L, and Section~M (\texttt{templates/contracting/rfp-lm}) must remain
+  consistent word-for-word on factors and their relative importance.
+\end{guidance}
+
+\section{Introduction and Acquisition Description}
+[Describe the acquisition, estimated value, contract type, and schedule
+context. Reference the acquisition plan.]
+
+\section{Source Selection Organization}
+\begin{guidance}
+  Identify the SSA, SSAC (if used), SSEB chair and evaluation teams, advisors,
+  the contracting officer, and legal counsel. Show the reporting structure and
+  state each body's role: SSEB evaluates against Section~M only; SSAC compares
+  and advises; the SSA decides. Address nondisclosure agreements and conflict
+  of interest screening for every participant.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.8in}|p{2.6in}|}
+  \hline
+  \textbf{Role} & \textbf{Name / Position} & \textbf{Responsibility}\\\hline\endhead
+  SSA & [name/position] & [final decision; approves SSP]\\\hline
+  SSAC chair & [name/position] & [comparative analysis; advisory report]\\\hline
+  SSEB chair & [name/position] & [manages evaluation; consolidated report]\\\hline
+  Contracting Officer & [name] & [solicitation, exchanges, award]\\\hline
+  Legal counsel & [name] & [reviews at each decision point]\\\hline
+\end{longtable}
+
+\section{Evaluation Factors and Subfactors}
+\begin{guidance}
+  Mirror Section~M exactly. State the relative importance of factors and of
+  the non-cost factors compared with cost/price. Keep factors few and true
+  discriminators --- every factor must drive the decision.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{2.4in}|p{1.6in}|}
+  \hline
+  \textbf{Factor} & \textbf{Subfactors} & \textbf{Relative Importance}\\\hline\endhead
+  Technical & [subfactor 1; subfactor 2] & [e.g., most important]\\\hline
+  Past Performance & [recency/relevancy scope] & [e.g., less important than
+  Technical]\\\hline
+  Small Business Participation & [if applicable] & [importance]\\\hline
+  Cost/Price & [evaluated, not rated] & [e.g., all non-cost factors combined
+  are significantly more important than cost/price]\\\hline
+\end{longtable}
+
+\section{Evaluation Methodology and Rating Method}
+\begin{guidance}
+  State the source selection process (tradeoff, LPTA, or VATEP) and the rating
+  tables from the DoW Source Selection Procedures that apply: combined
+  technical/risk ratings (or separate technical and risk), past performance
+  confidence assessments, and small business participation ratings. Reproduce
+  the standard rating definitions verbatim from the current procedures ---
+  do not invent scales. Describe cost/price evaluation (realism, reasonableness)
+  and the documentation each team produces.
+\end{guidance}
+\subsection{Source Selection Process}
+\subsection{Rating Method}
+\subsection{Cost/Price Evaluation}
+\subsection{Exchanges and Competitive Range}
+
+\section{Schedule of Events}
+\begin{longtable}{|p{3.4in}|p{1.5in}|p{1.1in}|}
+  \hline
+  \textbf{Event} & \textbf{Responsible} & \textbf{Planned Date}\\\hline\endhead
+  SSP approved by SSA & [CO/SSA] & [date]\\\hline
+  Solicitation released & [CO] & [date]\\\hline
+  Proposals received & [offerors] & [date]\\\hline
+  Initial evaluation complete & [SSEB] & [date]\\\hline
+  Competitive range decision (if any) & [SSA] & [date]\\\hline
+  Final proposal revisions & [offerors] & [date]\\\hline
+  SSAC report / SSA decision brief & [SSAC] & [date]\\\hline
+  Source selection decision and award & [SSA/CO] & [date]\\\hline
+\end{longtable}
+
+\section{Securing Source Selection Information}
+[Marking, handling, storage, and release rules for source selection
+information; training and NDA requirements for the team.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Current edition of the DoW Source Selection Procedures and
+    Component supplement verified.
+  \item[$\square$] Factors/subfactors and relative importance identical to
+    Section~M.
+  \item[$\square$] Rating definitions copied verbatim from the procedures.
+  \item[$\square$] All participants identified, NDAs and COI screens planned.
+  \item[$\square$] Legal and contracting officer coordination complete; SSA
+    signature obtained before solicitation release.
+  \item[$\square$] Document marked and safeguarded as source selection
+    information once populated.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW Source Selection Procedures, Defense Pricing and Contracting
+    (current edition).
+  \item FAR Subpart 15.3, \emph{Source Selection}.
+  \item DFARS 215.3 and PGI 215.3.
+\end{referencelist}
+\end{document}

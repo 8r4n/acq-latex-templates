@@ -1,0 +1,38 @@
+%% TEMPLATE: Program status quad chart (single-frame briefing)
+%% SOURCE: DoW/AAF program-review quad-chart conventions. Verified 2026-08-14.
+%% DID: n/a (briefing product)
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\title{[Program] Quad Chart}
+\subtitle{[As-of date / reporting period]}
+\author[\lbrack Office\rbrack]{[Program Office]}
+\date[\lbrack date\rbrack]{[Date]}
+
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+
+\begin{frame}{[Program] --- Program Status}
+  \quadchart
+    {Performance}{%
+      \begin{itemize}
+        \item \relax[KPP/KSA or objective status vs.\ threshold]
+        \item \relax[Technical highlight or issue this period]
+      \end{itemize}}
+    {Schedule}{%
+      \begin{itemize}
+        \item \relax[Next major event, date, on/behind plan]
+        \item \relax[Critical-path driver]
+      \end{itemize}}
+    {Cost}{%
+      \begin{itemize}
+        \item \relax[Current estimate vs.\ baseline/target]
+        \item \relax[Obligation/expenditure status vs.\ goals]
+      \end{itemize}}
+    {Risks \& Actions}{%
+      \begin{itemize}
+        \item \relax[Top risk, trend, mitigation]
+        \item \relax[Help needed / decision requested]
+      \end{itemize}}
+\end{frame}
+\end{document}

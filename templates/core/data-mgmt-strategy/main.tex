@@ -1,0 +1,146 @@
+%% TEMPLATE: Data Management Strategy (companion to the Intellectual Property Strategy)
+%% SOURCE: DoWI 5010.44, Intellectual Property (IP) Acquisition and Licensing; DoW IP Guidebook. Verified 2026-08-14.
+%% DID: n/a (strategy document; individual data deliveries use their own DIDs on the CDRL)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Data Management Strategy}
+\DocShortName{[ACR]-DMS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Data Manager]}{Program Data Manager}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{GFI}{Government-Furnished Information}
+  \acro{GPR}{Government Purpose Rights}
+  \acro{OMIT}{Operation, Maintenance, Installation, and Training (data)}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This strategy is the companion to the program's Intellectual Property
+  Strategy under DoWI 5010.44: the IP Strategy decides what rights the
+  government needs; this document decides what data the government actually
+  orders, in what format, where it is stored, and how it is kept current.
+  Reviewers look for data needs derived from lifecycle activities (sustainment,
+  re-competition, test) --- not a wish list of every DID in the index.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, relationship to the IP Strategy, LCSP, and product support strategy,
+  and the data management organization (program data manager, configuration
+  management, CDRL administration).
+\end{guidance}
+\subsection{Scope and Relationship to the IP Strategy}
+[What this document governs; where license-rights decisions are recorded.]
+\subsection{Data Management Roles}
+[Data manager, CDRL administrators, repository owners, approval workflow.]
+
+\section{Data Needs by Lifecycle Phase}
+\begin{guidance}
+  For each phase, state the government activities that require data and derive
+  the data needs from them: e.g., EMD design reviews require model and drawing
+  access; production re-compete requires a validated TDP; organic sustainment
+  requires OMIT data and software documentation. Tie each need to the planned
+  product-support and re-competition decisions in the acquisition strategy.
+\end{guidance}
+\subsection{Technology Maturation / Risk Reduction}
+[Data needed to evaluate designs and preserve competition.]
+\subsection{Engineering and Manufacturing Development}
+[Design disclosure, review artifacts, test data, software documentation.]
+\subsection{Production and Deployment}
+[TDP validation, manufacturing data, acceptance test data.]
+\subsection{Operations and Support}
+[OMIT data, provisioning data, software sustainment artifacts, and data
+supporting depot standup or re-competition.]
+
+\section{Deliverable Data}
+\begin{guidance}
+  The authoritative list is the contract CDRL; summarize here the principal
+  data deliverables, their format standards, delivery repository, and update
+  cycle. Prefer delivery of source/native formats into government-controlled
+  repositories over contractor-hosted access alone. Reviewers check formats are
+  usable (native CAD/model formats, not just PDF) and that rights markings on
+  delivery are verified.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{0.9in}|p{1.1in}|p{1.2in}|p{0.8in}|}
+  \hline
+  \textbf{Data Item} & \textbf{DID / Spec} & \textbf{Format} &
+  \textbf{Repository} & \textbf{Update}\\\hline\endhead
+  [Technical Data Package] & [DID no.] & [native CAD + PDF] & [repository] & [per ECP]\\\hline
+  [Software documentation] & [DID no.] & [format] & [repository] & [per build]\\\hline
+  [Test reports] & [DID no.] & [format] & [repository] & [per event]\\\hline
+\end{longtable}
+
+\section{Government-Furnished Information}
+\begin{guidance}
+  List the GFI the government must provide to contractors, the source office,
+  need dates, and any restrictions --- late or defective GFI is a standing
+  claim risk. Include the process for GFI configuration control.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.2in}|p{1.0in}|p{1.6in}|}
+  \hline
+  \textbf{GFI Item} & \textbf{Source Office} &
+  \textbf{Need Date} & \textbf{Restrictions / Notes}\\\hline\endhead
+  [item] & [office] & [Mon YYYY] & [handling/limitations]\\\hline
+\end{longtable}
+
+\section{Data Repositories, Access, and Protection}
+\begin{guidance}
+  Identify the repositories of record, access control by user community
+  (government, support contractors with non-disclosure agreements), marking
+  verification on receipt, and protection consistent with distribution
+  statements and the PPP/CUI requirements.
+\end{guidance}
+[Repositories, access model, receipt inspection, and marking-challenge process.]
+
+\section{Data Rights Verification and Markings Management}
+[Process for reviewing asserted restrictions, challenging nonconforming
+markings, and recording license rights received; coordination with legal
+counsel and the contracting officer.]
+
+\section{Strategy Maintenance}
+[Update triggers: contract awards, milestone reviews, product-support decisions,
+and IP Strategy updates.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every data need traces to a lifecycle activity or decision (sustainment, re-compete, test).
+  \item[$\square$] Deliverable table consistent with the current CDRL and the IP Strategy rights positions.
+  \item[$\square$] Formats specified as usable native formats where reprocurement or organic support is planned.
+  \item[$\square$] GFI list coordinated with source offices; need dates support the contract schedule.
+  \item[$\square$] Repositories of record named with access control and marking-verification process.
+  \item[$\square$] Marking-challenge and rights-verification process documented with counsel involvement.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5010.44, \emph{Intellectual Property (IP) Acquisition and Licensing}.
+  \item DoW, \emph{Intellectual Property Guidebook} (current edition).
+  \item DFARS Subparts 227.71/227.72 and 252.227-7013/-7014 (technical data and
+    software rights clauses).
+\end{referencelist}
+\end{document}

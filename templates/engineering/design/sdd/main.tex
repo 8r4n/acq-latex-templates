@@ -1,0 +1,158 @@
+%% TEMPLATE: Software Design Description (SDD)
+%% SOURCE: DI-IPSC-81435 (Software Design Description); MIL-STD-498 heritage
+%%         outline. Verified 2026-08-14.
+%% DID: DI-IPSC-81435
+\documentclass[mca]{dodacqdoc}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Software Design Description: [CSCI Name]}
+\DocShortName{[ACR]-SDD}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CSC}{Computer Software Component}
+  \acro{CSCI}{Computer Software Configuration Item}
+  \acro{CSU}{Computer Software Unit}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The SDD describes the design of one CSCI: CSCI-wide decisions, the
+  architectural decomposition into components, detailed unit design, and
+  traceability back to the SRS. Outline follows DI-IPSC-81435 --- verify
+  against the DID as tailored in the CDRL. If interface or database design is
+  delivered separately (IDD, DBDD), reference those documents instead of
+  duplicating them here.
+\end{guidance}
+
+\section{Scope}
+\subsection{Identification}
+This document describes the design of [CSCI name], [project-unique
+identifier], which satisfies [SRS document number].
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{CSCI-Wide Design Decisions}
+\begin{guidance}
+  Decisions about the CSCI's behavior and constraints that are not visible in
+  the decomposition: inputs/outputs behavior, response to abnormal
+  conditions, selected languages/frameworks, reuse and COTS choices, safety
+  and security design conventions, and margins (timing, memory).
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.2in}|p{2.6in}|}
+  \hline
+  \textbf{Decision} & \textbf{Description} & \textbf{Rationale}\\\hline\endhead
+  [DD-01] & [language/runtime selection] & [rationale]\\\hline
+  [DD-02] & [error-handling convention] & [rationale]\\\hline
+\end{longtable}
+
+\section{CSCI Architectural Design}
+\subsection{CSCI Components}
+\begin{guidance}
+  Identify each component (CSC), its purpose, and its static relationships.
+  Include an architecture diagram; the table below is the authoritative
+  component list and is the target of the traceability table in
+  Section~\ref{sec:trace}.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{1.6in}|p{2.4in}|p{0.9in}|}
+  \hline
+  \textbf{CSC ID} & \textbf{Component Name} & \textbf{Purpose} &
+  \textbf{Detail In}\\\hline\endhead
+  [CSC-01] & [name] & [purpose] & [\S\ref{sec:detail}]\\\hline
+  [CSC-02] & [name] & [purpose] & [5.x]\\\hline
+  [CSC-03] & [name] & [purpose] & [5.x]\\\hline
+\end{longtable}
+\subsection{Concept of Execution}
+\begin{guidance}
+  Dynamic behavior: tasks/threads/processes, priorities, scheduling,
+  intercomponent data and control flow, and timing budgets.
+\end{guidance}
+\subsection{Interface Design}
+\begin{guidance}
+  Internal interfaces between CSCs and external interfaces of the CSCI. If an
+  IDD (DI-IPSC-81436) exists, reference it and summarize only.
+\end{guidance}
+
+\section{CSCI Detailed Design}\label{sec:detail}
+\begin{guidance}
+  One subsection per component: constituent units (CSUs), unit purpose,
+  algorithms, data structures, error handling, and constraints. Replicate the
+  pattern below for each CSC in the component table.
+\end{guidance}
+\subsection{[CSC-01]: [Component Name]}
+\subsubsection{Unit Design}
+\begin{longtable}{|p{0.9in}|p{1.5in}|p{2.4in}|p{0.9in}|}
+  \hline
+  \textbf{Unit} & \textbf{Name} & \textbf{Function} &
+  \textbf{Source File}\\\hline\endhead
+  [CSU-01-1] & [unit name] & [function] & [file]\\\hline
+\end{longtable}
+\subsubsection{Algorithms and Data Structures}
+\subsection{[CSC-02]: [Component Name]}
+
+\section{Database Design}
+\begin{guidance}
+  If the CSCI uses a database and no separate DBDD (DI-IPSC-81437) is on
+  contract, describe the schema, entities, and access design here; otherwise
+  reference the DBDD.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.6in}|p{1.6in}|p{1.2in}|}
+  \hline
+  \textbf{Entity / Table} & \textbf{Key Attributes} & \textbf{Purpose} &
+  \textbf{Accessed By}\\\hline\endhead
+  [entity] & [attributes] & [purpose] & [CSC-01]\\\hline
+\end{longtable}
+
+\section{Requirements Traceability}\label{sec:trace}
+\begin{guidance}
+  Two-way trace: every SRS requirement allocates to at least one component,
+  and every component traces to at least one requirement (or is justified as
+  design-internal). Generate from the requirements-management tool where
+  possible.
+\end{guidance}
+\begin{longtable}{|p{1.1in}|p{2.4in}|p{1.6in}|}
+  \hline
+  \textbf{SRS Req ID} & \textbf{Requirement Summary} &
+  \textbf{Design Component(s)}\\\hline\endhead
+  [SRS-0010] & [summary] & [CSC-01]\\\hline
+  [SRS-0020] & [summary] & [CSC-01, CSC-03]\\\hline
+  [SRS-0030] & [summary] & [CSC-02]\\\hline
+\end{longtable}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Outline verified against DI-IPSC-81435 as tailored in the
+    CDRL.
+  \item[$\square$] Every CSC in the component table has a detailed-design
+    subsection.
+  \item[$\square$] Traceability covers 100\% of SRS requirements; orphan
+    components justified.
+  \item[$\square$] Concept of execution consistent with timing/memory budgets
+    in Section~3.
+  \item[$\square$] IDD/DBDD referenced rather than duplicated where on
+    contract.
+  \item[$\square$] Design matches the as-built code baseline identified in
+    the change record.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81435, \emph{Software Design Description (SDD)}.
+  \item MIL-STD-498 (heritage), \emph{Software Development and
+    Documentation}.
+  \item [SRS for this CSCI]; [IDD/DBDD if on contract].
+\end{referencelist}
+\end{document}

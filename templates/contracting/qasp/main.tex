@@ -1,0 +1,136 @@
+%% TEMPLATE: Quality Assurance Surveillance Plan (QASP)
+%% SOURCE: FAR Subpart 46.4 (Government Contract Quality Assurance); FAR 37.604. Verified 2026-08-14.
+%% DID: n/a (Government-owned surveillance document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Quality Assurance Surveillance Plan}
+\DocShortName{[ACR]-QASP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity / Contracting Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\AddSignature{[COR]}{Contracting Officer's Representative}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AQL}{Acceptable Quality Level}
+  \acro{CPARS}{Contractor Performance Assessment Reporting System}
+  \acro{QASP}{Quality Assurance Surveillance Plan}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The QASP is a living, Government-owned document (FAR 46.401): it says what
+  will be surveilled, how, how often, by whom, and what happens when
+  performance misses the AQL. It is developed with the PWS
+  (\texttt{templates/contracting/pws}) --- the surveillance matrix here must
+  mirror the PWS Performance Requirements Summary. Your contracting officer
+  owns the final format and any payment-deduction methodology.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose}
+[State that this QASP describes how the Government will monitor contractor
+performance under contract [number] and PWS dated [date].]
+\subsection{Scope}
+[Services covered; the QASP evaluates outcomes against PWS standards and does
+not direct contractor work.]
+
+\section{Roles and Responsibilities}
+\begin{guidance}
+  Identify by position, not name: the contracting officer (only official who
+  may direct changes or take contractual remedies), the COR (day-to-day
+  surveillance and documentation, within delegation letter limits), and any
+  technical inspectors. State how surveillance results flow to the contracting
+  officer and into CPARS.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{4.4in}|}
+  \hline
+  \textbf{Role} & \textbf{Responsibility}\\\hline\endhead
+  Contracting Officer & [contractual remedies, QASP approval and changes]\\\hline
+  COR & [conduct surveillance, document results, monthly report]\\\hline
+  [Technical inspector] & [assist COR per appointment]\\\hline
+\end{longtable}
+
+\section{Surveillance Methods}
+\begin{guidance}
+  Define each method used in the matrix: 100\% inspection (reserve for
+  critical, low-volume outputs), random sampling (state the sampling plan and
+  confidence basis), periodic inspection, and customer feedback (validated
+  complaints only). Surveillance intensity should track risk and past
+  performance --- say how it can be increased or relaxed.
+\end{guidance}
+
+\section{Surveillance Matrix}
+\begin{guidance}
+  One row per PWS performance objective; rows must match the PWS Performance
+  Requirements Summary one-for-one. The incentive/deduction column states the
+  consequence when observed quality falls below the AQL --- coordinate any
+  payment-deduction schedule with the contracting officer and legal counsel.
+\end{guidance}
+\begin{longtable}{|p{1.0in}|p{1.1in}|p{0.55in}|p{0.95in}|p{0.75in}|p{1.0in}|}
+  \hline
+  \textbf{Performance Objective (PWS ref)} & \textbf{Standard} &
+  \textbf{AQL} & \textbf{Method} & \textbf{Frequency} &
+  \textbf{Incentive / Deduction}\\\hline\endhead
+  [3.1 objective] & [measurable standard] & [95\%] & [random sampling] &
+  [monthly] & [deduction formula / CPARS impact]\\\hline
+  [3.2 objective] & [standard] & [AQL] & [periodic inspection] & [quarterly] &
+  [remedy]\\\hline
+  [3.x objective] & [standard] & [AQL] & [customer feedback] & [continuous] &
+  [remedy]\\\hline
+\end{longtable}
+
+\section{Documentation and Performance Reporting}
+\begin{guidance}
+  Identify the surveillance record forms, where results are filed, the monthly
+  COR report to the contracting officer, and the process for acceptable and
+  unacceptable performance: notice to the contractor, contractor corrective
+  action / root-cause response, re-performance or deduction, and escalation.
+\end{guidance}
+\subsection{Surveillance Records}
+\subsection{Handling Unacceptable Performance}
+\subsection{Annual QASP Review and Revision}
+[The QASP is reviewed at least [annually] and on any PWS change; revisions are
+approved by the contracting officer.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Surveillance matrix matches the PWS Performance
+    Requirements Summary one-for-one.
+  \item[$\square$] Every method in the matrix is defined in Section 3,
+    including sampling plans.
+  \item[$\square$] COR delegation letter supports the assigned surveillance
+    duties.
+  \item[$\square$] Deduction/incentive methodology coordinated with the
+    contracting officer and legal.
+  \item[$\square$] Record forms and filing location identified.
+  \item[$\square$] Review/update cycle stated; QASP remains a Government
+    (not contract) document unless the contracting officer directs otherwise.
+\end{itemize}
+
+\begin{referencelist}
+  \item FAR Subpart 46.4, \emph{Government Contract Quality Assurance}.
+  \item FAR 37.604, \emph{Quality Assurance Surveillance Plans}.
+  \item DoW COR Handbook.
+\end{referencelist}
+\end{document}

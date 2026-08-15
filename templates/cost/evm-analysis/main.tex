@@ -1,0 +1,153 @@
+%% TEMPLATE: Earned Value Management (EVM) and Schedule Analysis Report
+%% SOURCE: DoW Earned Value Management Implementation Guide (EVMIG), OUSD(A&S)/DCMA; EIA-748 EVMS guidelines context. Verified 2026-08-14.
+%% DID: DI-MGMT-81861B (IPMDAR) governs contractor data feeding this analysis
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{EVM and Schedule Analysis Report --- [Reporting Period]}
+\DocShortName{[ACR]-EVM}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Contract analyzed]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program analysis cell / EVM analyst]}
+\POC{[Analyst, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Contractor cost data is typically proprietary/CUI: consider [mca,cui].
+
+\AddSignature{[Analyst]}{EVM Analyst}{[Office]}
+\AddSignature{[PM]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{BAC}{Budget at Completion}
+  \acro{EAC}{Estimate at Completion}
+  \acro{VAC}{Variance at Completion}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This report analyzes contractor IPMDAR data (DI-MGMT-81861B) using EVMIG
+  conventions. State the data date, the dataset analyzed (contract, CLINs,
+  reporting level), and any known data-quality issues (e.g., retroactive
+  changes, freeze-period violations) before drawing conclusions from the
+  numbers.
+\end{guidance}
+
+\section{Reporting Period and Data Overview}
+\begin{guidance}
+  Contract identification, period of performance, data date, negotiated cost /
+  BAC / total allocated budget, management reserve balance and usage this
+  period, and baseline changes (approved changes, any over-target baseline).
+\end{guidance}
+\subsection{Contract and Baseline Status}
+\subsection{Data Quality Notes}
+
+\section{Performance Trends (CPI/SPI)}
+\begin{guidance}
+  Show at least six periods of cumulative and current-period indices. Under
+  EVMIG conventions, flag cumulative CPI or SPI outside 0.95--1.05 for
+  management attention, and note that cumulative CPI rarely improves after the
+  20\% complete point --- treat favorable current-period blips skeptically.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{0.8in}|p{0.8in}|p{0.8in}|p{0.7in}|p{0.7in}|p{0.7in}|}
+  \hline
+  \textbf{Period} & \textbf{BCWS} & \textbf{BCWP} & \textbf{ACWP} &
+  \textbf{CPI cum} & \textbf{SPI cum} & \textbf{\% Comp}\\\hline\endhead
+  [FYxx-Mmm] & [value] & [value] & [value] & [x.xx] & [x.xx] & [xx]\\\hline
+  [FYxx-Mmm] & [value] & [value] & [value] & [x.xx] & [x.xx] & [xx]\\\hline
+  [FYxx-Mmm] & [value] & [value] & [value] & [x.xx] & [x.xx] & [xx]\\\hline
+\end{longtable}
+
+\section{Variance Analysis by WBS Element}
+\begin{guidance}
+  Analyze elements breaching the contract's variance thresholds (cost and
+  schedule, cumulative and at-completion). For each: root cause (not
+  restatement of the variance), impact on total contract and key events, and
+  the corrective action with its owner. Trace element numbering to the
+  MIL-STD-881F CWBS.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{0.7in}|p{0.7in}|p{1.9in}|p{1.7in}|}
+  \hline
+  \textbf{WBS} & \textbf{CV cum} & \textbf{SV cum} & \textbf{Root Cause} &
+  \textbf{Impact}\\\hline\endhead
+  [1.1.1] & [-\$x.x M] & [-\$x.x M] & [e.g., rework from failed qual test] &
+    [drives CDR slip risk]\\\hline
+  [1.1.4] & [+\$x.x M] & [-\$x.x M] & [e.g., late GFE receipt] &
+    [recoverable within MR]\\\hline
+  [1.4] & [-\$x.x M] & [\$0.0 M] & [e.g., test asset overtime] &
+    [EAC growth \$x M]\\\hline
+\end{longtable}
+
+\section{Schedule Analysis}
+\begin{guidance}
+  IMS health and critical-path assessment: current critical path and drivers,
+  total float trends on key events, baseline execution index / hit rate if
+  used, and schedule risk assessment results. Reconcile SPI with critical-path
+  reality --- SPI near 1.0 can mask a slipping critical path.
+\end{guidance}
+\subsection{Critical Path and Drivers}
+\subsection{Float and Key Event Forecasts}
+
+\section{Estimate at Completion}
+\begin{guidance}
+  Compare the contractor EAC with independent EACs computed per EVMIG
+  practice; explain divergence. The program's position EAC must state which
+  method (or blend) it rests on and why that performance factor is credible
+  for the remaining work.
+\end{guidance}
+\begin{longtable}{|p{2.2in}|p{1.1in}|p{1.1in}|p{1.3in}|}
+  \hline
+  \textbf{EAC Method} & \textbf{EAC (\$M)} & \textbf{VAC (\$M)} &
+  \textbf{Notes}\\\hline\endhead
+  [Contractor reported EAC] & [value] & [value] & [basis stated?]\\\hline
+  [CPI-based: BAC/CPI] & [value] & [value] & [statistical floor]\\\hline
+  [Composite: CPI \(\times\) SPI factor] & [value] & [value] & [schedule-adjusted]\\\hline
+  [Analyst bottom-up] & [value] & [value] & [remaining-work review]\\\hline
+  \textbf{Program position EAC} & [value] & [value] & [method + rationale]\\\hline
+\end{longtable}
+
+\section{Corrective Actions and Management Response}
+\begin{guidance}
+  Consolidate corrective actions from the variance analysis with owner, due
+  date, and status; note items elevated to program risk and any requested
+  government action (e.g., baseline review, MR posture).
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{2.4in}|p{1.2in}|p{0.9in}|p{0.8in}|}
+  \hline
+  \textbf{WBS} & \textbf{Corrective Action} & \textbf{Owner} &
+  \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [1.1.1] & [action] & [owner] & [date] & [open]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Data date and IPMDAR dataset identified; data-quality issues disclosed.
+  \item[$\square$] All threshold-breaching WBS elements have root cause, impact, and action.
+  \item[$\square$] Independent EACs computed by at least two methods and reconciled with contractor EAC.
+  \item[$\square$] SPI narrative reconciled with critical-path analysis.
+  \item[$\square$] MR usage this period explained and remaining MR assessed against risk.
+  \item[$\square$] Contractor-proprietary data marked and distribution-controlled.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(A\&S)/DCMA, \emph{DoW Earned Value Management Implementation Guide (EVMIG)}.
+  \item EIA-748, \emph{Earned Value Management Systems}.
+  \item DI-MGMT-81861B, \emph{Integrated Program Management Data and Analysis Report}.
+\end{referencelist}
+\end{document}

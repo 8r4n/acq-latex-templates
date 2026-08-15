@@ -1,0 +1,114 @@
+%% TEMPLATE: MTA Transition Plan
+%% SOURCE: DoWI 5000.80, Operation of the Middle Tier of Acquisition, 2019 (transition planning expectations). Verified 2026-08-14.
+%% DID: n/a (pathway document)
+\documentclass[mta]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{MTA Transition Plan}
+\DocShortName{[ACR]-TP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{[MTA Rapid Prototyping / Rapid Fielding]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Decision Authority]}{MTA Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MTA}{Middle Tier of Acquisition}
+\end{acronymtable}
+\startmainmatter
+
+\section{Purpose}
+\begin{guidance}
+  DoWI 5000.80 expects transition planning from MTA program start, not at the
+  end. State the MTA effort, its completion date, and the decision this plan
+  supports.
+\end{guidance}
+[MTA effort, completion date, and the transition decision supported.]
+
+\section{Destination Pathway Decision}
+\begin{guidance}
+  Identify the intended destination and its basis: another AAF pathway (e.g.,
+  MCA at the appropriate entry point, Software Acquisition, or a follow-on
+  MTA effort where permitted), direct fielding and sustainment, or
+  termination. Record the decision authority for the destination pathway, the
+  evidence the decision will rest on, and the planned decision date.
+\end{guidance}
+[Intended destination, alternatives considered, decision authority, evidence
+basis, and decision date.]
+
+\section{Documentation Bridge}
+\begin{guidance}
+  Map each MTA artifact to the artifact required at the destination pathway's
+  entry point, so nothing is rebuilt from scratch and gaps are visible early.
+  Verify the destination's required set against its governing DoWI and the
+  tailoring approved by the destination decision authority.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.9in}|p{1.2in}|p{0.8in}|}
+  \hline
+  \textbf{MTA Artifact} & \textbf{Destination Artifact} & \textbf{OPR} &
+  \textbf{Due}\\\hline\endhead
+  MTA acquisition strategy & [Acquisition Strategy per destination DoWI] & [office] & [date]\\ \hline
+  MTA cost estimate & [program cost estimate / CARD] & [office] & [date]\\ \hline
+  Prototype test/demo results & [T\&E strategy / TEMP inputs] & [office] & [date]\\ \hline
+  Requirement document ([type]) & [validated capability document] & [sponsor] & [date]\\ \hline
+  [Cybersecurity artifacts] & [PPP with Cybersecurity Strategy] & [office] & [date]\\ \hline
+  [Sustainment approach] & [LCSP] & [office] & [date]\\ \hline
+\end{longtable}
+
+\section{Transition Schedule}
+\begin{guidance}
+  Sequence from the culminating MTA event through the destination pathway's
+  first decision point, including funding-line transitions (RDT\&E to
+  procurement, program-element changes) and contract-vehicle handoffs.
+\end{guidance}
+\begin{longtable}{|p{2.8in}|p{1.4in}|p{1.6in}|}
+  \hline
+  \textbf{Event} & \textbf{Date} & \textbf{Owner}\\\hline\endhead
+  [Culminating MTA event] & [date] & [office]\\ \hline
+  [Transition decision review] & [date] & [decision authority]\\ \hline
+  [Destination pathway entry decision] & [date] & [decision authority]\\ \hline
+\end{longtable}
+
+\section{Resources and Workforce}
+\begin{guidance}
+  Identify funding across the transition (avoiding a gap between MTA
+  completion and destination-pathway start) and the program-office workforce
+  and contracts that carry over.
+\end{guidance}
+[Funding bridge, workforce, and contract-vehicle continuity.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Destination pathway and its decision authority confirmed in writing.
+  \item[$\square$] Documentation bridge covers every destination entry requirement or notes approved tailoring.
+  \item[$\square$] No funding gap between MTA completion and destination start.
+  \item[$\square$] Transition decision date precedes the 5-year MTA completion limit.
+  \item[$\square$] Requirement sponsor concurs with the destination capability document plan.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.80, \emph{Operation of the Middle Tier of Acquisition (MTA)}, 2019.
+  \item DoWI 5000.02, \emph{Operation of the Adaptive Acquisition Framework}.
+  \item \relax[Destination pathway DoWI, e.g., DoWI 5000.85.]
+\end{referencelist}
+\end{document}

@@ -1,0 +1,139 @@
+%% TEMPLATE: Market Research Report (MRR)
+%% SOURCE: FAR Part 10 (Market Research); DFARS 210.001 and DoW Market Research Guide conventions. Verified 2026-08-14.
+%% DID: n/a (pre-award planning document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Market Research Report}
+\DocShortName{[ACR]-MRR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity / Contracting Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Preparer]}{Market Research Lead}{[Office]}
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MRR}{Market Research Report}
+  \acro{NAICS}{North American Industry Classification System}
+  \acro{SBA}{Small Business Administration}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  FAR Part 10 prescribes market research policy but not a report format; your
+  contracting officer owns the final format and depth. This template captures
+  the questions a contracting officer, competition advocate, and small
+  business specialist will ask. Scale the effort to the dollar value and
+  complexity of the acquisition.
+\end{guidance}
+
+\section{Purpose and Requirement Description}
+\begin{guidance}
+  Describe the supplies or services, the anticipated dollar value, the NAICS
+  code and size standard, and the acquisition decision this research supports
+  (new requirement, follow-on, set-aside determination, commercial-product
+  determination under FAR Part 12).
+\end{guidance}
+[Describe the requirement and the decision this research informs.]
+
+\section{Market Research Methodology}
+\subsection{Sources and Techniques Investigated}
+\begin{guidance}
+  FAR 10.002(b)(2) lists acceptable techniques: contacting knowledgeable
+  individuals, RFIs/sources-sought (see
+  \texttt{templates/contracting/rfi}), reviewing recent procurement history,
+  querying Government and commercial databases, industry days, and reviewing
+  catalogs/product literature. Record what you actually did and when.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.7in}|p{1.0in}|p{1.5in}|}
+  \hline
+  \textbf{Technique / Source} & \textbf{What Was Examined} &
+  \textbf{Date(s)} & \textbf{Key Result}\\\hline\endhead
+  Sources-sought notice & [SAM.gov notice ID] & [date] & [responses: N total,
+  n small business]\\\hline
+  Database query & [SAM.gov, DSBS, GSA schedules] & [date] & [findings]\\\hline
+  Procurement history & [prior contract numbers] & [date] & [findings]\\\hline
+  Industry engagement & [industry day, one-on-ones] & [date] & [findings]\\\hline
+\end{longtable}
+
+\section{Results}
+\subsection{Capabilities Found in the Marketplace}
+\begin{guidance}
+  Summarize which firms (or classes of firms) can satisfy the requirement,
+  with what customary terms, delivery times, warranties, and customization
+  practices. Note commercial products or services that could meet the need
+  as-is or modified.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.1in}|p{1.7in}|p{1.5in}|}
+  \hline
+  \textbf{Source} & \textbf{Business Size} & \textbf{Relevant Capability} &
+  \textbf{Basis of Assessment}\\\hline\endhead
+  [firm or class of firms] & [small/other] & [capability summary] &
+  [response, database, history]\\\hline
+\end{longtable}
+\subsection{Commerciality Assessment}
+[State whether commercial products/services, or nondevelopmental items, can
+meet the requirement, and the evidence.]
+\subsection{Small Business Considerations}
+\begin{guidance}
+  Address the number and capability of small business concerns identified
+  (including SDVOSB, HUBZone, WOSB, 8(a)) and whether the results support a
+  set-aside under FAR 19.502-2. Coordinate with the small business specialist
+  and document their input.
+\end{guidance}
+
+\section{Conclusions and Recommendations}
+\begin{guidance}
+  State the conclusions the acquisition team will rely on: extent of
+  competition expected, recommended set-aside decision, commerciality
+  determination support, and impacts on the acquisition plan, product
+  description, and contract type. Conclusions must trace to the results above.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item [Conclusion on availability of capable sources.]
+  \item [Conclusion on small business set-aside potential.]
+  \item [Conclusion on commerciality.]
+  \item [Recommended acquisition approach impacts.]
+\end{itemize}
+
+\section{Preparers and Participants}
+[Name, role, and organization of each participant in the research.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Report format confirmed with the contracting officer.
+  \item[$\square$] Every conclusion traces to a documented technique in the
+    sources-investigated table.
+  \item[$\square$] Small business specialist input documented.
+  \item[$\square$] Sources-sought/RFI responses summarized (raw responses
+    retained in the contract file).
+  \item[$\square$] Research is current (generally within 12--18 months of
+    solicitation; confirm local standard).
+  \item[$\square$] NAICS code and size standard verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item FAR Part 10, \emph{Market Research}.
+  \item FAR 19.502-2, \emph{Total Small Business Set-Asides}.
+  \item DoW, \emph{Market Research Guide for Acquisition Professionals}.
+\end{referencelist}
+\end{document}

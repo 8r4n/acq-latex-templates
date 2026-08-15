@@ -1,0 +1,142 @@
+%% TEMPLATE: Reliability & Maintainability Allocations, Assessments, and Predictions Report
+%% SOURCE: DoW RAM-C Report Manual (2017); MIL-HDBK-338B; MIL-HDBK-189C (reliability growth); legacy MIL-STD-785B conventions. Verified 2026-08-14.
+%% DID: cite the CDRL-invoked DID (e.g., legacy DI-R-7094/DI-R-7095 allocations/predictions series); verify against the current contract.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Reliability \& Maintainability Allocations and Predictions Report}
+\DocShortName{[ACR]-RM}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Review]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Contractor / Program Office R\&M Engineering]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[R\&M Lead]}{Reliability \& Maintainability Lead}{[Org]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{Ao}{Operational Availability}
+  \acro{MTBF}{Mean Time Between Failures}
+  \acro{MTTR}{Mean Time To Repair}
+  \acro{FRACAS}{Failure Reporting, Analysis, and Corrective Action System}
+  \acro{RAM-C}{Reliability, Availability, Maintainability, and Cost}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  State the report's purpose, the design baseline assessed, and how this report
+  updates the RAM-C rationale and supports the SEP and LCSP. Reviewers look for
+  traceability from sustainment KPP/KSA values to allocated and predicted
+  values at each indenture level.
+\end{guidance}
+
+\section{R\&M Requirements}
+\begin{guidance}
+  Tabulate the contractual and capability-document R\&M requirements: source
+  (CDD/CPD, specification paragraph), threshold and objective values, and
+  operating conditions/duty cycle each applies to. No requirement should appear
+  here that is not verifiable.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.1in}|p{1in}|p{1in}|p{1.2in}|}
+  \hline \textbf{Parameter} & \textbf{Source} & \textbf{Threshold} &
+  \textbf{Objective} & \textbf{Conditions}\\\hline\endhead
+  [MTBF / Ao / MTTR / MDT] & [spec para.] & [value] & [value] & [profile]\\\hline
+\end{longtable}
+
+\section{Reliability Allocations}
+\subsection{Allocation Methodology}
+\begin{guidance}
+  Describe the allocation method (equal apportionment, ARINC/feasibility-of-
+  objectives weighting, similarity to fielded systems) and the system model
+  (series/redundant reliability block diagram) used to roll allocations up.
+\end{guidance}
+\subsection{Allocation by Subsystem}
+\begin{longtable}{|p{1.6in}|p{1in}|p{1.1in}|p{1.1in}|p{1in}|}
+  \hline \textbf{Subsystem (WBS)} & \textbf{Allocated MTBF} &
+  \textbf{Allocated MTTR} & \textbf{Duty Cycle} & \textbf{Basis}\\\hline\endhead
+  [subsystem, WBS no.] & [hours] & [hours] & [\%] & [method]\\\hline
+\end{longtable}
+
+\section{Reliability and Maintainability Predictions}
+\subsection{Prediction Methods}
+\begin{guidance}
+  State the method per subsystem: parts count / parts stress (handbook), field
+  data on similar equipment, physics-of-failure, test data, or engineering
+  judgment --- and the data source vintage. Flag handbook-only predictions for
+  items with demonstrated field data available.
+\end{guidance}
+\subsection{Prediction Results}
+\begin{guidance}
+  Compare prediction to allocation for each subsystem; margin is
+  (predicted $-$ allocated)/allocated. Negative-margin rows require the
+  corrective action discussion in Section~\ref{sec:shortfalls}.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{0.9in}|p{0.9in}|p{0.8in}|p{0.7in}|p{1in}|}
+  \hline \textbf{Subsystem} & \textbf{Allocated} & \textbf{Predicted} &
+  \textbf{Method} & \textbf{Margin} & \textbf{Data Source}\\\hline\endhead
+  [subsystem] & [value] & [value] & [method] & [\%] & [source, date]\\\hline
+\end{longtable}
+
+\section{Shortfalls and Corrective Actions}\label{sec:shortfalls}
+\begin{guidance}
+  For every subsystem whose prediction does not meet its allocation: driver
+  failure modes (link to FMECA), planned design or derating changes, and
+  expected recovery date. Reviewers expect this section to be non-empty on any
+  real program.
+\end{guidance}
+
+\section{Reliability Growth Status}
+\begin{guidance}
+  Show the planned growth curve (MIL-HDBK-189C model and parameters), current
+  demonstrated point estimate with confidence bounds, test hours accumulated
+  vs.\ planned, and whether the program remains on the planning curve. Include
+  the curve figure when available and summarize FRACAS open/closed corrective
+  actions driving growth.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.1in}|p{1.1in}|p{1.1in}|p{1.2in}|}
+  \hline \textbf{Milestone} & \textbf{Planned MTBF} & \textbf{Demonstrated} &
+  \textbf{Test Hours} & \textbf{On/Off Curve}\\\hline\endhead
+  [event] & [value] & [value, CI] & [actual/planned] & [status]\\\hline
+\end{longtable}
+
+\section{Conclusions and Recommendations}
+\begin{guidance}
+  Bottom line: likelihood of meeting threshold R\&M requirements at IOT\&E,
+  key risks, and recommended actions with owners.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Requirements table traces to current CDD/CPD and specification values.
+  \item[$\square$] Allocations roll up mathematically to the system requirement.
+  \item[$\square$] Every prediction lists its method and data source vintage.
+  \item[$\square$] All negative margins have corrective actions with dates and owners.
+  \item[$\square$] Growth curve status consistent with latest scored test data (FRACAS reconciled).
+  \item[$\square$] Results coordinated with RAM-C update, SEP, and LCSP owners.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW, \emph{Reliability, Availability, Maintainability, and Cost
+    (RAM-C) Rationale Report Manual}, 2017.
+  \item MIL-HDBK-338B, \emph{Electronic Reliability Design Handbook}.
+  \item MIL-HDBK-189C, \emph{Reliability Growth Management}.
+  \item MIL-STD-785B, \emph{Reliability Program for Systems and Equipment}
+    (cancelled; task-structure reference).
+\end{referencelist}
+\end{document}

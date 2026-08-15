@@ -1,0 +1,194 @@
+%% TEMPLATE: Critical Design Review (CDR) Package
+%% SOURCE: Systems Engineering Guidebook (Feb 2022) technical review criteria; IEEE 15288.2 conventions. Verified 2026-08-14
+%% DID: n/a
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Critical Design Review (CDR) Package}
+\DocShortName{[ACR]-CDR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase / Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Review Chair]}{Technical Review Chair}{[Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CI}{Configuration Item}
+  \acro{RID}{Review Item Discrepancy}
+  \acro{TPM}{Technical Performance Measure}
+\end{acronymtable}
+\startmainmatter
+
+\section{Review Identification and Purpose}
+\begin{guidance}
+  The CDR assesses whether the detailed (build-to) design is complete and
+  mature enough to begin fabrication, coding, and integration with acceptable
+  risk, and establishes the initial product baseline. Reviewers look for
+  drawing release maturity in the range of approximately 80--90\,\% of build-to
+  drawings, item detail specifications for each CI, a VCRM complete for all
+  design requirements, and closure of PDR actions.
+\end{guidance}
+Review: Critical Design Review for [Program Name] ([ACR]).\par
+Date/location: [date], [location/virtual]. Chair: [name, organization].\par
+Scope: [system/increment and CIs under review]; baseline to be established:
+initial product baseline (build-to documentation, [document list]).
+
+\section{Entry Criteria}
+\begin{guidance}
+  Prepopulated from SE Guidebook CDR conventions; tailor per the SEP. CI-level
+  CDRs should complete before the system-level CDR.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Entry Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  PDR action items and Category~1 RIDs closed; allocated baseline stable &
+    [PDR RID/action log] & [status]\\\hline
+  Detailed design complete for every CI (hardware and software) &
+    [design description] & [status]\\\hline
+  Build-to drawings approximately [80--90]\,\% released and under CM &
+    [drawing release metrics] & [status]\\\hline
+  Item detail specifications and build-to documentation drafted &
+    [spec list/revs] & [status]\\\hline
+  VCRM complete for all design requirements (method assigned per requirement) &
+    [VCRM] & [status]\\\hline
+  Interface control documents complete and under interface control &
+    [ICD status] & [status]\\\hline
+  Failure modes, effects, and criticality analysis (FMECA) complete &
+    [FMECA report] & [status]\\\hline
+  Producibility and manufacturing feasibility assessments complete &
+    [producibility report] & [status]\\\hline
+  Software detailed design complete; code and integration metrics on plan &
+    [software metrics] & [status]\\\hline
+  TPMs tracking within planned margins; RIO register current &
+    [TPM report, RIO register] & [status]\\\hline
+  Review agenda, board membership, and RID process published &
+    [review notice] & [status]\\\hline
+\end{longtable}
+
+\section{Data Package Index}
+\begin{guidance}
+  Map each required artifact to its repo template (or mark it an external
+  artifact) and note delivery status. Distribute the package no later than
+  [10] working days before the review.
+\end{guidance}
+\begin{longtable}{|p{2.3in}|p{2.7in}|p{0.8in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Template / Source} & \textbf{Status}\\\hline\endhead
+  Item detail specifications (proposed product baseline) &
+    \texttt{templates/engineering/specs/sss} (adapt per CI) & [status]\\\hline
+  Item performance specifications (allocated baseline reference) &
+    \texttt{templates/engineering/specs/sss} & [status]\\\hline
+  CDR briefing deck &
+    \texttt{templates/briefings/review-deck} & [status]\\\hline
+  Program Protection Plan (secure design verification) &
+    \texttt{templates/core/ppp} & [status]\\\hline
+  Build-to drawings and models (release metrics) & [external / CM system] & [status]\\\hline
+  VCRM (complete for design) & [external artifact] & [status]\\\hline
+  FMECA and reliability predictions & [external artifact] & [status]\\\hline
+  Producibility / manufacturing assessment & [external artifact] & [status]\\\hline
+  Software design documentation & [external artifact] & [status]\\\hline
+  RIO register extract & [external artifact] & [status]\\\hline
+\end{longtable}
+
+\section{Exit Criteria}
+\begin{guidance}
+  The board assesses each criterion and records the determination; unmet
+  criteria require a Category~1 RID or a chair-approved waiver with a closure
+  plan before the review is closed.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Exit Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Detailed design satisfies the allocated baseline with acceptable risk &
+    [board assessment] & [status]\\\hline
+  Initial product baseline established and placed under configuration
+    management & [CM baseline record] & [status]\\\hline
+  Drawing release maturity meets the program threshold ([90]\,\% target at
+    closure) with a release plan for the remainder & [drawing metrics] & [status]\\\hline
+  VCRM complete: every design requirement has an assigned verification method
+    and event & [VCRM] & [status]\\\hline
+  Design maturity supports start of fabrication, coding, and integration &
+    [board assessment] & [status]\\\hline
+  Test planning (DT\&E events, test articles, TRR criteria) consistent with
+    the design & [TEMP/test planning] & [status]\\\hline
+  Residual design risks acceptable with funded mitigations &
+    [RIO register] & [status]\\\hline
+  Cost and schedule estimates consistent with the detailed design &
+    [cost/schedule assessment] & [status]\\\hline
+  All RIDs dispositioned; action items assigned with due dates &
+    [RID log, \S 5] & [status]\\\hline
+\end{longtable}
+
+\section{Review Item Discrepancy and Action Item Log}
+\begin{guidance}
+  Severity: Category~1 (must be resolved before exit criteria are satisfied)
+  or Category~2 (resolution may proceed in parallel). Carry open items into
+  the program action-item system after review closure.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.75in}|p{1.55in}|p{0.45in}|p{0.75in}|p{0.6in}|p{0.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Originator} & \textbf{Description} & \textbf{Sev.} &
+  \textbf{Assignee} & \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [CDR-001] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [CDR-002] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [CDR-003] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+\end{longtable}
+
+\section{Minutes and Decision Record}
+\begin{guidance}
+  Record attendance, key discussion, the chair's determination, and any
+  conditions. The signed decision record, the CM record establishing the
+  initial product baseline, and the closed RID log constitute the closure
+  evidence.
+\end{guidance}
+\subsection{Attendance}
+[Attach roster: name, organization, role, board member (Y/N).]
+\subsection{Summary of Proceedings}
+[Summarize presentations, key findings, and dissenting opinions.]
+\subsection{Board Determination}
+Determination: [approved / approved with actions / not approved].\par
+Initial product baseline establishment: [effective date, CM record number].\par
+Chair signature/date: [signature block].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Review Package Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] CI-level CDR results rolled up into the system CDR package.
+  \item[$\square$] Data package distributed [10] working days before the review.
+  \item[$\square$] Drawing release metrics reconciled with the CM system.
+  \item[$\square$] VCRM coverage audited: no requirement without a method.
+  \item[$\square$] Exit criteria dispositioned and decision record signed.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Systems Engineering Guidebook}, February 2022,
+    \S 3.7 (Critical Design Review).
+  \item IEEE 15288.2-2014, \emph{Standard for Technical Reviews and Audits on
+    Defense Programs}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+\end{referencelist}
+\end{document}

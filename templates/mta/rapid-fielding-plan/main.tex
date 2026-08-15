@@ -1,0 +1,111 @@
+%% TEMPLATE: MTA Rapid Fielding Plan
+%% SOURCE: DoWI 5000.80, Operation of the Middle Tier of Acquisition, 2019 (rapid fielding path). Verified 2026-08-14.
+%% DID: n/a (pathway document)
+\documentclass[mta]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Rapid Fielding Plan}
+\DocShortName{[ACR]-RFP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{MTA Rapid Fielding}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MTA}{Middle Tier of Acquisition}
+\end{acronymtable}
+\startmainmatter
+
+\section{Fielding Objective}
+\begin{guidance}
+  Rapid fielding uses proven technologies to field production quantities of
+  new or upgraded systems with minimal development. State the system, the
+  quantities and gaining units, and trace to the approved requirement.
+  Production must begin within six months of MTA program start and fielding
+  must complete within five years.
+\end{guidance}
+[System, quantities, gaining units, and requirement reference.]
+
+\section{Production Readiness Evidence}
+\begin{guidance}
+  Document why the technology is ``proven'' and production can start within
+  six months: prior prototyping or fielding results, production readiness
+  assessments, qualified suppliers and production lines, existing technical
+  data package maturity, and test evidence supporting fielding. Reviewers
+  look for evidence, not assertion --- cite the reports.
+\end{guidance}
+\begin{longtable}{|p{2.2in}|p{2.0in}|p{1.6in}|}
+  \hline
+  \textbf{Evidence} & \textbf{Source / Report} & \textbf{Date}\\\hline\endhead
+  [Prototype/operational demo results] & [report ref] & [date]\\ \hline
+  [Production readiness assessment] & [report ref] & [date]\\ \hline
+  [Qualification / safety releases] & [report ref] & [date]\\ \hline
+\end{longtable}
+
+\section{Fielding Schedule}
+\begin{guidance}
+  Show production start (within six months of program start) and deliveries
+  through fielding completion (within five years). Include site activation or
+  new-equipment training events that gate fielding declarations.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.0in}|p{1.6in}|p{1.6in}|}
+  \hline
+  \textbf{Increment / Lot} & \textbf{Quantity} & \textbf{Gaining Unit /
+  Location} & \textbf{Fielded By}\\\hline\endhead
+  [Lot 1] & [qty] & [unit/site] & [date]\\ \hline
+  [Lot 2] & [qty] & [unit/site] & [date]\\ \hline
+  [Final lot] & [qty] & [unit/site] & [date; inside 5-year window]\\ \hline
+\end{longtable}
+
+\section{Sustainment Approach for Fielded Units}
+\begin{guidance}
+  Describe how fielded systems are supported from first delivery: product
+  support arrangement (organic, contractor logistics support, hybrid), interim
+  support and spares posture, training and technical data provided to
+  the user, and the plan/funding source for sustainment beyond the MTA effort
+  (including who owns sustainment after MTA completion).
+\end{guidance}
+[Product support arrangement, interim support, training/data, long-term
+sustainment owner and funding.]
+
+\section{Cost and Funding Summary}
+\begin{guidance}
+  Funding by year and appropriation for production, fielding, and sustainment
+  of fielded units; cite the program cost estimate.
+\end{guidance}
+[Funding profile summary and cost-estimate reference.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Production start is within six months of MTA program start.
+  \item[$\square$] Fielding completes within five years, with margin shown.
+  \item[$\square$] Every production-readiness claim cites a report or assessment.
+  \item[$\square$] Sustainment owner and funding after MTA completion are identified.
+  \item[$\square$] Gaining units and fielding declarations coordinated with the sponsor.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.80, \emph{Operation of the Middle Tier of Acquisition (MTA)}, 2019.
+  \item Section 804, National Defense Authorization Act for FY 2016 (P.L. 114-92).
+\end{referencelist}
+\end{document}

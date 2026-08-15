@@ -1,0 +1,143 @@
+%% TEMPLATE: Work Breakdown Structure (WBS) and WBS Dictionary
+%% SOURCE: MIL-STD-881F, Work Breakdown Structures for Defense Materiel Items. Verified 2026-08-14.
+%% DID: DI-MGMT-81334D (Contract Work Breakdown Structure)
+\documentclass[mca]{dodacqdoc}
+\usepackage{csvsimple} % permitted exception: renders wbs.csv into the longtable below
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Work Breakdown Structure and Dictionary}
+\DocShortName{[ACR]-WBS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CWBS}{Contract Work Breakdown Structure}
+  \acro{WBS}{Work Breakdown Structure}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Build the program WBS from the MIL-STD-881F appendix matching the system
+  type (e.g., Appendix A Aircraft Systems, Appendix C Sea Systems); do not
+  invent Level 2 structure. The standard is mandatory for reporting per its
+  applicability rules; extensions below Level 3 are program-defined but must
+  preserve parent-child cost roll-up. The WBS here must be the same structure
+  used in the CARD, cost estimates, EVM reporting, and CSDR plan.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  State the WBS purpose, the MIL-STD-881F appendix used and why, the levels
+  maintained here (1--3, with contractor extension rules), and the documents
+  that consume this WBS (CARD, IGCE/POE, CSDR plan, IPMDAR).
+\end{guidance}
+\subsection{Governing Appendix and Applicability}
+\subsection{Relationship to Cost and EVM Reporting}
+
+\section{WBS Development and Tailoring}
+\begin{guidance}
+  Record tailoring decisions: elements added, marked not applicable, or
+  extended below Level 3, each with rationale. MIL-STD-881F allows adding
+  elements; it does not allow re-parenting or renaming the standard structure.
+  Note how software is handled within hardware elements per the standard's
+  software direction.
+\end{guidance}
+\begin{longtable}{|p{1.1in}|p{1.9in}|p{2.8in}|}
+  \hline
+  \textbf{Element No.} & \textbf{Tailoring Action} & \textbf{Rationale}\\\hline\endhead
+  [1.x.x] & [added / N/A / extended] & [why]\\\hline
+\end{longtable}
+
+\section{Work Breakdown Structure (Levels 1--3)}
+\begin{guidance}
+  The table below renders from \texttt{wbs.csv} in this directory (columns:
+  \texttt{level,wbs,element}). Maintain the WBS in the CSV so the same data can
+  feed cost models and the CSDR plan; regenerate the PDF after edits. Replace
+  the sample air-vehicle rows with your program's structure from the governing
+  appendix.
+\end{guidance}
+\csvreader[
+  longtable={|c|p{1.2in}|p{3.8in}|},
+  table head=\hline\textbf{Level} & \textbf{WBS Element No.} &
+    \textbf{Element Title}\\\hline\endhead,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{wbs.csv}{level=\Level, wbs=\WBSno, element=\ElementTitle}%
+{\Level & \WBSno & \ElementTitle}
+
+\section{WBS Dictionary}
+\begin{guidance}
+  Every element in the table above gets a dictionary entry defining what the
+  element includes, what it excludes (and where excluded work lives), and the
+  element's technical content. Definitions must not overlap: any item of work
+  maps to exactly one element. Use the entry format below; the first entry is a
+  completed example pattern.
+\end{guidance}
+
+\subsection*{Dictionary Entry Format}
+\begin{longtable}{|p{1.2in}|p{4.9in}|}
+  \hline
+  \textbf{Element} & [1.1.1] [Airframe]\\\hline
+  \textbf{Definition} & [The structural framework and skin of the air vehicle,
+    including fuselage, wing, empennage, landing gear structural provisions,
+    and integration/assembly of the airframe.]\\\hline
+  \textbf{Includes} & [design, development, and production of structure;
+    structural test articles; airframe integration labor]\\\hline
+  \textbf{Excludes} & [propulsion (1.1.2); avionics (1.1.4); system-level test
+    (1.4); spares (1.9)]\\\hline
+\end{longtable}
+
+\begin{longtable}{|p{1.2in}|p{4.9in}|}
+  \hline
+  \textbf{Element} & [element no. and title]\\\hline
+  \textbf{Definition} & [what the element is]\\\hline
+  \textbf{Includes} & [work and products included]\\\hline
+  \textbf{Excludes} & [excluded work and the element that owns it]\\\hline
+\end{longtable}
+
+\section{Configuration Control}
+\begin{guidance}
+  State who approves WBS changes, how changes flow to contracts (CWBS via
+  DI-MGMT-81334D), and how the CSV file of record is version-controlled.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Level 2 structure matches the governing MIL-STD-881F appendix verbatim.
+  \item[$\square$] Every table element has a dictionary entry; includes/excludes do not overlap.
+  \item[$\square$] Excluded work in each entry names the element that owns it.
+  \item[$\square$] WBS matches the structure in the CARD, cost estimates, and CSDR plan.
+  \item[$\square$] Tailoring table documents every deviation with rationale.
+  \item[$\square$] \texttt{wbs.csv} is the controlled source; PDF regenerated from it.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-881F, \emph{Work Breakdown Structures for Defense Materiel Items}.
+  \item DI-MGMT-81334D, \emph{Contract Work Breakdown Structure}.
+  \item DoWM 5000.04, \emph{Cost and Software Data Reporting} (CSDR alignment).
+\end{referencelist}
+\end{document}

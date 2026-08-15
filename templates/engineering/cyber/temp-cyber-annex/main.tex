@@ -1,0 +1,147 @@
+%% TEMPLATE: TEMP Cyber DT&E Annex
+%% SOURCE: DoWM 5000.103 (Cyberspace T&E); DoW Cyber DT&E Guidebook v3.1. Verified 2026-08-14.
+%% DID: n/a (TEMP annex)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Test and Evaluation Master Plan --- Cyber DT\&E Annex}
+\DocShortName{[ACR]-TEMP-CYB}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Chief Developmental Tester / CWG]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[CDT]}{Chief Developmental Tester}{[Office]}
+\AddSignature{[PM]}{Program Manager}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ACD}{Adversarial Cybersecurity DT\&E}
+  \acro{CTT}{Cyber Table Top}
+  \acro{CVI}{Cooperative Vulnerability Identification}
+  \acro{CWG}{Cyber Working Group}
+  \acro{VOLT}{Validated Online Lifecycle Threat}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This annex integrates with the TEMP body --- do not duplicate the T\&E
+  strategy, schedule, or resource sections; reference them. Structure follows
+  DoWM 5000.103 and the Cyber DT\&E Guidebook v3.1 six-phase construct.
+  Coordinate content through the Cyber Working Group before TEMP signature.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose of the annex, relationship to the TEMP body, the Cyber Working Group
+  charter, and the cyber T\&E roles (Chief Developmental Tester, cyber DT\&E
+  lead, OTA cyber lead).
+\end{guidance}
+
+\section{Cyber Threat Summary}
+\begin{guidance}
+  Do not restate threat detail here --- point to the validated threat products
+  (VOLT report, DIA threat modules, Service threat assessments) by document,
+  version, and date, and summarize only the threat characteristics that drive
+  cyber test design: adversary tier/capability to be represented, likely access
+  vectors, and mission phases most at risk. Note classification of the full
+  products and where they are held.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.3in}|p{2.6in}|}
+  \hline
+  \textbf{Threat Product} & \textbf{Version / Date} & \textbf{Test-Design Implications}\\\hline\endhead
+  [VOLT report] & [ver, date] & [adversary tier to portray]\\\hline
+  [DIA/Service assessment] & [ver, date] & [vectors, mission phases]\\\hline
+\end{longtable}
+
+\section{Attack Surface Characterization}
+\begin{guidance}
+  Characterize the attack surface to be evaluated: external interfaces and
+  data exchanges, supporting infrastructure and networks, maintenance and
+  logistics touchpoints (e.g., portable maintenance aids, software delivery),
+  supply chain insertion points, and user/insider access. This drives CVI/ACD
+  scope --- reviewers check that every surface element maps to at least one
+  planned event or a documented rationale for exclusion.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{2.1in}|p{1.9in}|}
+  \hline
+  \textbf{Attack Surface Element} & \textbf{Description / Interfaces} &
+  \textbf{Evaluated In (Event)}\\\hline\endhead
+  [external interface] & [protocol, data, exposure] & [CVI-1, ACD-1]\\\hline
+  [maintenance access] & [description] & [CVI-2]\\\hline
+  [supply chain touchpoint] & [description] & [CTT follow-on / excluded: rationale]\\\hline
+\end{longtable}
+
+\section{Cyber DT\&E Approach and Events}
+\begin{guidance}
+  Lay out the progression from analysis to adversarial test: CTT exercises to
+  find mission-relevant attack paths early, CVI events to cooperatively find
+  and fix vulnerabilities, then ACD events portraying a validated threat to
+  assess mission effect --- each gated so findings feed design fixes before the
+  next event. Align event names and dates with the TEMP integrated schedule.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{1.1in}|p{1.7in}|p{1.9in}|}
+  \hline
+  \textbf{Event} & \textbf{Timeframe} & \textbf{Scope / Configuration} &
+  \textbf{Decision Supported}\\\hline\endhead
+  CTT-1 & [FYQ] & [mission threads, design baseline] & [design reviews, CVI scoping]\\\hline
+  CVI-1 & [FYQ] & [subsystem/enclave, environment] & [vulnerability burn-down]\\\hline
+  CVI-2 & [FYQ] & [integrated system] & [ACD readiness]\\\hline
+  ACD-1 & [FYQ] & [production-representative system] & [MS/fielding decision, OT readiness]\\\hline
+\end{longtable}
+\subsection{Evaluation Framework Linkage}
+\begin{guidance}
+  Tie cyber measures to the TEMP evaluation framework: survivability/resilience
+  measures, cyber-attack-surface DEF entries, and how CVI/ACD data score them.
+\end{guidance}
+
+\section{Test Environments and Resources}
+\begin{guidance}
+  Identify cyber ranges, testbeds, digital twins, and labs; team resources
+  (CVI/ACD teams, threat emulation support) and their booking lead times; and
+  funding source. Flag long-lead items in the TEMP resource section, not only
+  here.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{2.0in}|p{2.1in}|}
+  \hline
+  \textbf{Resource} & \textbf{Use / Events} & \textbf{Source / Lead Time}\\\hline\endhead
+  [cyber range] & [ACD-1 threat portrayal] & [org; book NLT date]\\\hline
+  [system testbed] & [CVI events] & [program-funded]\\\hline
+  [assessment team] & [CVI/ACD execution] & [Service provider; request lead time]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Threat pointers cite current validated products by version and date.
+  \item[$\square$] Every attack surface element maps to an event or documented exclusion.
+  \item[$\square$] CTT $\rightarrow$ CVI $\rightarrow$ ACD progression aligns with the TEMP integrated schedule and decision points.
+  \item[$\square$] Cyber measures appear in the TEMP evaluation framework.
+  \item[$\square$] Range, team, and funding needs reflected in TEMP resource tables.
+  \item[$\square$] CWG concurrence obtained; markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWM 5000.103, \emph{Cyberspace Test and Evaluation}.
+  \item DoW, \emph{Cyber DT\&E Guidebook}, Version 3.1.
+  \item DoWI 5000.89, \emph{Test and Evaluation}.
+\end{referencelist}
+\end{document}

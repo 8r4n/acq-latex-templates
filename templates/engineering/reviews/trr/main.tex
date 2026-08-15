@@ -1,0 +1,194 @@
+%% TEMPLATE: Test Readiness Review (TRR) Package
+%% SOURCE: Systems Engineering Guidebook (Feb 2022) technical review criteria; IEEE 15288.2 conventions. Verified 2026-08-14
+%% DID: n/a
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Test Readiness Review (TRR) Package}
+\DocShortName{[ACR]-TRR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase / Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Review Chair]}{Technical Review Chair}{[Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Test Director]}{Test Director}{[Test Organization]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CM}{Configuration Management}
+  \acro{RID}{Review Item Discrepancy}
+  \acro{SUT}{System Under Test}
+\end{acronymtable}
+\startmainmatter
+
+\section{Review Identification and Purpose}
+\begin{guidance}
+  The TRR assesses readiness to begin the designated test event: procedures
+  approved and dry-run, the test article's configuration verified and under
+  CM, safety releases granted, and resources (ranges, instrumentation,
+  personnel, data systems) in place. Conduct a TRR before each major test
+  phase identified in the TEMP. Reviewers look for traceability from test
+  procedures to the requirements being verified and for an executable safety
+  posture.
+\end{guidance}
+Review: Test Readiness Review for [Program Name] ([ACR]).\par
+Date/location: [date], [location/virtual]. Chair: [name, organization].\par
+Test event: [test phase/event name, e.g., DT\&E Phase 1]; test article:
+[SUT identification, serial/version]; test window: [dates, range/site].
+
+\section{Entry Criteria}
+\begin{guidance}
+  Prepopulated from SE Guidebook TRR conventions; tailor per the SEP and TEMP.
+  Record evidence artifact (with version) and status.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Entry Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Test plans and procedures approved and dry-run complete &
+    [procedure list/revs] & [status]\\\hline
+  Test procedures trace to the requirements and VCRM entries they verify &
+    [VCRM extract] & [status]\\\hline
+  Test article configuration verified against the intended build and under CM &
+    [configuration audit record] & [status]\\\hline
+  CDR (or prior TRR) action items affecting this test event closed &
+    [action item log] & [status]\\\hline
+  Safety release / safety confirmation obtained for the test event &
+    [safety release] & [status]\\\hline
+  TEMP current and this event consistent with it &
+    [TEMP rev] & [status]\\\hline
+  Ranges, facilities, instrumentation, and targets scheduled and calibrated &
+    [range/instrumentation plan] & [status]\\\hline
+  Test personnel trained and certified; roles assigned &
+    [training records] & [status]\\\hline
+  Pretest predictions and success criteria documented &
+    [predictions memo] & [status]\\\hline
+  Data management, reduction, and scoring processes in place &
+    [data management plan] & [status]\\\hline
+\end{longtable}
+
+\section{Data Package Index}
+\begin{guidance}
+  Map each required artifact to its repo template (or mark it an external
+  artifact) and note delivery status. Distribute the package no later than
+  [10] working days before the review.
+\end{guidance}
+\begin{longtable}{|p{2.3in}|p{2.7in}|p{0.8in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Template / Source} & \textbf{Status}\\\hline\endhead
+  TRR briefing deck &
+    \texttt{templates/briefings/review-deck} & [status]\\\hline
+  System/item specifications (requirements under test) &
+    \texttt{templates/engineering/specs/sss} & [status]\\\hline
+  Program Protection Plan (test security measures) &
+    \texttt{templates/core/ppp} & [status]\\\hline
+  HSI Plan (human performance test measures) &
+    \texttt{templates/core/hsi-plan} & [status]\\\hline
+  Test plans and procedures & [external artifact] & [status]\\\hline
+  TEMP (current revision) & [external artifact] & [status]\\\hline
+  Safety release / safety assessment report & [external artifact] & [status]\\\hline
+  Test article configuration audit record & [external / CM system] & [status]\\\hline
+  Pretest predictions and success criteria & [external artifact] & [status]\\\hline
+  RIO register extract (test risks) & [external artifact] & [status]\\\hline
+\end{longtable}
+
+\section{Exit Criteria}
+\begin{guidance}
+  The board assesses each criterion and records the determination; unmet
+  criteria require a Category~1 RID or a chair-approved waiver with a closure
+  plan before test authorization is granted.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Exit Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Test procedures adequate to verify the intended requirements &
+    [board assessment] & [status]\\\hline
+  Test article configuration accepted for test; deviations documented &
+    [configuration record] & [status]\\\hline
+  Safety posture acceptable; safety release conditions understood by the test
+    team & [safety release] & [status]\\\hline
+  Known limitations, deviations, and workarounds documented and accepted &
+    [limitations list] & [status]\\\hline
+  Resources (range time, instrumentation, personnel, spares) confirmed for the
+    test window & [resource confirmation] & [status]\\\hline
+  Data collection, reduction, and scoring readiness confirmed &
+    [data management plan] & [status]\\\hline
+  Test risks acceptable with mitigations; abort criteria defined &
+    [RIO register] & [status]\\\hline
+  Authorization to proceed to test granted by the chair &
+    [decision record] & [status]\\\hline
+  All RIDs dispositioned; action items assigned with due dates &
+    [RID log, \S 5] & [status]\\\hline
+\end{longtable}
+
+\section{Review Item Discrepancy and Action Item Log}
+\begin{guidance}
+  Severity: Category~1 (must be resolved before test authorization) or
+  Category~2 (resolution may proceed in parallel). Carry open items into the
+  program action-item system after review closure.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.75in}|p{1.55in}|p{0.45in}|p{0.75in}|p{0.6in}|p{0.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Originator} & \textbf{Description} & \textbf{Sev.} &
+  \textbf{Assignee} & \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [TRR-001] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [TRR-002] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [TRR-003] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+\end{longtable}
+
+\section{Minutes and Decision Record}
+\begin{guidance}
+  Record attendance, key discussion, the chair's determination (including any
+  conditions on the test authorization), and the effective date. The signed
+  decision record and closed RID log constitute the closure evidence.
+\end{guidance}
+\subsection{Attendance}
+[Attach roster: name, organization, role, board member (Y/N).]
+\subsection{Summary of Proceedings}
+[Summarize presentations, key findings, and dissenting opinions.]
+\subsection{Board Determination}
+Determination: [authorized to test / authorized with conditions / not
+authorized].\par
+Conditions and limitations: [list or ``none''].\par
+Chair signature/date: [signature block].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Review Package Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Entry criteria table statused and evidence artifacts linked.
+  \item[$\square$] Data package distributed [10] working days before the review.
+  \item[$\square$] Safety release conditions briefed to the full test team.
+  \item[$\square$] Procedure-to-requirement traceability audited.
+  \item[$\square$] Exit criteria dispositioned and authorization signed.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Systems Engineering Guidebook}, February 2022,
+    \S 3.9 (Test Readiness Review).
+  \item IEEE 15288.2-2014, \emph{Standard for Technical Reviews and Audits on
+    Defense Programs}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item DoWI 5000.89, \emph{Test and Evaluation}.
+\end{referencelist}
+\end{document}

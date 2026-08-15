@@ -1,0 +1,160 @@
+%% TEMPLATE: Software Development Plan (SDP)
+%% SOURCE: DI-IPSC-81427 (Software Development Plan), ASSIST database; DoWI 5000.87. Verified 2026-08-14.
+%% DID: DI-IPSC-81427
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Software Development Plan}
+\DocShortName{[ACR]-SDP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Developer Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Software Lead]}{Software Development Lead}{[Developer Organization]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SDP}{Software Development Plan}
+  \acro{CSCI}{Computer Software Configuration Item}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-IPSC-81427. The full DID outline is extensive;
+  verify the required sections and any deletions against the DID as tailored
+  in the CDRL. The SDP is a binding description of how software is actually
+  built --- reviewers reject plans that restate policy without project
+  specifics.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the system and software to which this SDP applies (by CSCI), give
+  a brief system overview, and describe this document and its relationship to
+  other project plans (SEMP, PPP, CM plan). Verify against the DID as
+  tailored in the CDRL.
+\end{guidance}
+\subsection{Identification}
+\subsection{System Overview}
+\subsection{Document Overview}
+\subsection{Relationship to Other Plans}
+
+\section{Referenced Documents}
+
+\section{Overview of Required Work}
+\begin{guidance}
+  Summarize the software to be developed by build: requirements drivers,
+  external interfaces, reuse and COTS/GOTS content, and contractual or
+  security constraints on development. Verify against the DID as tailored in
+  the CDRL.
+\end{guidance}
+
+\section{Plans for General Software Development Activities}
+\subsection{Software Development Process}
+\begin{guidance}
+  Name the lifecycle model (e.g., agile with hardening sprints, incremental)
+  and define it concretely: cadence, definition of done, entry/exit criteria
+  between activities, and how the model maps to program events. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Standards for Products}
+\begin{guidance}
+  Coding standards by language, design and documentation standards, and the
+  static-analysis rulesets that enforce them. Verify against the DID as
+  tailored in the CDRL.
+\end{guidance}
+\subsection{Software Development Environment and Tools}
+\begin{longtable}{|p{1.5in}|p{1.9in}|p{1.0in}|p{1.2in}|}
+  \hline
+  \textbf{Tool / Environment} & \textbf{Purpose} & \textbf{Version} &
+  \textbf{Qualification / Control}\\\hline\endhead
+  [compiler/toolchain] & [build] & [ver] & [controlled baseline]\\\hline
+  [CI pipeline] & [build/test automation] & [ver] & [config-managed]\\\hline
+  [static analyzer] & [standards enforcement] & [ver] & [ruleset id]\\\hline
+\end{longtable}
+\subsection{Reusable Software Products}
+\subsection{Safety, Security, and Privacy Assurance}
+
+\section{Builds Plan}
+\begin{guidance}
+  Define each planned build: capability content, requirements allocated, and
+  the qualification activities that close each build. Keep consistent with
+  the IMS and the STP. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.1in}|p{1.4in}|p{1.2in}|}
+  \hline
+  \textbf{Build} & \textbf{Capability Content} & \textbf{Requirements
+  Allocated} & \textbf{Completion Event}\\\hline\endhead
+  [Build 1] & [core services, framework] & [SRS \S3.2.1--3.2.4] &
+    [build test complete]\\\hline
+  [Build 2] & [mission functions] & [SRS \S3.2.5--3.2.9] & [CSCI qual test]\\\hline
+\end{longtable}
+
+\section{Software Configuration Management}
+\begin{guidance}
+  Baseline identification, change control (boards, thresholds), status
+  accounting, repository and branch strategy, and control of the development
+  environment itself. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Software Quality Assurance}
+\begin{guidance}
+  Independence of the SQA function, evaluations performed on products and
+  processes, records produced, and how findings are escalated and closed.
+  Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Software Transition}
+\begin{guidance}
+  Plans for transition to the support agency and to operations: deliverables
+  (source, build environment, SVDs), training, and demonstration that the
+  support site can rebuild the delivered software. Verify against the DID as
+  tailored in the CDRL.
+\end{guidance}
+
+\section{Project Organization and Resources}
+\begin{guidance}
+  Organization chart, roles with authorities (who can stop a release),
+  staffing by skill over time, and facilities. Verify against the DID as
+  tailored in the CDRL.
+\end{guidance}
+
+\section{Schedules and Activity Network}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-IPSC-81427 as tailored in the CDRL.
+  \item[$\square$] Builds plan consistent with the IMS and the STP schedule.
+  \item[$\square$] Every standard cited is enforced by a named tool or review.
+  \item[$\square$] CM section names the actual boards, thresholds, and repositories.
+  \item[$\square$] SQA independence and escalation path stated explicitly.
+  \item[$\square$] Transition section covers rebuild demonstration at the support site.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81427, \emph{Software Development Plan (SDP)}.
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway}.
+  \item IEEE/ISO/IEC 12207, \emph{Software Life Cycle Processes}.
+\end{referencelist}
+\end{document}

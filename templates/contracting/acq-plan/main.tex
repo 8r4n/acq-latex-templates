@@ -1,0 +1,153 @@
+%% TEMPLATE: Acquisition Plan (AP)
+%% SOURCE: FAR Part 7.1 (Acquisition Plans); DFARS 207.1 and DFARS PGI 207.105. Verified 2026-08-14.
+%% DID: n/a (pre-award planning document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Acquisition Plan}
+\DocShortName{[ACR]-AP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / Contracting Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\AddSignature{[Approving Official]}{Acquisition Plan Approving Official}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AP}{Acquisition Plan}
+  \acro{IGCE}{Independent Government Cost Estimate}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This outline follows FAR 7.105 (acquisition background and objectives, then
+  plan of action), tailored per DFARS 207.1. This AP is the \emph{contracting}
+  planning document; it is distinct from the AAF Acquisition Strategy (see
+  \texttt{templates/core/as}), which is the program-level business and
+  technical strategy approved by the MDA. Where a written Acquisition Strategy
+  exists, DFARS permits a combined document --- ask your contracting officer.
+  Your contracting officer and local AP approval authority own the final
+  required format, thresholds, and coordination chain; confirm both before
+  drafting.
+\end{guidance}
+
+\section{Acquisition Background and Objectives}
+\subsection{Statement of Need}
+\begin{guidance}
+  Introduce the plan, describe the requirement, and summarize the technical
+  and contractual history. Reviewers look for feasible alternatives and the
+  relationship to prior or concurrent acquisitions.
+\end{guidance}
+\subsection{Applicable Conditions}
+[Significant conditions: compatibility with existing systems, physical
+constraints, required delivery conditions.]
+\subsection{Cost}
+\begin{guidance}
+  Established cost goals and the rationale: life-cycle cost, design-to-cost,
+  application of should-cost. Reference the IGCE; do not reproduce it here.
+\end{guidance}
+\subsection{Capability or Performance}
+\subsection{Delivery or Performance-Period Requirements}
+\subsection{Trade-offs}
+\subsection{Risks}
+[Technical, cost, and schedule risks and consequences for contract strategy.]
+\subsection{Acquisition Streamlining}
+
+\section{Plan of Action}
+\subsection{Sources}
+\begin{guidance}
+  Prospective sources, market research results (attach or reference the Market
+  Research Report, \texttt{templates/contracting/market-research}), and
+  required small business set-aside analysis with the small business
+  specialist.
+\end{guidance}
+\subsection{Competition}
+\begin{guidance}
+  How full and open competition will be obtained, or the authority under FAR
+  6.302 that will be cited and the supporting Justification \& Approval
+  (\texttt{templates/contracting/ja}). Address component breakout and
+  subcontract competition.
+\end{guidance}
+\subsection{Contract Type Selection}
+\begin{guidance}
+  State the contract type(s) and the risk-based rationale required for other
+  than firm-fixed-price. Document the contract-type determination your
+  contracting officer requires.
+\end{guidance}
+\subsection{Source-Selection Procedures}
+[Tradeoff, LPTA, or VATEP; timing; relationship to milestones. Reference the
+Source Selection Plan, \texttt{templates/contracting/ssp}.]
+\subsection{Budgeting and Funding}
+\begin{longtable}{|p{1.1in}|p{1.0in}|p{1.0in}|p{1.0in}|p{1.5in}|}
+  \hline
+  \textbf{Appropriation} & \textbf{FY [X]} & \textbf{FY [X+1]} &
+  \textbf{FY [X+2]} & \textbf{Remarks}\\\hline\endhead
+  [RDT\&E line] & [\$] & [\$] & [\$] & [budget exhibit ref]\\\hline
+  [Procurement line] & [\$] & [\$] & [\$] & [budget exhibit ref]\\\hline
+\end{longtable}
+\subsection{Product or Service Descriptions}
+\subsection{Priorities, Allocations, and Allotments}
+\subsection{Contractor Versus Government Performance}
+\subsection{Management Information Requirements}
+\subsection{Make or Buy; Test and Evaluation; Logistics}
+\begin{guidance}
+  FAR 7.105(b) lists further plan-of-action topics (make-or-buy, test and
+  evaluation, logistics considerations, Government-furnished property and
+  information, environmental objectives, security, contract administration,
+  and others). Keep each as its own subsection in the final plan; mark
+  inapplicable topics ``Not applicable'' with rationale rather than deleting.
+\end{guidance}
+\subsection{Milestones for the Acquisition Cycle}
+\begin{longtable}{|p{3.2in}|p{1.4in}|p{1.4in}|}
+  \hline
+  \textbf{Acquisition Milestone} & \textbf{Planned Date} &
+  \textbf{Responsible Office}\\\hline\endhead
+  Acquisition plan approval & [date] & [office]\\\hline
+  Statement of work / PWS complete & [date] & [office]\\\hline
+  Solicitation issued & [date] & [office]\\\hline
+  Proposals received / evaluation complete & [date] & [office]\\\hline
+  Contract award & [date] & [office]\\\hline
+\end{longtable}
+\subsection{Identification of Participants in Plan Preparation}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Local AP format and approval thresholds confirmed with the
+    contracting officer (DFARS 207.103 delegations vary by Component).
+  \item[$\square$] Every FAR 7.105 topic addressed or marked not applicable
+    with rationale.
+  \item[$\square$] Market research report referenced and current.
+  \item[$\square$] Milestone table consistent with the program IMS and the
+    Acquisition Strategy.
+  \item[$\square$] Funding table matches current budget exhibits.
+  \item[$\square$] Small business specialist and legal coordination complete.
+\end{itemize}
+
+\begin{referencelist}
+  \item FAR Part 7, \emph{Acquisition Planning}, Subpart 7.1.
+  \item DFARS Subpart 207.1 and DFARS PGI 207.105, \emph{Contents of Written
+    Acquisition Plans}.
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+\end{referencelist}
+\end{document}

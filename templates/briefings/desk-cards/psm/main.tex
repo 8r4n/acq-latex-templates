@@ -1,0 +1,59 @@
+%% TEMPLATE: Desk card — Product Support Manager
+%% SOURCE: docs/roles/raci.csv (generated data); PLAN-role-guidance.md. Verified 2026-08-14.
+%% DID: n/a
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\author[Role desk card]{DoW Acquisition Template Library}
+\date[2026-08-14]{2026-08-14}
+
+\begin{document}
+
+\begin{frame}{Product Support Manager --- document quick reference}
+  \quadchart
+    {You own}{%
+      \setlength{\leftmargini}{1em}%
+      \begin{itemize}\tiny\setlength{\itemsep}{2pt}
+        \item LCSP: \texttt{templates/core/lcsp}
+        \item DMSMS: \texttt{templates/engineering/sustainment/dmsms}
+        \item CLA / DSOR: \texttt{templates/engineering/sustainment/cla-dsor}
+        \item LORA: \texttt{templates/engineering/sustainment/lora}
+        \item Training: \texttt{templates/engineering/sustainment/training-plan}
+        \item Demil: \texttt{templates/engineering/sustainment/demil-disposal}
+        \item Packaging: \texttt{templates/engineering/tdp/packaging}
+      \end{itemize}}
+    {Next due when}{%
+      \begin{itemize}\tiny\setlength{\itemsep}{2pt}
+        \item Milestone B: LCSP (updated each milestone)
+        \item Milestone B onward: DMSMS; B/C: CLA/DSOR
+        \item EMD phase: LORA
+        \item Milestone C / fielding: Training Plan
+        \item Milestone C onward: Demil \& Disposal, Packaging
+      \end{itemize}}
+    {You contribute to}{%
+      \begin{itemize}\tiny\setlength{\itemsep}{2pt}
+        \item Acquisition Strategy (PM)
+        \item PWS (KO)
+        \item QASP (KO)
+        \item BCA (BFM)
+        \item Manpower Estimate (BFM)
+      \end{itemize}}
+    {Top quality checks}{%
+      \begin{itemize}\tiny\setlength{\itemsep}{2pt}
+        \item LCSP covers all twelve IPS elements
+        \item Sustainment metrics trace to requirements
+        \item DMSMS watchlist current for at-risk items
+        \item LORA results consistent with DSOR assignments
+        \item Training and provisioning match fielding dates
+      \end{itemize}}
+\end{frame}
+
+\begin{frame}{Pointers}
+  \begin{itemize}\scriptsize
+    \item Role guide: \texttt{docs/roles/psm.md}
+    \item Master RACI matrix: \texttt{docs/roles/raci.md}
+    \item Build any template: \texttt{make one T=templates/briefings/desk-cards/psm}
+    \item Guidance boxes in document templates disappear with the \texttt{[final]} class option.
+  \end{itemize}
+\end{frame}
+\end{document}

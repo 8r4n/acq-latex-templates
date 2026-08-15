@@ -1,0 +1,152 @@
+%% TEMPLATE: Security Assessment Plan (SAP)
+%% SOURCE: DoWI 8510.01 (Risk Management Framework for DoW Systems); NIST SP 800-53A Rev.\ 5. Verified 2026-08-14.
+%% DID: n/a (RMF authorization package artifact)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Security Assessment Plan}
+\DocShortName{[ACR]-SAP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Security Control Assessor organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[SCA]}{Security Control Assessor}{[Office]}
+\AddSignature{[ISSM]}{Information System Security Manager}{[Office]}
+\AddSignature{[AO or AODR]}{Authorizing Official (or Designated Representative)}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SCA}{Security Control Assessor}
+  \acro{eMASS}{Enterprise Mission Assurance Support Service}
+  \acro{ROE}{Rules of Engagement}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The SAP is developed by the Security Control Assessor and approved before
+  assessment execution (RMF Assess step). eMASS is the system of record for the
+  assessment plan and results; this template supports drafting the plan and
+  coordinating scope, methods, and rules of engagement with the program, the
+  ISSM, and the AO staff.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose}
+\begin{guidance}
+  State that this plan governs the independent assessment of security controls
+  for [system], identifies the assessment team, and defines scope, methods,
+  schedule, and rules of engagement.
+\end{guidance}
+\subsection{System Overview}
+\begin{guidance}
+  Brief system description, eMASS system ID, categorization, and authorization
+  boundary reference (cite the SSP; do not restate it).
+\end{guidance}
+
+\section{Assessment Scope}
+\begin{guidance}
+  Enumerate what is assessed: control baseline plus overlays, applicable STIGs
+  and benchmarks, sites and enclaves, developmental vs.\ operational
+  environments, and any controls excluded (inherited controls assessed by the
+  common control provider) with rationale.
+\end{guidance}
+\subsection{Controls in Scope}
+\subsection{Sites, Environments, and Components}
+\subsection{Exclusions and Inherited Controls}
+
+\section{Assessment Team and Independence}
+\begin{longtable}{|p{1.7in}|p{1.7in}|p{2.4in}|}
+  \hline
+  \textbf{Role} & \textbf{Name / Organization} & \textbf{Independence /
+  Qualifications}\\\hline\endhead
+  Security Control Assessor & [name, org] & [independence statement]\\\hline
+  Assessment team member & [name, org] & [qualifications]\\\hline
+\end{longtable}
+
+\section{Assessment Methods and Procedures}
+\begin{guidance}
+  Map control families to NIST SP 800-53A assessment methods (Examine,
+  Interview, Test) and objects (specifications, mechanisms, activities,
+  individuals). Identify automated tooling (e.g., ACAS/Nessus scans, SCAP
+  benchmark scans, STIG checklists) versus manual procedures.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.4in}|p{2.8in}|}
+  \hline
+  \textbf{Control Family} & \textbf{Methods (E/I/T)} &
+  \textbf{Procedures, Tools, and Objects}\\\hline\endhead
+  AC -- Access Control & [E, I, T] & [STIG checks, account audit, test cases]\\\hline
+  AU -- Audit and Accountability & [E, T] & [log review, SIEM verification]\\\hline
+  CM -- Configuration Management & [E, T] & [SCAP scans, baseline comparison]\\\hline
+  IA -- Identification and Authentication & [E, I, T] & [procedures]\\\hline
+  IR -- Incident Response & [E, I] & [plan review, exercise records]\\\hline
+  SC -- System and Communications Protection & [E, T] & [procedures]\\\hline
+  SI -- System and Information Integrity & [E, T] & [scan results, patch audit]\\\hline
+  [add remaining families] & [methods] & [procedures]\\\hline
+\end{longtable}
+
+\section{Assessment Schedule}
+\begin{longtable}{|p{2.2in}|p{1.3in}|p{2.3in}|}
+  \hline
+  \textbf{Activity} & \textbf{Dates} & \textbf{Location / Dependencies}\\\hline\endhead
+  In-brief and document review & [dates] & [location]\\\hline
+  Automated scanning & [dates] & [scan windows, credentials required]\\\hline
+  Manual assessment / interviews & [dates] & [personnel availability]\\\hline
+  Out-brief and draft results & [dates] & [dependencies]\\\hline
+  SAR delivery / eMASS results entry & [date] & [eMASS is system of record]\\\hline
+\end{longtable}
+
+\section{Rules of Engagement}
+\begin{guidance}
+  Define authorized assessment activities and limits: scan windows and source
+  addresses, credentialed vs.\ uncredentialed scanning, prohibited actions
+  (e.g., denial-of-service, social engineering unless separately authorized),
+  production-system safeguards, halt criteria, data handling for assessment
+  artifacts, and incident/deconfliction points of contact. Obtain written
+  approval from the system owner and AO staff before execution.
+\end{guidance}
+\subsection{Authorized Activities and Constraints}
+\subsection{Halt Criteria and Deconfliction}
+\subsection{Assessment Data Handling}
+
+\section{Reporting}
+\begin{guidance}
+  Describe how results are documented: test case results in eMASS, the Security
+  Assessment Report, and the risk assessment input to the authorization
+  decision. State the timeline from assessment completion to SAR delivery.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Scope matches the eMASS control set (baseline + overlays) and current STIG list.
+  \item[$\square$] Assessor independence documented and accepted by the AO.
+  \item[$\square$] Every in-scope control family has assigned methods and procedures.
+  \item[$\square$] ROE signed by the system owner and coordinated with the AO staff and network owners.
+  \item[$\square$] Scan windows deconflicted with operations and change freezes.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 8510.01, \emph{Risk Management Framework for DoW Systems}.
+  \item NIST SP 800-53A Rev.\ 5, \emph{Assessing Security and Privacy Controls}.
+  \item NIST SP 800-37 Rev.\ 2, \emph{Risk Management Framework for Information
+    Systems and Organizations}.
+\end{referencelist}
+\end{document}

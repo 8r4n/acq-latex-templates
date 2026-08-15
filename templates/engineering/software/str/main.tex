@@ -1,0 +1,152 @@
+%% TEMPLATE: Software Test Report (STR)
+%% SOURCE: DI-IPSC-81440 (Software Test Report), ASSIST database. Verified 2026-08-14.
+%% DID: DI-IPSC-81440
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Software Test Report}
+\DocShortName{[ACR]-STR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Developer Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Software Test Lead]}{Software Test Lead}{[Developer Organization]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{STR}{Software Test Report}
+  \acro{CSCI}{Computer Software Configuration Item}
+  \acro{PR}{Problem Report}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-IPSC-81440. Verify required content against the
+  DID as tailored in the CDRL. Report against the tests and test cases
+  exactly as identified in the STP/STD --- renaming or merging cases in the
+  report breaks traceability.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the CSCI tested (with build/version), the tests reported (STP/STD
+  references), dates, and site. Verify against the DID as tailored in the
+  CDRL.
+\end{guidance}
+\subsection{Identification}
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Overview of Test Results}
+\subsection{Overall Assessment}
+\begin{guidance}
+  Assess the software as demonstrated: capabilities shown, remaining
+  deficiencies with their operational impact, and any requirements not yet
+  verified. The assessment must follow from the per-case results in
+  Section~4. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Impact of Test Environment}
+\begin{guidance}
+  Differences between the test environment and the operational environment,
+  and the effect of those differences on the validity of results. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Recommended Improvements}
+
+\section{Detailed Test Results}
+\begin{guidance}
+  One row per test case executed, with verdict against the STD evaluation
+  criteria and the problem report for any failure or deviation. Follow with
+  a narrative subsection per test summarizing results, problems encountered,
+  and deviations from the STD procedures (with authorization). Verify against
+  the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.1in}|p{1.6in}|p{0.7in}|p{1.0in}|p{1.0in}|}
+  \hline
+  \textbf{Test Case} & \textbf{Requirements Addressed} & \textbf{Verdict} &
+  \textbf{PR Ref.} & \textbf{Retest Req'd}\\\hline\endhead
+  [QT-01-TC01] & [SRS-0010, SRS-0020] & [Pass] & [--] & [No]\\\hline
+  [QT-01-TC02] & [SRS-0030, SRS-0040] & [Fail] & [PR-014] & [Yes]\\\hline
+  [QT-02-TC01] & [SRS-0050] & [Pass w/ deviation] & [PR-015] & [No]\\\hline
+\end{longtable}
+\subsection{Test [QT-01]: Results Narrative}
+\subsection{Test [QT-02]: Results Narrative}
+
+\section{Problem Reports}
+\begin{guidance}
+  Every problem report opened or referenced during the reported testing, with
+  severity, status, and disposition. Every failed or deviated case in
+  Section 4 must appear here. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.0in}|p{0.8in}|p{0.8in}|p{1.1in}|}
+  \hline
+  \textbf{PR No.} & \textbf{Description} & \textbf{Severity} &
+  \textbf{Status} & \textbf{Disposition}\\\hline\endhead
+  [PR-014] & [illegal mode transition accepted] & [2] & [Open] &
+    [fix in build n.n+1]\\\hline
+  [PR-015] & [procedure step order corrected in redline] & [5] & [Closed] &
+    [STD change n]\\\hline
+\end{longtable}
+
+\section{Assessment Against Requirements}
+\begin{guidance}
+  State, for each SRS/IRS requirement addressed by the reported tests,
+  whether it is verified, partially verified, or not verified, and carry the
+  results into the VCRM/STP traceability as the authoritative status. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.1in}|p{1.6in}|p{1.4in}|p{1.4in}|}
+  \hline
+  \textbf{Requirement} & \textbf{Test Case(s)} & \textbf{Verification
+  Status} & \textbf{Remaining Action}\\\hline\endhead
+  [SRS-0010] & [QT-01-TC01] & [Verified] & [none]\\\hline
+  [SRS-0030] & [QT-01-TC02] & [Not verified] & [retest after PR-014 fix]\\\hline
+\end{longtable}
+
+\section{Test Log}
+\begin{guidance}
+  Chronological record of test execution: date/time, activity, and
+  significant events. May reference an appendix or attached log. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-IPSC-81440 as tailored in the CDRL.
+  \item[$\square$] Every executed STD test case has a row and verdict in Section 4.
+  \item[$\square$] Every failure/deviation has a PR; every PR listed in Section 5.
+  \item[$\square$] Requirement verification statuses reconciled with the VCRM.
+  \item[$\square$] As-tested build/version and environment recorded.
+  \item[$\square$] Overall assessment consistent with the detailed results.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81440, \emph{Software Test Report (STR)}.
+  \item DI-IPSC-81438, \emph{Software Test Plan (STP)};
+    DI-IPSC-81439, \emph{Software Test Description (STD)}.
+  \item [Software Requirements Specification(s), version, date].
+\end{referencelist}
+\end{document}

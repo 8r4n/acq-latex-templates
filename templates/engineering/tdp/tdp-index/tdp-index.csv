@@ -1,0 +1,11 @@
+element,number,rev,cage,type,format
+Product drawing (assembly),D-100001,B,1ABC2,Drawing,Native CAD + PDF
+Product drawing (housing detail),D-100002,A,1ABC2,Drawing,Native CAD + PDF
+3D model (assembly),M-100001,B,1ABC2,Model,STEP AP242 + native
+Parts list,PL-100001,B,1ABC2,Associated list,CSV + PDF
+Data list,DL-100000,B,1ABC2,Associated list,CSV + PDF
+Item detail specification,SPEC-2001,A,1ABC2,Specification,PDF
+Quality assurance provisions,QAP-3001,A,1ABC2,QAP,PDF
+Special packaging instruction,SPI-4001,-,1ABC2,Packaging data,PDF
+Source control document,SCD-5001,A,1ABC2,SCD,PDF
+IUID marking plan,IUID-6001,-,1ABC2,Marking data,PDF

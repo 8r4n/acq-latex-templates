@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+# Built PDFs (except committed placeholders)
+templates/**/main.pdf
+examples/**/main.pdf
+# Browser tooling
+.playwright-mcp/

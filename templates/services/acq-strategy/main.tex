@@ -1,0 +1,143 @@
+%% TEMPLATE: Services Acquisition Strategy — Acquisition of Services
+%% SOURCE: DoWI 5000.74, Defense Acquisition of Services, w/ Change 1, 24 Jun 2021. Verified 2026-08-14.
+%% DID: n/a (strategy document; no DID)
+\documentclass[services]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Services Acquisition Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Services Acquisition Strategy}
+\DocShortName{[ACR]-SVCS-AS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program/Functional Services Manager]}
+\PEO{[PEO / Senior Services Manager]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Functional Services Manager]}{Functional Services Manager}{[Requiring Activity]}
+\AddSignature{[Decision Authority]}{Services Acquisition Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{FSM}{Functional Services Manager}
+  \acro{QASP}{Quality Assurance Surveillance Plan}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  DoWI 5000.74 requires an acquisition strategy for services acquisitions,
+  scaled to the S-CAT level. This template covers the strategy itself; the
+  SOW/PWS, and QASP are separate documents in
+  \texttt{templates/contracting/}. Coordinate early with the contracting
+  officer and the component senior services manager.
+\end{guidance}
+
+\section{Requirement Overview}
+\begin{guidance}
+  Describe the mission need for the services, the requiring activity, scope,
+  estimated value and S-CAT level, and period of performance. State whether
+  this is a new requirement or a follow-on, and results of the most recent
+  requirements validation.
+\end{guidance}
+[Describe the services requirement, S-CAT, value, and period of performance.]
+
+\section{Requirements Roadmap}
+\begin{guidance}
+  Map required outcomes to performance objectives and standards over the life
+  of the acquisition --- this roadmap feeds the PWS and QASP. Include known
+  demand drivers and expected requirement evolution (option years, surges).
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.6in}|p{1.3in}|p{1.1in}|}
+  \hline
+  \textbf{Required Outcome} & \textbf{Performance Objective} &
+  \textbf{Standard / AQL} & \textbf{Timeframe}\\\hline\endhead
+  [outcome] & [objective] & [standard] & [base/option yr]\\\hline
+\end{longtable}
+
+\section{Market Analysis Summary}
+\begin{guidance}
+  Summarize market research: industry capability and capacity, small business
+  opportunities, commercial practices and pricing structures, incumbent
+  performance, and how findings shaped the strategy. Cite the market research
+  report; do not reproduce it.
+\end{guidance}
+[Summarize market research findings, sources consulted, small business
+analysis, and impact on strategy.]
+
+\section{Business and Contracting Approach}
+\subsection{Contract Vehicle Selection Rationale}
+\begin{guidance}
+  Identify the vehicle (existing IDIQ/GWAC/FSS, new contract) and why it is
+  the best value path: scope fit, competition, fees, administrative burden,
+  and socioeconomic goals. Document alternatives considered.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.9in}|p{2.2in}|}
+  \hline
+  \textbf{Vehicle Considered} & \textbf{Pros} & \textbf{Cons / Reason Not
+  Selected}\\\hline\endhead
+  [vehicle] & [pros] & [cons or "selected --- rationale"]\\\hline
+\end{longtable}
+\subsection{Contract Type and Incentives}
+\begin{guidance}
+  Contract type(s) by task, pricing structure, and incentive approach tied to
+  the performance objectives above.
+\end{guidance}
+[State contract type, pricing arrangement, and incentives.]
+\subsection{Competition and Small Business}
+[State competition approach, set-aside decisions, and subcontracting goals.]
+
+\section{Performance Management Approach}
+\begin{guidance}
+  Describe how performance will be managed after award: surveillance approach
+  (summarized here, detailed in the QASP), the COR structure and training,
+  performance review battle rhythm, use of CPARS, and data the government
+  will collect to manage cost and performance trends.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[Surveillance methods and cadence (ref. QASP)]
+  \item {}[COR appointment and oversight structure]
+  \item {}[Performance review meetings and metrics reporting cadence]
+  \item {}[CPARS and past-performance documentation approach]
+\end{itemize}
+
+\section{Risks and Mitigation}
+\begin{guidance}
+  Identify top acquisition risks (requirement stability, industry capacity,
+  transition/phase-in, key personnel) and mitigations.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{0.9in}|p{2.6in}|}
+  \hline
+  \textbf{Risk} & \textbf{Rating} & \textbf{Mitigation}\\\hline\endhead
+  [risk] & [L/M/H] & [mitigation]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] S-CAT level and decision authority confirmed for the total estimated value.
+  \item[$\square$] Requirements roadmap outcomes trace to the draft PWS and QASP.
+  \item[$\square$] Market research current and cited; small business analysis complete.
+  \item[$\square$] Vehicle selection documents alternatives considered.
+  \item[$\square$] Performance management approach names the COR structure.
+  \item[$\square$] SOW/PWS and QASP prepared separately (templates/contracting/).
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.74, \emph{Defense Acquisition of Services}, with Change 1,
+    24 June 2021.
+  \item DAU, \emph{Services Acquisition Mall (SAM) --- Seven Steps to the
+    Services Acquisition Process}.
+\end{referencelist}
+\end{document}

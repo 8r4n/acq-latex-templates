@@ -1,0 +1,168 @@
+%% TEMPLATE: Modernized Selected Acquisition Report (MSAR) Narrative Input
+%% SOURCE: OUSD(A&S) MSAR Preparation and Review Guidance; 10 U.S.C. 4351 (Selected Acquisition Reports). Verified 2026-08-14.
+%% DID: n/a (statutory report assembled in DAMIR/AVA from program input)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{MSAR Narrative Input --- [Reporting Year]}
+\DocShortName{[ACR]-MSAR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{ACAT I / MDAP}
+\Milestone{[Current phase]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% MSAR content is typically CUI until released; consider [mca,cui].
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{APUC}{Average Procurement Unit Cost}
+  \acro{PAUC}{Program Acquisition Unit Cost}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template drafts the narrative and summary-table content the program
+  office submits for the MSAR; the report of record is assembled in the OSD
+  system from structured data plus these narratives. Keep narratives consistent
+  with the structured data submission --- reviewers reject inputs where the
+  prose and the numbers disagree. All cost data must reconcile to the current
+  APB and the President's Budget position stated below.
+\end{guidance}
+
+\section{Program Description}
+\begin{guidance}
+  Concise public-releasable description: mission, key capabilities, increment
+  or subprogram structure, and current phase. Avoid marketing language; this
+  text appears before Congress. Note changes from last year's description.
+\end{guidance}
+\subsection{Mission and Capabilities}
+\subsection{Program Structure and Phase}
+
+\section{Responsible Offices and Baseline References}
+\begin{longtable}{|p{2.2in}|p{3.9in}|}
+  \hline
+  \textbf{Item} & \textbf{Entry}\\\hline\endhead
+  [Milestone Decision Authority] & [office]\\\hline
+  [Current APB] & [date approved, version]\\\hline
+  [Budget position reflected] & [PB FYxx]\\\hline
+  [Cost estimate reflected] & [ICE/POE, date]\\\hline
+\end{longtable}
+
+\section{Threshold Breaches}
+\begin{guidance}
+  Report status against every APB threshold (cost, schedule, performance) and
+  any statutory unit-cost breach (significant/critical Nunn--McCurdy per
+  10 U.S.C. 4374). For each breach: what breached, when identified, magnitude,
+  cause, and corrective action or rebaseline status. "None" is an explicit
+  answer, not an omitted section.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.0in}|p{1.6in}|p{2.2in}|}
+  \hline
+  \textbf{Breach Type} & \textbf{Status} & \textbf{Magnitude / Date} &
+  \textbf{Cause and Action}\\\hline\endhead
+  [APB cost] & [none/breach] & [value, date] & [cause, action]\\\hline
+  [APB schedule] & [none/breach] & [months, date] & [cause, action]\\\hline
+  [APB performance] & [none/breach] & [KPP affected] & [cause, action]\\\hline
+  [Nunn--McCurdy PAUC/APUC] & [none/sig/critical] & [\% vs baseline] & [certification status]\\\hline
+\end{longtable}
+
+\section{Schedule Summary}
+\begin{guidance}
+  Key events against APB objective and threshold dates with the current
+  estimate. Explain any current estimate beyond threshold in the breach
+  section, and cross-reference. Dates must match the structured submission.
+\end{guidance}
+\begin{longtable}{|p{2.0in}|p{1.2in}|p{1.2in}|p{1.4in}|}
+  \hline
+  \textbf{Event} & \textbf{APB Objective} & \textbf{APB Threshold} &
+  \textbf{Current Estimate}\\\hline\endhead
+  [Milestone C] & [date] & [date] & [date]\\\hline
+  [First delivery] & [date] & [date] & [date]\\\hline
+  [IOC] & [date] & [date] & [date]\\\hline
+  [FOC] & [date] & [date] & [date]\\\hline
+\end{longtable}
+
+\section{Performance Summary}
+\begin{longtable}{|p{1.8in}|p{1.2in}|p{1.2in}|p{1.6in}|}
+  \hline
+  \textbf{KPP / Attribute} & \textbf{Objective} & \textbf{Threshold} &
+  \textbf{Current Estimate / Demonstrated}\\\hline\endhead
+  [KPP 1] & [value] & [value] & [value, basis]\\\hline
+  [KPP 2] & [value] & [value] & [value, basis]\\\hline
+\end{longtable}
+\begin{guidance}
+  For each KPP not yet demonstrated, state the basis of the current estimate
+  (analysis, test event planned). Flag any KPP at risk and cross-reference the
+  breach section if applicable.
+\end{guidance}
+
+\section{Cost and Funding Summary}
+\begin{guidance}
+  Total program acquisition cost by appropriation in base-year and then-year
+  dollars, current estimate vs.\ APB, plus PAUC/APUC against the original and
+  current baselines. Explain year-over-year cost change by category (quantity,
+  schedule, engineering, estimating, other) in the variance narrative.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.2in}|p{1.2in}|p{1.6in}|}
+  \hline
+  \textbf{Appropriation} & \textbf{APB (BY\$M)} & \textbf{Current (BY\$M)} &
+  \textbf{Current (TY\$M)}\\\hline\endhead
+  [RDT\&E] & [value] & [value] & [value]\\\hline
+  [Procurement] & [value] & [value] & [value]\\\hline
+  [MILCON] & [value] & [value] & [value]\\\hline
+  [O\&M / other] & [value] & [value] & [value]\\\hline
+  \textbf{Total} & [value] & [value] & [value]\\\hline
+\end{longtable}
+\subsection{Unit Cost}
+\begin{longtable}{|p{1.4in}|p{1.5in}|p{1.5in}|p{1.4in}|}
+  \hline
+  \textbf{Metric} & \textbf{Original Baseline} & \textbf{Current Baseline} &
+  \textbf{Current Estimate}\\\hline\endhead
+  [PAUC (BY\$M)] & [value] & [value] & [value]\\\hline
+  [APUC (BY\$M)] & [value] & [value] & [value]\\\hline
+  [Quantity] & [value] & [value] & [value]\\\hline
+\end{longtable}
+\subsection{Cost Variance Narrative}
+
+\section{Program Notes}
+\begin{guidance}
+  Anything the reader needs to interpret the data: restructures, quantity
+  changes, subprogram reporting changes, contract awards/terminations this
+  period, and known issues that will appear in next year's report.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Narratives agree with the structured data submission (dates, dollars, quantities).
+  \item[$\square$] Every APB parameter is reported; "none" breaches stated explicitly.
+  \item[$\square$] Cost tables reconcile to the current APB and stated budget position.
+  \item[$\square$] PAUC/APUC computed against both original and current baselines.
+  \item[$\square$] Cost variance narrative allocates change to standard categories.
+  \item[$\square$] Markings reviewed for release; CUI applied until publication.
+\end{itemize}
+
+\begin{referencelist}
+  \item 10 U.S.C. 4351--4358, \emph{Selected Acquisition Reports} (statutory basis).
+  \item OUSD(A\&S), \emph{MSAR Preparation and Review Guidance} (current cycle memorandum).
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,143 @@
+%% TEMPLATE: System Safety Hazard Analysis / Safety Assessment Report (SAR)
+%% SOURCE: MIL-STD-882E, System Safety (11 May 2012, w/Change 1 2023). Verified 2026-08-14.
+%% DID: DI-SAFT-80101 (Safety Assessment Report); DI-SAFT-80102 (System Safety Hazard Analysis Report) — verify CDRL revision letters.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{System Safety Hazard Analysis / Safety Assessment Report}
+\DocShortName{[ACR]-SAR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Review]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[System Safety Working Group / Contractor]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[System Safety Lead]}{System Safety Manager}{[Org]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Org]}
+\AddSignature{[Program Manager]}{Program Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{RAC}{Risk Assessment Code}
+  \acro{HTS}{Hazard Tracking System}
+  \acro{CAE}{Component Acquisition Executive}
+  \acro{ESOH}{Environment, Safety, and Occupational Health}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  State the purpose (comprehensive evaluation of the mishap risk of the system
+  as designed/tested), the configuration assessed, and the analyses this report
+  integrates (PHA, SSHA, SHA, O\&SHA, HHA). Reviewers verify the report supports
+  the risk acceptance decisions required before the upcoming event
+  (test, fielding, milestone).
+\end{guidance}
+
+\section{System Description}
+\begin{guidance}
+  System, operating environment, energy sources, hazardous materials, and
+  interfaces relevant to safety. Identify subsystems excluded and why.
+\end{guidance}
+
+\section{Safety Criteria}
+\begin{guidance}
+  Reproduce the program's severity and probability definitions and risk matrix
+  if tailored from MIL-STD-882E Tables I--III; otherwise state that the standard
+  tables apply. The matrix below uses the standard severity (1--4) and
+  probability (A--F) categories.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|c|c|c|c|}
+  \hline \textbf{Probability} & \textbf{1 Catastrophic} & \textbf{2 Critical} &
+  \textbf{3 Marginal} & \textbf{4 Negligible}\\\hline\endhead
+  A -- Frequent & \riskS{High} & \riskS{High} & \riskH{Serious} & \riskM{Medium}\\\hline
+  B -- Probable & \riskS{High} & \riskS{High} & \riskH{Serious} & \riskM{Medium}\\\hline
+  C -- Occasional & \riskS{High} & \riskH{Serious} & \riskM{Medium} & \riskL{Low}\\\hline
+  D -- Remote & \riskH{Serious} & \riskM{Medium} & \riskM{Medium} & \riskL{Low}\\\hline
+  E -- Improbable & \riskM{Medium} & \riskM{Medium} & \riskM{Medium} & \riskL{Low}\\\hline
+  F -- Eliminated & \multicolumn{4}{c|}{Eliminated}\\\hline
+\end{longtable}
+Risk acceptance authorities per MIL-STD-882E and DoWI 5000.88: High ---
+Component Acquisition Executive; Serious --- Program Executive Officer;
+Medium and Low --- Program Manager. User representative concurrence is
+required for High and Serious risk acceptance.
+
+\section{Analysis Methodology}
+\begin{guidance}
+  Describe the hazard analysis techniques used (per the tailored 882E task
+  list), data sources (FMECA, mishap data, test results), the HTS of record,
+  and the functional hazard analysis linkage to software safety criticality
+  (Table V software control categories) where applicable.
+\end{guidance}
+
+\section{Hazard Tracking Summary}
+\begin{guidance}
+  One row per hazard from the HTS. Initial RAC is before mitigation; residual
+  RAC after verified mitigation. The acceptance column names the authority who
+  accepted (or must accept) the residual risk, with the acceptance date or
+  target. Use \texttt{\textbackslash riskS/H/M/L} to color RAC cells.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.1in}|p{0.4in}|p{0.45in}|p{0.6in}|p{1.4in}|p{0.6in}|p{0.9in}|}
+  \hline \textbf{ID} & \textbf{Hazard} & \textbf{Sev.} & \textbf{Prob.} &
+  \textbf{RAC} & \textbf{Mitigation} & \textbf{Resid.\ RAC} &
+  \textbf{Acceptance}\\\hline\endhead
+  [H-001] & [hazard description] & [1--4] & [A--F] & \riskH{[Serious]} &
+  [design measure / procedure] & \riskM{[Med]} & [PEO, date]\\\hline
+  [H-002] & [hazard description] & [1--4] & [A--F] & \riskM{[Medium]} &
+  [mitigation] & \riskL{[Low]} & [PM, date]\\\hline
+\end{longtable}
+
+\section{Mitigation Verification}
+\begin{guidance}
+  For each mitigation credited in the residual RAC: how it was verified
+  (test, inspection, analysis, demonstration), evidence reference, and status.
+  Unverified mitigations may not reduce the assessed risk.
+\end{guidance}
+
+\section{Hazardous Materials and ESOH Compliance}
+\begin{guidance}
+  Summarize hazardous materials introduced or eliminated, NEPA/EO 12114
+  compliance status, and any safety releases or safety confirmations required
+  for test and fielding.
+\end{guidance}
+
+\section{Conclusions and Risk Acceptance Status}
+\begin{guidance}
+  State whether the system is safe to [test/field/operate] within the analyzed
+  envelope; list all open High/Serious risks and their acceptance path and
+  dates. Reviewers check that no High/Serious residual risk lacks a named
+  acceptance authority.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Hazard table reconciled with the hazard tracking system of record (export date noted).
+  \item[$\square$] Severity/probability definitions match the approved (tailored) matrix.
+  \item[$\square$] Every residual High/Serious risk has a named acceptance authority and user-representative concurrence plan.
+  \item[$\square$] All credited mitigations have verification evidence cited.
+  \item[$\square$] Software safety criticality addressed for safety-significant functions.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-882E, \emph{Department of War Standard Practice: System
+    Safety}, with Change 1.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems} (ESOH and risk
+    acceptance requirements).
+  \item Joint Software Systems Safety Engineering Handbook.
+\end{referencelist}
+\end{document}

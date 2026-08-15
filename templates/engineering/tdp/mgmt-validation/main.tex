@@ -1,0 +1,149 @@
+%% TEMPLATE: TDP Management/Delivery Plan and Validation Report
+%% SOURCE: MIL-STD-31000B, Technical Data Packages (management, delivery, and validation conventions). Verified 2026-08-14.
+%% DID: DI-SESS-80776 (Technical Data Package; validation tailored per CDRL)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{TDP Management/Delivery Plan and Validation Report}
+\DocShortName{[ACR]-TDP-MVP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Name]}{Data Manager}{[Program Office]}
+\AddSignature{[Name]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{PCA}{Physical Configuration Audit}
+  \acro{QAP}{Quality Assurance Provisions}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Part I of this document plans how the TDP is managed and delivered across
+  the contract; Part II reports validation --- the evidence-based answer to
+  one question: \emph{can a qualified manufacturer build and accept the item
+  from the TDP alone?} Validation is more than format checking; the strongest
+  method is a build-to demonstration using only the delivered package.
+\end{guidance}
+
+\section{Part I --- TDP Management and Delivery Plan}
+\subsection{Management Approach and Responsibilities}
+\begin{guidance}
+  Who owns the TDP at each phase (contractor vs.\ Government design activity),
+  the PDM/PLM environment, and how TDP configuration control ties to the CM
+  plan and to FCA/PCA events.
+\end{guidance}
+\subsection{Delivery Schedule}
+\begin{guidance}
+  One row per CDRL delivery of TDP content. ``Mode'' is the transfer mechanism
+  (repository upload, media). Dates should key to events (e.g., CDR + 60 days)
+  rather than calendar dates where possible.
+\end{guidance}
+{\small
+\begin{longtable}{|p{0.55in}|p{1.35in}|p{1.0in}|p{0.85in}|p{0.75in}|p{0.9in}|}
+  \hline
+  \textbf{CDRL} & \textbf{TDP Element(s)} & \textbf{DID} & \textbf{Due} &
+  \textbf{Format} & \textbf{Mode}\\\hline\endhead
+  [A012] & [developmental design drawings/models] & [DI-SESS-80776] & [CDR + 60 d]
+    & [STEP + PDF] & [repository]\\\hline
+  [A013] & [production drawings/models, associated lists] & [DI-SESS-80776]
+    & [PCA] & [native + STEP + PDF] & [repository]\\\hline
+  [A014] & [QAP, packaging data, IUID marking data] & [DI-SESS-80776] & [PCA]
+    & [PDF + CSV] & [repository]\\\hline
+\end{longtable}
+}
+\subsection{Rights, Markings, and Access}
+\begin{guidance}
+  Reference the DFARS 252.227-7017 assertions list and state how restrictive
+  legends and distribution statements are verified at each delivery.
+\end{guidance}
+\subsection{Acceptance Criteria for Deliveries}
+\begin{guidance}
+  Define delivery-level checks (index completeness, file integrity, format
+  conformance, marking correctness) that precede engineering review.
+\end{guidance}
+
+\section{Part II --- TDP Validation Report}
+\subsection{Validation Approach}
+\begin{guidance}
+  State the method(s): desktop review against MIL-STD-31000B element
+  requirements, model/drawing interrogation, cross-check of associated lists,
+  and --- where contracted --- physical build validation in which an
+  independent shop manufactures and accepts the item using only the TDP.
+\end{guidance}
+\subsection{Validation Events}
+\begin{longtable}{|p{0.5in}|p{1.45in}|p{1.25in}|p{1.05in}|p{1.35in}|}
+  \hline
+  \textbf{Event} & \textbf{Scope} & \textbf{Method} & \textbf{Date} &
+  \textbf{Result}\\\hline\endhead
+  V1 & [index vs.\ delivered files] & [desktop audit] & [date] & [pass / discrepancies logged]\\\hline
+  V2 & [drawings/models vs.\ as-built at PCA] & [PCA cross-check] & [date] & [result]\\\hline
+  V3 & [build-to demonstration, item [D-100002-1]] & [independent manufacture
+    and QAP acceptance] & [date] & [result]\\\hline
+\end{longtable}
+\subsection{Does the TDP Build the Item?}
+\begin{guidance}
+  The bottom line: state plainly whether the item was (or could be)
+  manufactured and accepted using only the TDP, what tribal knowledge or
+  vendor-only data was needed to close gaps, and whether those gaps are now
+  captured in the package.
+\end{guidance}
+\subsection{Discrepancy Log}
+\begin{guidance}
+  Track every validation finding to closure. Severity: 1 = prevents
+  manufacture/acceptance; 2 = workaround required; 3 = editorial.
+\end{guidance}
+{\small
+\begin{longtable}{|p{0.4in}|p{1.0in}|p{1.75in}|p{0.35in}|p{1.2in}|p{0.65in}|}
+  \hline
+  \textbf{ID} & \textbf{Element} & \textbf{Description} & \textbf{Sev} &
+  \textbf{Disposition} & \textbf{Status}\\\hline\endhead
+  D-001 & [D-100002] & [missing thread callout, hole [7]] & [1] & [ECN [number]
+    issued] & [Closed]\\\hline
+  D-002 & [PL-100001] & [find no.\ [4] qty mismatch vs.\ model] & [2] & [list
+    regenerated from PDM] & [Closed]\\\hline
+  D-003 & [QAP-3001] & [no acceptance criterion for marking] & [3] & [row added
+    at rev [B]] & [Open]\\\hline
+\end{longtable}
+}
+\subsection{Certification}
+\begin{guidance}
+  Validation certification statement, signed by the design activity and the
+  Government engineering authority, with the TDP index revision it applies to.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Delivery schedule reconciled with the CDRL and event dates in the IMS.
+  \item[$\square$] Every delivery row names the DID tailoring and format actually on contract.
+  \item[$\square$] Validation events cover every TDP element type delivered.
+  \item[$\square$] All severity-1 discrepancies closed via engineering change, not waivers, before certification.
+  \item[$\square$] Build-to demonstration (if contracted) used only the delivered TDP --- deviations documented.
+  \item[$\square$] Certification cites the exact TDP index revision validated.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+  \item DI-SESS-80776, \emph{Technical Data Package}.
+  \item MIL-HDBK-61, \emph{Configuration Management Guidance} (FCA/PCA linkage).
+\end{referencelist}
+\end{document}

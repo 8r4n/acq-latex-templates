@@ -1,0 +1,141 @@
+%% TEMPLATE: Corrosion Prevention and Control Plan (CPCP)
+%% SOURCE: DoWI 5000.67 (Prevention and Mitigation of Corrosion on DoW Military Equipment and Infrastructure); DoW Corrosion Prevention and Control Planning Guidebook. Verified 2026-08-14.
+%% DID: cite the CDRL-invoked CPC plan DID (e.g., DI-MFFP series); verify against the current contract.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Corrosion Prevention and Control Plan}
+\DocShortName{[ACR]-CPCP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Phase]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Corrosion Prevention Advisory Team]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[CPC Lead]}{Corrosion Prevention and Control Lead}{[Org]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CPC}{Corrosion Prevention and Control}
+  \acro{CPAT}{Corrosion Prevention Advisory Team}
+  \acro{ESC}{Environmental Severity Classification}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, system covered, operating environments (marine, tropical,
+  industrial), and the DoWI 5000.67 requirement this plan satisfies. State the
+  life-cycle cost rationale: corrosion decisions made at design time dominate
+  sustainment cost. Reviewers look for CPC integrated into design and
+  maintenance planning, not a coatings appendix.
+\end{guidance}
+
+\section{CPC Organization}
+\begin{guidance}
+  CPAT membership (program office, contractor materials engineering, using
+  command, depot), charter, meeting cadence, and how CPC findings enter design
+  reviews and the change process.
+\end{guidance}
+
+\section{Operating Environment and Severity}
+\begin{guidance}
+  Characterize expected basing/deployment environments and assign environmental
+  severity classifications. These drive materials selection and inspection
+  intervals below.
+\end{guidance}
+
+\section{Corrosion-Prone Areas}
+\begin{guidance}
+  Identify design areas at elevated corrosion risk: dissimilar-metal joints,
+  crevices and faying surfaces, drainage/low points, fastener penetrations,
+  battery and washdown areas, electronics enclosures. For fielded analogues,
+  cite historical corrosion data from similar systems.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.4in}|p{1.4in}|p{1.5in}|}
+  \hline \textbf{Area / Feature} & \textbf{Corrosion Mechanism} &
+  \textbf{Design Mitigation} & \textbf{Residual Concern}\\\hline\endhead
+  [area] & [galvanic / crevice / SCC] & [isolation, sealant, drainage] &
+  [inspection burden]\\\hline
+\end{longtable}
+
+\section{Materials, Finishes, and Processes Selection}
+\begin{guidance}
+  Selection criteria and controlling documents (e.g., MIL-STD-889 dissimilar
+  metals, MIL-STD-7179 / MIL-STD-1568 conventions for finishes and treatments,
+  applicable service standards). Note prohibited materials (cadmium,
+  hexavalent chrome restrictions) and approved alternatives.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.3in}|p{1.4in}|p{1.7in}|}
+  \hline \textbf{Application} & \textbf{Material / Alloy} &
+  \textbf{Finish / Coating System} & \textbf{Specification}\\\hline\endhead
+  [structure/fastener/etc.] & [material] & [primer/topcoat/CPC compound] &
+  [spec no.]\\\hline
+\end{longtable}
+
+\section{Preservation, Packaging, and Storage}
+\begin{guidance}
+  CPC measures for shipment and storage: preservation levels, desiccants and
+  humidity indicators, controlled-humidity storage requirements, and
+  reapplication intervals for preservation compounds.
+\end{guidance}
+
+\section{Inspection and Maintenance Intervals}
+\begin{guidance}
+  Corrosion inspection tasks, intervals by environmental severity, acceptance/
+  rework criteria, and feedback into condition-based maintenance. Intervals
+  must trace to the severity classifications and the corrosion-prone area
+  list.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1.2in}|p{1.1in}|p{1.8in}|}
+  \hline \textbf{Inspection Task} & \textbf{Area} & \textbf{Interval (by
+  ESC)} & \textbf{Criteria / Corrective Action}\\\hline\endhead
+  [visual/NDI task] & [zone] & [e.g., 12/24 mo] & [rework threshold]\\\hline
+\end{longtable}
+
+\section{Data Collection and Feedback}
+\begin{guidance}
+  How corrosion findings from test and fielded assets are captured
+  (maintenance data systems, corrosion condition surveys), analyzed, and fed
+  back into design changes, technical manuals, and this plan's revision cycle.
+\end{guidance}
+
+\section{Contract and Sustainment Integration}
+\begin{guidance}
+  CPC requirements in specifications and SOWs, CDRLs delivering corrosion
+  analyses and finish schedules, and alignment with the LCSP and depot
+  maintenance planning.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Operating environments and severity classifications documented.
+  \item[$\square$] Corrosion-prone area table covers dissimilar-metal joints, crevices, and drainage.
+  \item[$\square$] Materials/finishes table cites controlling specifications; prohibited materials addressed.
+  \item[$\square$] Inspection intervals trace to environmental severity.
+  \item[$\square$] CPAT charter and review-gate integration documented.
+  \item[$\square$] CPC requirements flowed into specs/SOW and consistent with the LCSP.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.67, \emph{Prevention and Mitigation of Corrosion on DoW
+    Military Equipment and Infrastructure}.
+  \item DoW, \emph{Corrosion Prevention and Control Planning Guidebook for
+    Military Systems and Equipment}.
+  \item MIL-STD-889, \emph{Dissimilar Metals}.
+\end{referencelist}
+\end{document}

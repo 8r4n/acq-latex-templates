@@ -1,0 +1,135 @@
+%% TEMPLATE: System Training Plan (STP)
+%% SOURCE: DoWI 5000.02/5000.91 product support and HSI training planning expectations; Component analogs (Army STRAP per TRADOC policy, Navy NTSP per OPNAVINST 1500.76 series) — verify the Component-directed format. Verified 2026-08-14.
+%% DID: per Component/CDRL (e.g., training program development DIDs); this template is Component-neutral.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{System Training Plan}
+\DocShortName{[ACR]-STP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Phase]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Training Systems Manager]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Training Systems Manager]}{Training Systems Manager}{[Org]}
+\AddSignature{[Product Support Manager]}{Product Support Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{NET}{New Equipment Training}
+  \acro{POI}{Program of Instruction}
+  \acro{TTE}{Technical Training Equipment}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, system covered, and the training outcome required at fielding
+  (operators and maintainers qualified before first unit equipped). State the
+  Component training-plan format this document implements or tailors, and the
+  linkage to the LCSP manpower/personnel/training elements and HSI analysis.
+\end{guidance}
+
+\section{Training Concept}
+\begin{guidance}
+  Overall strategy: institutional vs.\ unit vs.\ NET; resident, exported, and
+  distributed learning mix; use of simulators/embedded training vs.\ live
+  equipment; and the transition from contractor-led NET to organic
+  institutional training with dates.
+\end{guidance}
+
+\section{Target Audiences and Tasks}
+\begin{guidance}
+  One row per audience. Tasks derive from the task analysis (link the source:
+  job task analysis, maintenance task analysis/LORA outputs). Reviewers check
+  that every maintainer task at each maintenance level has a training home.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.9in}|p{1.2in}|p{1.3in}|}
+  \hline \textbf{Audience (MOS/NEC/rate)} & \textbf{Critical Tasks} &
+  \textbf{Prerequisites} & \textbf{Annual Throughput}\\\hline\endhead
+  [operator] & [operate, emergency procedures] & [prior course] & [nn/yr]\\\hline
+  [maintainer, O-level] & [PMCS, fault isolation, LRU R\&R] & [prior course] &
+  [nn/yr]\\\hline
+\end{longtable}
+
+\section{Training Products by Course}
+\begin{guidance}
+  For each course: POI status, training products (courseware, technical
+  manuals used, devices/TTE, embedded/simulation), media, and the developing
+  organization. Products must trace to the audiences/tasks above.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1in}|p{1.5in}|p{1in}|p{1in}|}
+  \hline \textbf{Course} & \textbf{Audience} & \textbf{Products / Media} &
+  \textbf{Developer} & \textbf{Status}\\\hline\endhead
+  [course title] & [audience] & [courseware, simulator, TMs] & [org] &
+  [in dev / validated]\\\hline
+\end{longtable}
+
+\section{Training Devices and Facilities}
+\begin{guidance}
+  Simulators, part-task trainers, TTE, and facility requirements; concurrency
+  management between devices and the fielded configuration; and device
+  delivery dates relative to course start.
+\end{guidance}
+
+\section{Training Schedule}
+\begin{guidance}
+  Key dates: courseware development milestones, training device deliveries,
+  instructor cadre training, pilot course and validation, NET team schedule by
+  gaining unit, and institutional course start. Schedule must support first
+  unit equipped.
+\end{guidance}
+\begin{longtable}{|p{2.2in}|p{1.2in}|p{1.2in}|p{1.2in}|}
+  \hline \textbf{Event} & \textbf{Planned Date} & \textbf{Dependency} &
+  \textbf{Status}\\\hline\endhead
+  [pilot course] & [date] & [courseware validated] & [on track]\\\hline
+\end{longtable}
+
+\section{Test-to-Fielding Linkage}
+\begin{guidance}
+  How training readiness supports test and fielding gates: training of test
+  crews before operational test (TRR entrance criteria), use of OT\&E results
+  to validate courseware, and the certification that gaining units are trained
+  before equipment transfer. Reviewers look for explicit TRR and materiel
+  fielding/release criteria tied to training completion.
+\end{guidance}
+
+\section{Resources and Responsibilities}
+\begin{guidance}
+  Funding by appropriation and year for courseware, devices, instructors, and
+  NET; responsible organizations; and instructor/cadre manpower. Flag
+  unfunded requirements.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Audiences/tasks trace to the current task analysis and LORA maintenance levels.
+  \item[$\square$] Every course maps to audiences and lists product status.
+  \item[$\square$] Device and courseware deliveries precede dependent course starts.
+  \item[$\square$] TRR and fielding criteria explicitly include training completion.
+  \item[$\square$] Concurrency plan exists for devices vs.\ fielded configuration.
+  \item[$\square$] Format verified against the Component-directed training plan requirement.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.91, \emph{Product Support Management for the Adaptive
+    Acquisition Framework}.
+  \item Component training development policy ([e.g., TRADOC Reg 350-70 /
+    OPNAVINST 1500.76 series / AFI 36-2670] --- cite the applicable one).
+  \item DoW, \emph{Human Systems Integration Guidebook}.
+\end{referencelist}
+\end{document}

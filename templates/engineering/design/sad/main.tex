@@ -1,0 +1,144 @@
+%% TEMPLATE: Software Architecture Description (SAD)
+%% SOURCE: ISO/IEC/IEEE 42010:2022 (Software, systems and enterprise ---
+%%         Architecture description). Verified 2026-08-14.
+%% DID: n/a (program-unique CDRL; insert the DID cited in your CDRL if one is
+%%      levied, e.g., a tailored design/architecture DID)
+\documentclass[mca]{dodacqdoc}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Software Architecture Description: [System/CSCI Name]}
+\DocShortName{[ACR]-SAD}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AD}{Architecture Description}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This AD conforms to ISO/IEC/IEEE 42010: identify stakeholders and their
+  concerns, frame each concern with a viewpoint, express the architecture in
+  views governed by those viewpoints, and record decisions and rationale.
+  Conformance requires every concern to be framed by at least one viewpoint
+  and every view to be governed by exactly one viewpoint. Verify content
+  against the DID as tailored in the CDRL if this AD is a contract
+  deliverable.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose and Scope}
+\subsection{Architecture Overview}
+\begin{guidance}
+  A one-page narrative of the system of interest, its context, and the
+  architectural approach, suitable for readers who go no further.
+\end{guidance}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Stakeholders and Concerns}
+\begin{guidance}
+  Enumerate stakeholders (users, operators, acquirers, developers,
+  maintainers, accreditors,~\dots) and their concerns (fitness for purpose,
+  feasibility, risk, maintainability, security,~\dots). Every concern must
+  map to at least one viewpoint; unframed concerns are a conformance gap.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{2.5in}|p{1.7in}|}
+  \hline
+  \textbf{Stakeholder} & \textbf{Concerns} &
+  \textbf{Framed By (Viewpoint)}\\\hline\endhead
+  [Operators] & [operational performance, usability] & [Functional,
+    Deployment]\\\hline
+  [Acquirer/PMO] & [cost, schedule, supportability] & [Deployment,
+    Decision log]\\\hline
+  [Developers] & [buildability, modifiability] & [Logical,
+    Development]\\\hline
+  [Security accreditor] & [attack surface, controls allocation] &
+    [Security]\\\hline
+\end{longtable}
+
+\section{Architecture Viewpoints}
+\begin{guidance}
+  For each viewpoint: the concerns it frames, typical stakeholders, model
+  kinds (notations, e.g., UML component diagrams, deployment diagrams), and
+  any conventions. Cite the source if a published viewpoint is reused.
+\end{guidance}
+\subsection{Viewpoint: Functional/Logical}
+\subsection{Viewpoint: Development}
+\subsection{Viewpoint: Deployment/Physical}
+\subsection{Viewpoint: Security}
+\subsection{Viewpoint: [Other, e.g., Information/Data]}
+
+\section{Architecture Views}
+\begin{guidance}
+  One view per viewpoint above, each containing its models (diagrams plus
+  element catalogs). Note and justify any known inconsistencies between
+  views; record correspondences in Section~\ref{sec:corr}.
+\end{guidance}
+\subsection{Functional/Logical View}
+[Insert component diagram and element catalog.]
+\subsection{Development View}
+[Module/layer structure, allowed dependencies, build structure.]
+\subsection{Deployment/Physical View}
+[Nodes, processes-to-nodes allocation, networks.]
+\subsection{Security View}
+[Trust boundaries, controls allocation, data protection at rest/in transit.]
+
+\section{Consistency and Correspondences}\label{sec:corr}
+\begin{longtable}{|p{1.2in}|p{1.4in}|p{1.4in}|p{1.5in}|}
+  \hline
+  \textbf{Correspondence} & \textbf{View/Element A} &
+  \textbf{View/Element B} & \textbf{Rule / Note}\\\hline\endhead
+  [C-01] & [logical component] & [deployment node] & [allocation rule]\\\hline
+\end{longtable}
+
+\section{Architecture Decisions}
+\begin{guidance}
+  The decision log is the heart of 42010 rationale: each entry records the
+  decision, status, the concerns it addresses, alternatives considered, and
+  consequences. Keep it current --- reviewers use it to test whether the
+  architecture is being managed.
+\end{guidance}
+\begin{longtable}{|p{0.6in}|p{1.5in}|p{0.7in}|p{1.0in}|p{1.1in}|p{1.3in}|}
+  \hline
+  \textbf{ID} & \textbf{Decision} & \textbf{Status} &
+  \textbf{Concerns} & \textbf{Alternatives} &
+  \textbf{Rationale / Consequences}\\\hline\endhead
+  [AD-01] & [decision statement] & [approved] & [concern refs] &
+    [alternatives considered] & [rationale; consequences]\\\hline
+  [AD-02] & [decision statement] & [proposed] & [concern refs] &
+    [alternatives] & [rationale]\\\hline
+\end{longtable}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every stakeholder concern is framed by at least one
+    viewpoint (no orphans in the Section~3 table).
+  \item[$\square$] Every view is governed by exactly one defined viewpoint.
+  \item[$\square$] Known inter-view inconsistencies are recorded and
+    dispositioned.
+  \item[$\square$] Decision log current; each decision cites concerns and
+    alternatives.
+  \item[$\square$] Content verified against the DID as tailored in the CDRL
+    (if a contract deliverable).
+\end{itemize}
+
+\begin{referencelist}
+  \item ISO/IEC/IEEE 42010:2022, \emph{Software, systems and enterprise ---
+    Architecture description}.
+  \item ISO/IEC/IEEE 12207, \emph{Software life cycle processes}.
+  \item [Program software development plan / SRS references].
+\end{referencelist}
+\end{document}

@@ -1,0 +1,149 @@
+%% TEMPLATE: Digital Engineering / Modeling & Simulation Implementation Plan
+%% SOURCE: DoW Modeling and Simulation for Test and Evaluation Guidebook; DoWI 5000.97, Digital Engineering; DoWI 5000.61 (M&S VV&A). Verified 2026-08-14.
+%% DID: n/a (program plan; often a SEP/TEMP companion)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Digital Engineering and Modeling \& Simulation Implementation Plan}
+\DocShortName{[ACR]-DEMS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[DE Lead]}{Digital Engineering / M\&S Lead}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ASoT}{Authoritative Source of Truth}
+  \acro{MBSE}{Model-Based Systems Engineering}
+  \acro{M\&S}{Modeling and Simulation}
+  \acro{VV\&A}{Verification, Validation, and Accreditation}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the M\&S for T\&E Guidebook, DoWI 5000.97, and DoWI
+  5000.61. The plan tells reviewers three things: what digital artifacts and
+  models the program depends on, where the authoritative versions live, and how
+  each model earns credibility (VV\&A) before its output informs a decision.
+  Coordinate with the SEP (DE ecosystem) and TEMP (M\&S in test).
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, scope (which decisions and events this plan's models support), and
+  relationship to the SEP, TEMP, and any enterprise digital-engineering
+  strategy. State the intended uses of M\&S: requirements analysis, design
+  trades, test planning and augmentation, and evaluation.
+\end{guidance}
+\subsection{Digital Engineering Vision and Objectives}
+[What the program expects DE/M\&S to buy down: fewer physical prototypes,
+earlier defect discovery, test-point reduction --- with measures.]
+\subsection{Governing Policies and Agreements}
+[Component DE policy, data rights and model-delivery contract language, and
+government purpose rights to models.]
+
+\section{Authoritative Source of Truth}
+\begin{guidance}
+  Identify the ASoT environment: the toolchain and repositories holding the
+  authoritative system model and data, configuration management of model
+  baselines, access control for government/contractor users, and how derived
+  artifacts (documents, drawings) are generated from --- not maintained apart
+  from --- the ASoT. Reviewers look for a named environment with CM discipline,
+  not a slogan.
+\end{guidance}
+\subsection{Environment and Infrastructure}
+[Platforms, hosting, classification level, and government access.]
+\subsection{Model and Data Configuration Management}
+[Baseline control, versioning, review/release workflow, and digital-artifact
+delivery at technical reviews.]
+
+\section{Model and Tool Inventory}
+\begin{guidance}
+  Inventory the models, simulations, and key tools the program will rely on,
+  their intended use, owner, and credibility status. Keep the authoritative
+  inventory in the ASoT; summarize here.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.4in}|p{1.0in}|p{0.9in}|p{1.0in}|}
+  \hline
+  \textbf{Model / Tool} & \textbf{Intended Use} & \textbf{Owner} &
+  \textbf{Fidelity} & \textbf{VV\&A Status}\\\hline\endhead
+  [system model] & [MBSE / requirements] & [org] & [descriptive] & [n/a --- CM'd]\\\hline
+  [performance sim] & [design trades, T\&E augmentation] & [org] & [level] & [accredited MM/YY]\\\hline
+  [environment model] & [scenario generation] & [org] & [level] & [in validation]\\\hline
+\end{longtable}
+
+\section{M\&S Support to Test and Evaluation}
+\begin{guidance}
+  Map models to the test events and evaluation measures they support: pre-test
+  prediction, test augmentation (conditions not achievable live), and
+  post-test extrapolation. Tie each use to the TEMP evaluation framework;
+  reviewers reject M\&S uses that appear here but not in the TEMP.
+\end{guidance}
+[Model-to-test-event mapping and the live-virtual-constructive approach, if any.]
+
+\section{Verification, Validation, and Accreditation}
+\begin{guidance}
+  Per DoWI 5000.61, every model whose output informs an acquisition or test
+  decision needs VV\&A commensurate with its intended use. Describe the V\&V
+  methods (code verification, benchmark comparison, validation against test
+  data) and the accreditation process: who accredits for which intended use,
+  and the artifacts (accreditation plans/reports) produced.
+\end{guidance}
+\subsection{V\&V Approach}
+[Methods, referent data sources, and acceptability criteria by model.]
+\subsection{Accreditation Responsibilities}
+\begin{longtable}{|p{1.4in}|p{1.5in}|p{1.3in}|p{1.2in}|}
+  \hline
+  \textbf{Model} & \textbf{Intended Use} &
+  \textbf{Accreditation Authority} & \textbf{Target Date}\\\hline\endhead
+  [performance sim] & [OT\&E augmentation] & [OTA / responsible official] & [Mon YYYY]\\\hline
+  [threat model] & [DT scenario drive] & [authority] & [Mon YYYY]\\\hline
+\end{longtable}
+
+\section{Resources, Roles, and Schedule}
+[DE/M\&S staffing, infrastructure funding, and key events (model deliveries,
+VV\&A milestones) synchronized with the IMS and review timeline.]
+
+\section{Plan Maintenance}
+[Update triggers: tool changes, new intended uses, accreditation results, and
+milestone reviews.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] ASoT environment named, with CM workflow and government access described.
+  \item[$\square$] Every model in the inventory has an intended use, owner, and VV\&A status.
+  \item[$\square$] Each decision-informing model has an accreditation authority and target date.
+  \item[$\square$] M\&S uses in this plan appear in the TEMP evaluation framework (and vice versa).
+  \item[$\square$] Contract language secures model deliveries and data rights consistent with the IP Strategy.
+  \item[$\square$] VV\&A milestones appear in the IMS ahead of the decisions they support.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.97, \emph{Digital Engineering}.
+  \item DoWI 5000.61, \emph{DoW Modeling and Simulation (M\&S) Verification,
+    Validation, and Accreditation (VV\&A)}.
+  \item DoW, \emph{Modeling and Simulation for Test and Evaluation Guidebook}.
+\end{referencelist}
+\end{document}

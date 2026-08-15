@@ -1,0 +1,153 @@
+%% TEMPLATE: Engineering Analysis Report (structural/thermal/EMI-EMC shell)
+%% SOURCE: Generic engineering analysis reporting practice; commonly delivered
+%%         under DI-MISC-80508 (Technical Report -- Study/Services) as
+%%         tailored. Verified 2026-08-14.
+%% DID: DI-MISC-80508
+\documentclass[mca]{dodacqdoc}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{[Structural / Thermal / EMI-EMC] Analysis Report: [Item Name]}
+\DocShortName{[ACR]-EAR}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MS}{Margin of Safety}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Generic shell for a discipline analysis report (structural, thermal,
+  EMI/EMC, or similar). Retitle and prune discipline-specific rows. An
+  analysis report is credible when the requirement, the model, the
+  assumptions, and the margin computation can each be independently checked.
+  Verify content against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Objective}
+\begin{guidance}
+  The specific question this analysis answers and the requirement(s) it
+  verifies, cited by ID from the governing specification.
+\end{guidance}
+\subsection{Item Description and Configuration Analyzed}
+State the exact configuration (drawing numbers, revisions, mass/thermal/EMC
+baseline) the analysis represents.
+\subsection{Applicable Requirements}
+\begin{longtable}{|p{1.0in}|p{2.9in}|p{1.6in}|}
+  \hline
+  \textbf{Req ID} & \textbf{Requirement} & \textbf{Verified In}\\\hline\endhead
+  [SPEC-xxxx] & [requirement text summary] & [\S\ref{sec:results}]\\\hline
+\end{longtable}
+
+\section{Referenced Documents}
+
+\section{Analysis Approach}
+\subsection{Method}
+\begin{guidance}
+  Analytical method (closed form, FEA, CFD, lumped parameter, circuit model),
+  governing standard or criteria document (e.g., factors of safety source,
+  MIL-STD-461 limits), and pass/fail criteria including required margins.
+\end{guidance}
+\subsection{Tools}
+\begin{longtable}{|p{1.4in}|p{0.9in}|p{2.0in}|p{1.2in}|}
+  \hline
+  \textbf{Tool} & \textbf{Version} & \textbf{Used For} &
+  \textbf{V\&V Status}\\\hline\endhead
+  [tool name] & [ver.] & [purpose] & [validated per ref]\\\hline
+\end{longtable}
+
+\section{Model Description}
+\subsection{Geometry and Discretization}
+\subsection{Material Properties / Component Data}
+\subsection{Boundary Conditions and Loads/Environments}
+\begin{longtable}{|p{0.9in}|p{1.7in}|p{1.5in}|p{1.4in}|}
+  \hline
+  \textbf{Case} & \textbf{Load / Environment} & \textbf{Magnitude} &
+  \textbf{Source}\\\hline\endhead
+  [LC-1] & [load/environment] & [value, units] & [spec para.]\\\hline
+  [LC-2] & [load/environment] & [value, units] & [spec para.]\\\hline
+\end{longtable}
+\subsection{Assumptions and Simplifications}
+\begin{guidance}
+  Number every assumption and state its expected effect (conservative,
+  non-conservative, negligible). Non-conservative assumptions require
+  justification or sensitivity checks.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item \relax[A-1: assumption --- effect: conservative because \dots]
+  \item \relax[A-2: assumption --- effect: negligible because \dots]
+\end{itemize}
+
+\section{Results}\label{sec:results}
+\begin{guidance}
+  Report results per case against the pass/fail criteria. Include model
+  checkout evidence (mesh convergence, energy balance, reciprocity, unit
+  checks) before the compliance results.
+\end{guidance}
+\subsection{Model Checkout}
+\subsection{Results by Case}
+\begin{longtable}{|p{0.7in}|p{1.4in}|p{1.1in}|p{1.1in}|p{0.9in}|}
+  \hline
+  \textbf{Case} & \textbf{Location / Item} & \textbf{Computed} &
+  \textbf{Allowable / Limit} & \textbf{MS / Margin}\\\hline\endhead
+  [LC-1] & [location] & [value, units] & [value, units] & [+0.00]\\\hline
+  [LC-2] & [location] & [value, units] & [value, units] & [+0.00]\\\hline
+\end{longtable}
+
+\section{Margins Summary}
+\begin{guidance}
+  Single roll-up table of minimum margins --- the page reviewers read first.
+  Define the margin convention (e.g., $\mathrm{MS} =
+  \mathrm{allowable}/(\mathrm{applied}\times\mathrm{FS}) - 1$, or dB margin
+  against a MIL-STD-461 limit).
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.1in}|p{1.0in}|p{0.9in}|p{1.2in}|}
+  \hline
+  \textbf{Item / Failure Mode} & \textbf{Critical Case} &
+  \textbf{Criterion} & \textbf{Min.\ Margin} & \textbf{Status}\\\hline\endhead
+  [item, mode] & [LC-1] & [FS = 1.4 / limit] & [+0.00] & [compliant]\\\hline
+  [item, mode] & [LC-2] & [criterion] & [+0.00] & [compliant]\\\hline
+\end{longtable}
+
+\section{Uncertainty and Sensitivity}
+
+\section{Conclusions and Recommendations}
+\begin{guidance}
+  Compliance statement per requirement, negative or low margins with
+  recommended actions, model limitations, and whether test correlation is
+  required before the analysis can close verification.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Detailed Results and Model Data}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against the DID as tailored in the CDRL.
+  \item[$\square$] Configuration analyzed matches the current baseline
+    (drawing revisions cited).
+  \item[$\square$] Every applicable requirement has a result and margin.
+  \item[$\square$] All assumptions numbered and dispositioned
+    (conservative/justified).
+  \item[$\square$] Tool versions and V\&V status recorded; model checkout
+    evidence included.
+  \item[$\square$] Margin convention defined; negative margins flagged with
+    actions.
+  \item[$\square$] Independent technical review completed and recorded.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-MISC-80508, \emph{Technical Report --- Study/Services}.
+  \item [Governing specification and criteria documents (e.g., factors of
+    safety, MIL-STD-461, MIL-STD-810)].
+  \item [Program analysis and V\&V plan].
+\end{referencelist}
+\end{document}

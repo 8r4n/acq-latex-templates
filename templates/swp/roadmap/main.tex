@@ -1,0 +1,96 @@
+%% TEMPLATE: Product Roadmap Snapshot — Software Acquisition Pathway
+%% SOURCE: DoWI 5000.87, Operation of the Software Acquisition Pathway, 2 Oct 2020. Verified 2026-08-14.
+%% DID: n/a (pathway artifact; no DID)
+\documentclass[swp]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Product Roadmap}
+\DocShortName{[ACR]-ROADMAP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\ChangeRecord{0.1}{\today}{Initial snapshot}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MVCR}{Minimum Viable Capability Release}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  DoWI 5000.87 expects an actively managed product roadmap tying capability
+  needs to planned releases. This document is a dated snapshot for
+  stakeholders --- the living roadmap stays in the program's planning tool.
+  Near-term releases should be firm; far-term entries are directional and
+  should say so.
+\end{guidance}
+
+\section{Roadmap Overview}
+\begin{guidance}
+  State the snapshot date, planning horizon, release cadence, and the source
+  of record (tool/board). Note where the MVCR sits in the train and any
+  changes since the last snapshot.
+\end{guidance}
+[State snapshot date, horizon, cadence, source of record, and major changes.]
+
+\section{Capability Release Train}
+\begin{guidance}
+  One row per planned release. Features listed at the capability level, traced
+  to CNS priorities; dependencies include external systems, authorizations,
+  and funding events. Mark confidence (firm/planned/directional).
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.0in}|p{0.9in}|p{1.4in}|p{0.7in}|}
+  \hline
+  \textbf{Release} & \textbf{Features / Capabilities} & \textbf{Target Date} &
+  \textbf{Dependencies} & \textbf{Conf.}\\\hline\endhead
+  [R1 (MVCR)] & [feature set] & [FYQx] & [dependency] & [firm]\\\hline
+  [R2] & [feature set] & [FYQx] & [dependency] & [planned]\\\hline
+  [R3] & [feature set] & [FYQx] & [dependency] & [directional]\\\hline
+\end{longtable}
+
+\section{Backlog Health Summary}
+\begin{guidance}
+  Summarize the state of the backlog feeding the train: size, refinement
+  depth (iterations of ready work), age of stale items, intake rate vs.
+  completion rate, and top prioritization risks. Reviewers look for evidence
+  the backlog can sustain the committed cadence.
+\end{guidance}
+\begin{longtable}{|p{2.2in}|p{1.2in}|p{2.2in}|}
+  \hline
+  \textbf{Indicator} & \textbf{Current} & \textbf{Assessment / Action}\\\hline\endhead
+  [Ready backlog depth (iterations)] & [n] & [note]\\\hline
+  [Intake vs. completion rate] & [ratio] & [note]\\\hline
+  [Items older than [n] months] & [count] & [note]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Snapshot date and source-of-record tool identified.
+  \item[$\square$] Every release row has features, target date, and dependencies.
+  \item[$\square$] MVCR identified and consistent with the acquisition strategy date.
+  \item[$\square$] Confidence marked; far-term entries flagged as directional.
+  \item[$\square$] Backlog health indicators current within the last iteration.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway},
+    2 October 2020.
+  \item USD(A\&S), \emph{Software Acquisition Pathway Guidance} (AAF website).
+\end{referencelist}
+\end{document}

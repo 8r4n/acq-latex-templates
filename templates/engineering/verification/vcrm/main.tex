@@ -1,0 +1,142 @@
+%% TEMPLATE: Verification Cross-Reference Matrix (VCRM)
+%% SOURCE: MIL-STD-961E w/Change 1 (Section 4 verification conventions); DoWI 5000.88. Verified 2026-08-14.
+%% DID: n/a (normally delivered within the specification Section 4 or the SVR/FCA data package)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Verification Cross-Reference Matrix}
+\DocShortName{[ACR]-VCRM}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\AddSignature{[T\&E Lead]}{Test \& Evaluation Lead}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{VCRM}{Verification Cross-Reference Matrix}
+  \acro{IADT}{Inspection, Analysis, Demonstration, Test}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  State the purpose of the VCRM: the single authoritative map from every
+  ``shall'' statement in the governing specification(s) to its verification
+  method, event, and closure status. Identify the specifications covered and
+  the baseline (version/date) of each. Verify scope against the specification
+  Section~4 conventions and the CDRL if the matrix is a contract deliverable.
+\end{guidance}
+
+\subsection{Scope}
+This matrix covers all requirements of [specification(s), version, date].
+
+\subsection{Governing Baseline}
+\begin{longtable}{|p{1.5in}|p{2.4in}|p{0.9in}|p{0.9in}|}
+  \hline
+  \textbf{Document ID} & \textbf{Title} & \textbf{Version} &
+  \textbf{Date}\\\hline\endhead
+  [SSS-001] & [System/Subsystem Specification] & [1.0] & [date]\\\hline
+\end{longtable}
+
+\section{Verification Methods and Definitions}
+\begin{guidance}
+  Keep these definitions identical to those in the specification Section 4;
+  any divergence creates competing interpretations at verification events.
+\end{guidance}
+\begin{description}
+  \item[I --- Inspection] Visual examination of the item, drawings, or data.
+  \item[A --- Analysis] Verification by modeling, simulation, or calculation
+    using verified analytical tools and documented assumptions.
+  \item[D --- Demonstration] Operation of the item to show functional
+    performance without detailed data collection against quantitative limits.
+  \item[T --- Test] Operation of the item under controlled conditions with
+    instrumented, quantitative data collection against defined criteria.
+\end{description}
+
+\section{Verification Events}
+\begin{guidance}
+  Enumerate the events in which verification credit is taken (e.g., CDR
+  analysis closure, qualification testing, FAT, integration test, DT/OT
+  events). Every event cited in the matrix must appear here.
+\end{guidance}
+\begin{longtable}{|p{1.0in}|p{2.4in}|p{1.2in}|p{1.0in}|}
+  \hline
+  \textbf{Event ID} & \textbf{Event Description} & \textbf{Venue/Facility} &
+  \textbf{Planned Date}\\\hline\endhead
+  [EVT-01] & [Qualification test series] & [facility] & [FYQ]\\\hline
+  [EVT-02] & [System integration lab demonstration] & [facility] & [FYQ]\\\hline
+\end{longtable}
+
+\section{Verification Cross-Reference Matrix}
+\begin{guidance}
+  One row per requirement --- no requirement may be omitted, and no row may
+  carry more than one requirement. Method entries use I, A, D, T (multiple
+  methods allowed, e.g., ``A, T''). Status values: Planned / In Work /
+  Verified / Failed / Waived (waivers cite the approval). Where the source
+  specification was built with \texttt{dodacqspec.cls}, populate the
+  Requirement ID column with \texttt{\textbackslash reqref\{key\}} so IDs
+  track automatically.
+\end{guidance}
+\begin{longtable}{|p{0.95in}|p{1.15in}|p{1.0in}|p{1.1in}|p{1.1in}|}
+  \hline
+  \textbf{Requirement ID} & \textbf{Source Document / Para.} &
+  \textbf{Method (I, A, D, T)} & \textbf{Verification Event} &
+  \textbf{Status}\\\hline\endhead
+  [SSS-0010] & [SSS-001 \S3.2.1] & [T] & [EVT-01] & [Planned]\\\hline
+  [SSS-0020] & [SSS-001 \S3.2.2] & [A, D] & [EVT-02] & [Planned]\\\hline
+  [SSS-0030] & [SSS-001 \S3.3.1] & [I] & [EVT-01] & [Planned]\\\hline
+\end{longtable}
+
+\section{Matrix Maintenance}
+\begin{guidance}
+  The VCRM only has value if it is the \emph{single authoritative map}.
+  Reviewers look for: one owner (normally the chief engineer or T\&E lead);
+  a defined update trigger (every specification change, test completion, or
+  deviation/waiver approval); configuration control of the matrix itself; and
+  reconciliation against test reports before each verification review (SVR/FCA).
+  Do not maintain parallel copies in briefings or spreadsheets --- extract from
+  this baseline instead.
+\end{guidance}
+The matrix owner is [role/name]. Updates are made within [n] working days of
+any specification change or verification event completion, and the matrix is
+re-baselined at [events].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every ``shall'' in the governing specification(s) appears exactly once.
+  \item[$\square$] Method definitions match the specification Section 4 verbatim.
+  \item[$\square$] Every event cited in the matrix is defined in Section 3.
+  \item[$\square$] Status values reconciled against the latest test reports.
+  \item[$\square$] Waived/failed rows cite the approving authority and disposition.
+  \item[$\square$] Matrix version matches the specification baseline it verifies.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-961E w/Change 1, \emph{Defense and Program-Unique
+    Specifications Format and Content}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item [Governing specification(s), version, date].
+\end{referencelist}
+\end{document}

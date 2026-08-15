@@ -1,0 +1,19 @@
+name: build
+on:
+  push:
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build all templates
+        run: make -j4 all
+      - name: Upload PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: template-pdfs
+          path: |
+            templates/**/main.pdf
+            examples/**/main.pdf

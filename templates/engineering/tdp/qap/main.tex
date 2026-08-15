@@ -1,0 +1,142 @@
+%% TEMPLATE: Quality Assurance Provisions (QAP)
+%% SOURCE: MIL-STD-31000B, Technical Data Packages (QAP as TDP element). Verified 2026-08-14.
+%% DID: DI-SESS-80776 family (QAP element; tailor per CDRL)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Quality Assurance Provisions}
+\DocShortName{[ACR]-QAP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Design Activity, CAGE {[XXXXX]}]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Name]}{Quality Engineer}{[Design Activity]}
+\AddSignature{[Name]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AQL}{Acceptance Quality Limit}
+  \acro{FAI}{First Article Inspection}
+  \acro{QAP}{Quality Assurance Provisions}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Quality Assurance Provisions are the TDP element that tells a manufacturer
+  (and the Government quality representative) how conformance to the design is
+  verified: which characteristics are inspected, by what method, against what
+  acceptance criteria, and under what sampling plan. Every inspection
+  requirement must key back to a specific specification paragraph or drawing
+  characteristic --- QAP rows with no requirement source are unenforceable.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the item (part number, nomenclature, governing specification and
+  drawing/model with revisions) and whether these provisions cover first
+  article, acceptance (lot-by-lot), or both.
+\end{guidance}
+These provisions apply to [item nomenclature], part number [number], governed
+by specification [SPEC-2001] rev [A] and drawing [D-100001] rev [B].
+
+\section{Applicable Documents}
+\begin{guidance}
+  List only documents invoked by an inspection requirement below (sampling
+  standards, test methods, calibration requirements).
+\end{guidance}
+
+\section{Classification of Characteristics}
+\begin{guidance}
+  Define critical/major/minor classes and assign an AQL or accept-on-zero plan
+  to each. Critical characteristics (safety or mission loss if nonconforming)
+  normally require 100\% inspection.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{3.0in}|p{2.0in}|}
+  \hline
+  \textbf{Class} & \textbf{Definition} & \textbf{Sampling / AQL}\\\hline\endhead
+  Critical & Nonconformance likely to cause hazardous or unsafe conditions or
+    mission loss & 100\% inspection\\\hline
+  Major & Nonconformance likely to result in failure or materially reduce
+    usability & [e.g., ANSI/ASQ Z1.4, AQL 1.0]\\\hline
+  Minor & Nonconformance not materially reducing usability & [e.g., AQL 2.5]\\\hline
+\end{longtable}
+
+\section{First Article Inspection}
+\begin{guidance}
+  State whether FAI is required, the quantity, which requirements below apply
+  at first article, and the disposition of first-article units.
+\end{guidance}
+
+\section{Inspection and Acceptance Requirements}
+\begin{guidance}
+  The heart of the QAP: one row per verified characteristic. ``Spec/Dwg Ref''
+  is the exact specification paragraph or drawing zone/characteristic ID.
+  Method codes: I = inspection/examination, A = analysis, D = demonstration,
+  T = test. Acceptance criteria must be objective and measurable.
+\end{guidance}
+{\small
+\begin{longtable}{|p{0.8in}|p{1.5in}|p{0.6in}|p{2.0in}|p{0.7in}|}
+  \hline
+  \textbf{Spec/Dwg Ref} & \textbf{Characteristic} & \textbf{Method} &
+  \textbf{Acceptance Criteria} & \textbf{Class}\\\hline\endhead
+  [3.3.1] & [Bore diameter] & I & [10.00 $\pm$ 0.05 mm, calibrated bore gauge] & [Major]\\\hline
+  [3.3.2] & [Surface finish, sealing face] & I & [Ra $\leq$ 1.6 $\mu$m] & [Major]\\\hline
+  [3.4.1] & [Proof pressure] & T & [No leakage or deformation at [X] kPa for [t] min] & [Critical]\\\hline
+  [3.5.1] & [Dielectric withstand] & T & [No breakdown at [V] VAC, 60 s] & [Critical]\\\hline
+  [3.6.1] & [Weight] & I & [$\leq$ [X] kg] & [Minor]\\\hline
+  [3.7.1] & [Marking per MIL-STD-130] & I & [Legible, correct content, verified grade] & [Major]\\\hline
+\end{longtable}
+}
+
+\section{Sampling Plans}
+\begin{guidance}
+  Define lot formation, sampling standard (e.g., ANSI/ASQ Z1.4 or accept-on-zero
+  C=0 plans), switching rules, and resubmission of rejected lots.
+\end{guidance}
+
+\section{Inspection Equipment and Calibration}
+\begin{guidance}
+  Identify special inspection equipment (with its own TDP drawings, if any) and
+  the calibration system requirement (e.g., ISO 10012 / ANSI Z540.3).
+\end{guidance}
+
+\section{Nonconformance and Disposition}
+\begin{guidance}
+  Reference the material review process and which classes of nonconformance
+  require Government disposition versus contractor MRB authority.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every row in Section 6 cites a real specification paragraph or drawing characteristic.
+  \item[$\square$] Every critical characteristic on the drawing/model appears here with 100\% inspection.
+  \item[$\square$] Acceptance criteria are objective, measurable, and carry units and tolerances.
+  \item[$\square$] Sampling plans are consistent with the classification table.
+  \item[$\square$] FAI scope and quantities agree with the contract quality clauses.
+  \item[$\square$] Revision of this QAP tracks the specification and drawing revisions it verifies.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+  \item DI-SESS-80776, \emph{Technical Data Package}.
+  \item ANSI/ASQ Z1.4, \emph{Sampling Procedures and Tables for Inspection by Attributes}.
+  \item ASME Y14.100, \emph{Engineering Drawing Practices}.
+\end{referencelist}
+\end{document}

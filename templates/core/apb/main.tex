@@ -1,0 +1,157 @@
+%% TEMPLATE: Acquisition Program Baseline (APB)
+%% SOURCE: APB Guidance for Major Capability Acquisition, OUSD(A&S), July 2025; DoWI 5000.85. Verified 2026-08-14.
+%% DID: n/a (statutory/regulatory milestone document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Acquisition Program Baseline}
+\DocShortName{[ACR]-APB}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% APBs frequently carry CUI cost data: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[PEO]}{Program Executive Officer}{[PEO]}
+\AddSignature{[CAE]}{Component Acquisition Executive}{[Component]}
+\AddSignature{[MDA]}{Milestone Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{BY}{Base Year}
+  \acro{PDR (deviation)}{Program Deviation Report}
+  \acro{RDT\&E}{Research, Development, Test and Evaluation}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the APB Guidance for Major Capability Acquisition
+  (July 2025) and DoWI 5000.85. The APB is the agreement between the PM and the
+  MDA: keep it to threshold/objective values traceable to the validated
+  capability requirements document and the approved cost position --- it is not
+  a narrative document. Every parameter must be measurable and testable.
+\end{guidance}
+
+\section{Program Overview}
+\begin{guidance}
+  Briefly identify the program, pathway, ACAT, current phase, and the
+  requirements document (CDD/CPD) and cost estimate the baseline derives from.
+  Reviewers check that the APB reflects the MDA-approved program of record ---
+  nothing aspirational, nothing stale.
+\end{guidance}
+[One-paragraph program description and the basis of this baseline.]
+
+\section{Performance Baseline}
+\begin{guidance}
+  List every KPP from the validated requirements document verbatim, plus the
+  KSAs and any other parameters the MDA directs. Objective and threshold values
+  must match the CDD/CPD exactly; deviations require requirements-sponsor
+  concurrence. Reviewers look for verifiable units and test-measurable wording.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{2.1in}|p{1.5in}|p{1.5in}|}
+  \hline
+  \textbf{No.} & \textbf{Parameter (KPP/KSA)} &
+  \textbf{Objective} & \textbf{Threshold}\\\hline\endhead
+  [1] & [KPP 1: e.g., Net-Ready] & [objective value] & [threshold value]\\\hline
+  [2] & [KPP 2] & [objective value] & [threshold value]\\\hline
+  [3] & [KSA 1] & [objective value] & [threshold value]\\\hline
+\end{longtable}
+
+\section{Schedule Baseline}
+\begin{guidance}
+  Baseline the major milestones and key program events (milestone decisions,
+  design reviews, first flight/first article, IOT\&E start, IOC, FOC).
+  Objective dates come from the IMS; thresholds are typically objective plus
+  the schedule margin approved by the MDA. Dates are month/year fidelity.
+\end{guidance}
+\begin{longtable}{|p{2.6in}|p{1.4in}|p{1.4in}|}
+  \hline
+  \textbf{Event} & \textbf{Objective Date} & \textbf{Threshold Date}\\\hline\endhead
+  [Milestone B] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [Critical Design Review] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [First Article Delivery] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [IOT\&E Start] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [Initial Operational Capability] & [Mon YYYY] & [Mon YYYY]\\\hline
+  [Full Operational Capability] & [Mon YYYY] & [Mon YYYY]\\\hline
+\end{longtable}
+
+\section{Cost Baseline}
+\begin{guidance}
+  State costs in base-year dollars by appropriation category, consistent with
+  the MDA-approved cost position (service cost position or independent cost
+  estimate, as directed). Include total quantity and unit-cost parameters
+  (APUC/PAUC for MDAPs). Identify the base year explicitly. Reviewers trace
+  every number to the approved cost estimate and the latest budget submission.
+\end{guidance}
+Base year: [BY20XX]. Source estimate: [SCP/ICE, date].
+\begin{longtable}{|p{2.2in}|p{1.6in}|p{1.6in}|}
+  \hline
+  \textbf{Cost Parameter (BY[20XX] \$M)} &
+  \textbf{Objective} & \textbf{Threshold}\\\hline\endhead
+  [RDT\&E] & [value] & [value]\\\hline
+  [Procurement] & [value] & [value]\\\hline
+  [MILCON] & [value] & [value]\\\hline
+  [O\&M (acquisition-related)] & [value] & [value]\\\hline
+  [Total Acquisition Cost] & [value] & [value]\\\hline
+  [Average Procurement Unit Cost] & [value] & [value]\\\hline
+  [Program Acquisition Unit Cost] & [value] & [value]\\\hline
+  [Total Quantity] & [value] & [value]\\\hline
+\end{longtable}
+
+\section{Baseline Management and Breach Reporting}
+\begin{guidance}
+  Describe how the PM monitors performance against this baseline and the
+  actions required on a deviation: immediate notification to the MDA, a Program
+  Deviation Report, and submission of a proposed revised APB or corrective plan
+  within the timeline in DoWI 5000.85. For MDAPs, address statutory unit-cost
+  (Nunn-McCurdy) reporting. Reviewers look for named responsibilities and
+  explicit timelines, not a restatement of policy.
+\end{guidance}
+\subsection{Deviation Definitions}
+[Define what constitutes a performance, schedule, and cost deviation for this
+program: failure to meet any threshold value, or the PM's determination that a
+threshold will not be met.]
+\subsection{Reporting Process and Timelines}
+[Who reports, to whom, within how many days; content of the Program Deviation
+Report; path to a revised APB or remediation.]
+\subsection{APB Revision Control}
+[Conditions under which the APB may be revised (milestone decisions, major
+restructures) and the approval chain. The APB is not revised to avoid a breach.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every KPP/KSA value matches the validated CDD/CPD verbatim.
+  \item[$\square$] Schedule dates reconcile with the current IMS and budget exhibits.
+  \item[$\square$] Cost values match the MDA-approved cost position, stated in base-year dollars with the base year identified.
+  \item[$\square$] Unit-cost parameters and quantities included for MDAPs.
+  \item[$\square$] Thresholds are testable and objective/threshold pairs are internally consistent.
+  \item[$\square$] Signature page includes PM, PEO/CAE chain, and MDA.
+  \item[$\square$] Distribution statement and (if applicable) CUI markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(A\&S), \emph{Acquisition Program Baseline Guidance for Major
+    Capability Acquisition}, July 2025.
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+  \item 10 U.S.C.\ \S\S 4214, 4371--4375 (baseline and unit-cost reporting for MDAPs).
+\end{referencelist}
+\end{document}

@@ -1,0 +1,148 @@
+%% TEMPLATE: Milestone A/B/C Statutory & Regulatory Document Checklist (MCA)
+%% SOURCE: DoWI 5000.85, Major Capability Acquisition (w/Change 1), information-requirements tables; DoWI 5000.02. Verified 2026-08-14.
+%% DID: n/a (program-management working document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Milestone Document Checklist}
+\DocShortName{[ACR]-MSCHK}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Next Milestone]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+\end{acronymtable}
+\startmainmatter
+
+\section{Purpose and Use}
+\begin{guidance}
+  Track the statutory and regulatory information requirements for each MCA
+  milestone. The authoritative set is the information-requirements tables of
+  DoWI 5000.85 as tailored by the MDA in the program ADMs; verify each row
+  (including statutory basis and approval authority) against the current
+  issuance and Title~10 before every review --- cites shift with
+  recodification. Status entries should carry a version and date, e.g.\
+  ``Final v1.0, approved 3~Jun~26''.
+\end{guidance}
+
+\section{Milestone A Documents}
+\begin{guidance}
+  Milestone A requirements support the Technology Maturation \& Risk Reduction
+  decision. Several documents are draft or preliminary at this point; note
+  planned maturity in the Status column. Delete rows waived by the MDA and
+  record the waiver ADM.
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{1.15in}|p{1.55in}|p{1.2in}|}
+  \hline
+  \textbf{Document} & \textbf{Statutory / Regulatory} & \textbf{Approval
+  Authority} & \textbf{Status}\\\hline\endhead
+  Analysis of Alternatives (AoA) & Statutory (MDAP) & MDA; CAPE assesses & [status]\\ \hline
+  Acquisition Strategy (AS) & Statutory (10 USC 4211) & MDA & [status]\\ \hline
+  Systems Engineering Plan (SEP) & Regulatory & SEP approval authority & [status]\\ \hline
+  Test \& Evaluation Master Plan (TEMP) & Regulatory & T\&E approval authority; DOT\&E if on oversight & [status]\\ \hline
+  Program Protection Plan (PPP) & Regulatory & MDA & [status]\\ \hline
+  Cybersecurity Strategy (PPP appendix) & Statutory (MDAP) & Component CIO; DoW CIO review & [status]\\ \hline
+  Life-Cycle Sustainment Plan (LCSP), initial & Regulatory & [PM / Component per policy] & [status]\\ \hline
+  Cost Analysis Requirements Description (CARD) & Regulatory (MDAP) & Component cost agency; CAPE & [status]\\ \hline
+  Independent Cost Estimate (ICE) & Statutory (MDAP) & Director, CAPE & [status]\\ \hline
+  Item Unique Identification (IUID) Implementation Plan & Regulatory & [per Component policy] & [status]\\ \hline
+  Exit Criteria & Regulatory & MDA & [status]\\ \hline
+  Acquisition Decision Memorandum (ADM) & Regulatory & MDA & [status]\\ \hline
+\end{longtable}
+
+\section{Milestone B Documents}
+\begin{guidance}
+  Milestone B initiates the program of record (EMD). Documents from
+  Milestone~A are updated; the APB, Milestone~B certification package, and
+  MDAP-unique statutory items are added. Confirm LRIP quantities and the core
+  logistics determination are documented in the AS/LCSP.
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{1.15in}|p{1.55in}|p{1.2in}|}
+  \hline
+  \textbf{Document} & \textbf{Statutory / Regulatory} & \textbf{Approval
+  Authority} & \textbf{Status}\\\hline\endhead
+  Acquisition Program Baseline (APB) & Statutory (10 USC 4214) & MDA & [status]\\ \hline
+  Acquisition Strategy (update) & Statutory (10 USC 4211) & MDA & [status]\\ \hline
+  Technology Readiness Assessment (TRA) & Statutory (MDAP) & [USD(R\&E) / Component SE authority] & [status]\\ \hline
+  SEP (update) & Regulatory & SEP approval authority & [status]\\ \hline
+  TEMP (update) & Regulatory & T\&E approval authority; DOT\&E if on oversight & [status]\\ \hline
+  PPP with Cybersecurity Strategy (update) & Regulatory / Statutory element & MDA; DoW CIO review & [status]\\ \hline
+  LCSP (update) & Regulatory & [per policy] & [status]\\ \hline
+  Information Support Plan (ISP) & Regulatory & [Component CIO; DoW CIO review] & [status]\\ \hline
+  Bandwidth Requirements Review & Statutory & [DoW CIO] & [status]\\ \hline
+  Spectrum Supportability Determination & Statutory / Regulatory & [Component spectrum authority] & [status]\\ \hline
+  CARD (update) & Regulatory (MDAP) & Component cost agency; CAPE & [status]\\ \hline
+  ICE (update) & Statutory (MDAP) & Director, CAPE & [status]\\ \hline
+  Independent Government Cost Estimate (IGCE) & Regulatory (contract actions) & Contracting officer & [status]\\ \hline
+  Manpower Estimate & Statutory (MDAP) & Component manpower authority & [status]\\ \hline
+  Core Logistics Determination & Statutory (10 USC 2464) & [per Component policy] & [status]\\ \hline
+  LRIP Quantity Determination & Statutory (MDAP) & MDA & [status]\\ \hline
+  Milestone B Certification & Statutory (MDAP) & MDA & [status]\\ \hline
+  Should-Cost Target & Regulatory & [SAE / MDA] & [status]\\ \hline
+  Exit Criteria / ADM & Regulatory & MDA & [status]\\ \hline
+\end{longtable}
+
+\section{Milestone C Documents}
+\begin{guidance}
+  Milestone C authorizes production and deployment. Most items are updates
+  reflecting design maturity, test results, and production readiness. Confirm
+  IOT\&E entrance criteria and the replaced-system sustainment plan where
+  applicable.
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{1.15in}|p{1.55in}|p{1.2in}|}
+  \hline
+  \textbf{Document} & \textbf{Statutory / Regulatory} & \textbf{Approval
+  Authority} & \textbf{Status}\\\hline\endhead
+  APB (update if breached/revised) & Statutory (10 USC 4214) & MDA & [status]\\ \hline
+  Acquisition Strategy (update) & Statutory (10 USC 4211) & MDA & [status]\\ \hline
+  TEMP (update) & Regulatory & T\&E approval authority; DOT\&E if on oversight & [status]\\ \hline
+  PPP with Cybersecurity Strategy (update) & Regulatory / Statutory element & MDA; DoW CIO review & [status]\\ \hline
+  LCSP (update) & Regulatory & [per policy] & [status]\\ \hline
+  ISP (update) & Regulatory & [Component CIO] & [status]\\ \hline
+  CARD (update) & Regulatory (MDAP) & Component cost agency; CAPE & [status]\\ \hline
+  ICE (update) & Statutory (MDAP) & Director, CAPE & [status]\\ \hline
+  Manpower Estimate (update) & Statutory (MDAP) & Component manpower authority & [status]\\ \hline
+  Replaced System Sustainment Plan & Statutory (MDAP, where applicable) & [per policy] & [status]\\ \hline
+  Production Readiness Review Results & Regulatory & [PM / SE authority] & [status]\\ \hline
+  Operational Test Agency Report / OA Results & Regulatory & OTA; DOT\&E if on oversight & [status]\\ \hline
+  Exit Criteria / ADM & Regulatory & MDA & [status]\\ \hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every row verified against the current DoWI 5000.85
+    information-requirements tables and program ADM tailoring.
+  \item[$\square$] Statutory cites checked against current Title 10 numbering.
+  \item[$\square$] Waived/tailored items annotated with the authorizing ADM.
+  \item[$\square$] Status column carries version, date, and approver for each item.
+  \item[$\square$] Approval authorities confirmed with the milestone review chair.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}, with Change 1.
+  \item DoWI 5000.02, \emph{Operation of the Adaptive Acquisition Framework}.
+  \item Adaptive Acquisition Framework guidebooks (MCA pathway page), \url{https://aaf.dau.edu}.
+\end{referencelist}
+\end{document}

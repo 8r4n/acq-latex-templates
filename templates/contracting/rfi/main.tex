@@ -1,0 +1,136 @@
+%% TEMPLATE: Request for Information (RFI) / Sources Sought Notice
+%% SOURCE: FAR 15.201(e) (RFIs); FAR Part 10 and FAR Subpart 5.2 (sources sought synopses). Verified 2026-08-14.
+%% DID: n/a (market research instrument)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Request for Information / Sources Sought Notice}
+\DocShortName{[ACR]-RFI}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity / Contracting Office]}
+\POC{[Contract Specialist, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{A}
+
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{RFI}{Request for Information}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This drafts the body of a SAM.gov special notice/sources sought. The
+  contracting officer posts the notice and owns its final format, NAICS code,
+  and response mechanics. An RFI is market research (FAR 15.201(e)): responses
+  are information only, there is no evaluation for award, and the
+  no-commitment disclaimers below should survive local editing. Ask only
+  questions the team will actually use.
+\end{guidance}
+
+\section{Purpose}
+[The [organization] is conducting market research to identify sources capable
+of [requirement summary]. This notice is issued for planning purposes only;
+it is not a request for proposal and does not commit the Government to any
+acquisition.]
+
+\section{Background and Draft Requirement}
+\begin{guidance}
+  Enough context for industry to respond usefully: mission, current state,
+  anticipated scope, notional schedule, and any draft SOO/PWS excerpts
+  attached. Do not disclose source selection information or predecisional
+  budget data.
+\end{guidance}
+[Background and requirement description.]
+
+\section{Requested Information}
+\subsection{Company Information}
+\begin{itemize}[leftmargin=*]
+  \item [Company name, address, CAGE/UEI, point of contact.]
+  \item [Business size under NAICS [code], and socioeconomic categories
+    (small business, SDVOSB, HUBZone, WOSB, 8(a)).]
+  \item [GSA schedule or other contract vehicles held, if any.]
+\end{itemize}
+\subsection{Capability Questions}
+\begin{guidance}
+  Number the questions and keep each answerable in a page or less. Tie every
+  question to a decision: set-aside determination, commerciality, contract
+  type, requirement feasibility, or competition strategy.
+\end{guidance}
+\begin{enumerate}[leftmargin=*]
+  \item [Describe your experience delivering (requirement) at (scale),
+    including contract references.]
+  \item [Describe your technical approach and its maturity (fielded,
+    prototype, concept).]
+  \item [What portions of the draft requirement drive cost, schedule, or
+    technical risk, and what changes would reduce them?]
+  \item [Is your solution commercial or nondevelopmental? Describe the
+    commercial market for it.]
+  \item [What data rights or proprietary constraints would apply?]
+  \item [Could you perform as a prime? If small, what teaming would you
+    need?]
+\end{enumerate}
+
+\section{Response Instructions}
+\begin{guidance}
+  State page limit, format, marking instructions for proprietary data, the
+  submission email/portal, and the due date/time with time zone. Note whether
+  the Government will hold one-on-ones or an industry day.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item Responses are due no later than [time, time zone] on [date] to
+    [email/portal].
+  \item Limit responses to [N] pages, [format]; mark proprietary information
+    conspicuously.
+  \item Questions about this notice are due by [date] to [POC].
+\end{itemize}
+
+\section{Disclaimers}
+This notice is issued solely for information and planning purposes and does
+not constitute a solicitation. It shall not be construed as a commitment by
+the Government to issue a solicitation or award a contract, nor does it
+restrict the Government as to its ultimate acquisition approach. The
+Government will not pay for any information or administrative costs incurred
+in response to this notice; all costs of responding are solely at the
+responding party's expense. Responses will not be returned, and respondents
+will not be notified of the results of the review. Not responding to this
+notice does not preclude participation in any future solicitation.
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Contracting officer confirmed notice type, NAICS code, and
+    posting details.
+  \item[$\square$] Every capability question traces to a pending acquisition
+    decision.
+  \item[$\square$] Socioeconomic-category questions support the set-aside
+    analysis.
+  \item[$\square$] Response instructions complete: due date/time zone, page
+    limit, submission path, proprietary-marking direction.
+  \item[$\square$] No-commitment and no-cost disclaimers retained.
+  \item[$\square$] No source-selection-sensitive or predecisional data
+    disclosed.
+\end{itemize}
+
+\begin{referencelist}
+  \item FAR 15.201, \emph{Exchanges with Industry Before Receipt of
+    Proposals}.
+  \item FAR Part 10, \emph{Market Research}.
+  \item FAR Subpart 5.2, \emph{Synopses of Proposed Contract Actions}.
+\end{referencelist}
+\end{document}

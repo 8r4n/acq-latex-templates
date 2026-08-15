@@ -1,0 +1,123 @@
+%% TEMPLATE: TDP Index / Technical Data Package List
+%% SOURCE: MIL-STD-31000B, Technical Data Packages (TDP index/list conventions). Verified 2026-08-14.
+%% DID: DI-SESS-80776 (Technical Data Package)
+\documentclass[mca]{dodacqdoc}
+\usepackage{csvsimple}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Technical Data Package Index}
+\DocShortName{[ACR]-TDP-INDEX}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Design Activity, CAGE {[XXXXX]}]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason, e.g., critical technology]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Name]}{Data Manager}{[Program Office]}
+\AddSignature{[Name]}{Configuration Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CAGE}{Commercial and Government Entity (Code)}
+  \acro{QAP}{Quality Assurance Provisions}
+  \acro{TDPL}{Technical Data Package List}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The TDP index (also called the TDP List) is the top-level inventory of every
+  element in the Technical Data Package: drawings, models, associated lists,
+  specifications, QAPs, packaging data, and marking data. The index table in
+  Section~\ref{sec:index} is rendered from \texttt{tdp-index.csv} in this
+  directory --- edit the CSV (typically exported from the program PDM/PLM
+  system), not the table markup. Reviewers check the index against the CDRL
+  and against the delivered files item-for-item.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  State the purpose of this index, the item(s) it covers (top assembly part
+  number and nomenclature), the contract and CDRL it is delivered under, and
+  the TDP type (conceptual, developmental, or production per MIL-STD-31000B).
+\end{guidance}
+This index enumerates every element of the Technical Data Package for
+[item nomenclature], part number [top assembly number], delivered under
+contract [contract number], CDRL [sequence number].
+
+\section{TDP Identification}
+\begin{guidance}
+  Identify the design activity and CAGE code, the TDP type and configuration
+  baseline the package represents, and the as-of date/revision of the index.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item Design activity: [name], CAGE [XXXXX]
+  \item TDP type: [conceptual / developmental / production]
+  \item Baseline represented: [allocated / product baseline, date]
+  \item Index as-of date: [date]
+\end{itemize}
+
+\section{Technical Data Package Index}\label{sec:index}
+\begin{guidance}
+  One row per TDP element. ``Type'' distinguishes drawings, models, associated
+  lists, specifications, QAP, packaging, and marking data; ``Format'' records
+  the delivery format(s) (native CAD, STEP AP242, PDF, CSV). Every element
+  listed must be deliverable and every delivered file must appear here.
+\end{guidance}
+{\small
+\csvreader[
+  longtable=|p{1.55in}|p{0.95in}|p{0.3in}|p{0.5in}|p{0.95in}|p{1.05in}|,
+  table head=\hline\textbf{TDP Element}&\textbf{Number}&\textbf{Rev}&
+    \textbf{CAGE}&\textbf{Type}&\textbf{Format}\\\hline\endhead,
+  table foot=,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{tdp-index.csv}{}{\csvcoli & \csvcolii & \csvcoliii & \csvcoliv & \csvcolv & \csvcolvi}
+}
+
+\section{Delivery Formats and Media}
+\begin{guidance}
+  State the digital delivery mechanism (repository, media), file naming
+  conventions, 3D model schema (e.g., STEP AP242 with PMI), and any viewer or
+  toolchain assumptions. MIL-STD-31000B favors model-based TDPs; say which
+  elements are model-based and which are 2D.
+\end{guidance}
+
+\section{Configuration and Revision Control}
+\begin{guidance}
+  Explain how index revisions track element revisions: the index is reissued
+  whenever any listed element changes revision, and its own revision letter and
+  change record must reflect that. Reference the program CM plan.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every delivered file appears in the index; every index row has a delivered file.
+  \item[$\square$] Revision letters match the title blocks / model metadata of each element.
+  \item[$\square$] CAGE codes are valid and consistent with the design activity of record.
+  \item[$\square$] TDP type and baseline statement match the contract SOW and CDRL.
+  \item[$\square$] \texttt{tdp-index.csv} regenerated from the PDM/PLM system, not hand-edited.
+  \item[$\square$] Distribution statement and export-control markings verified on the index and all elements.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+  \item DI-SESS-80776, \emph{Technical Data Package}.
+  \item ASME Y14.100, \emph{Engineering Drawing Practices}.
+  \item ASME Y14.34, \emph{Associated Lists}.
+\end{referencelist}
+\end{document}

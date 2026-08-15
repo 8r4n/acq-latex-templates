@@ -1,0 +1,140 @@
+%% TEMPLATE: IUID Marking Plan (MIL-STD-130)
+%% SOURCE: MIL-STD-31000B, Technical Data Packages; MIL-STD-130, Identification Marking of U.S. Military Property; DFARS 252.211-7003. Verified 2026-08-14.
+%% DID: contract-specific (IUID marking data as TDP element per DI-SESS-80776)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{IUID Marking Plan}
+\DocShortName{[ACR]-IUID}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Contractor/Design Activity, CAGE {[XXXXX]}]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Name]}{IUID Coordinator}{[Contractor]}
+\AddSignature{[Name]}{Product Support Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{DPM}{Direct Part Marking}
+  \acro{EID}{Enterprise Identifier}
+  \acro{UII}{Unique Item Identifier}
+  \acro{WAWF}{Wide Area Workflow (PIEE)}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This plan implements DFARS 252.211-7003 and MIL-STD-130 for the items on
+  this contract: which items get a UII, how the machine-readable mark is
+  constructed and applied, how it is verified, and how the UII data reaches
+  the DoW IUID Registry. The marking requirement itself must also appear on
+  the item drawings/models (marking notes) --- this plan does not replace
+  drawing notes, it coordinates them.
+\end{guidance}
+
+\section{Purpose and Applicability}
+\begin{guidance}
+  Cite the contract and clause. IUID applies to delivered items with unit
+  acquisition cost of \$5{,}000 or more, serially managed items, mission
+  essential or controlled inventory items, and items so designated by the
+  requiring activity --- list which criteria drive this program.
+\end{guidance}
+
+\section{Items to Be Marked}
+\begin{guidance}
+  One row per item requiring a UII. ``Criterion'' is the DFARS trigger
+  (cost, serially managed, mission essential, DoW-designated). Embedded
+  subassemblies designated for IUID get their own rows.
+\end{guidance}
+\begin{longtable}{|p{1.35in}|p{1.1in}|p{1.35in}|p{0.85in}|p{0.85in}|}
+  \hline
+  \textbf{Item} & \textbf{Part No.} & \textbf{Criterion} &
+  \textbf{Serially Managed} & \textbf{UII Construct}\\\hline\endhead
+  [Top assembly] & [D-100001] & [unit cost $\geq$ \$5{,}000] & [Yes] & [\#2]\\\hline
+  [Electronics unit] & [A1-2001] & [serially managed] & [Yes] & [\#2]\\\hline
+  [Chassis] & [D-100002-1] & [DoW-designated embedded item] & [No] & [\#1]\\\hline
+\end{longtable}
+
+\section{UII Construction}
+\begin{guidance}
+  State construct choice and data elements. Construct \#1: EID + serial number
+  unique within the enterprise. Construct \#2: EID + original part number +
+  serial number unique within part number. The EID is this activity's CAGE
+  code with issuing agency code ``D''.
+\end{guidance}
+UIIs use construct [\#2]: issuing agency code D, EID (CAGE) [1ABC2], original
+part number, and serial number unique within part number.
+
+\section{Marking Method and Location}
+\begin{guidance}
+  Per item: mark type (machine-readable ECC200 Data Matrix plus human-readable
+  information), method (label/data plate vs.\ direct part marking such as laser
+  or dot peen), and location consistent with the drawing marking note. Justify
+  DPM where surface treatment or environment precludes labels.
+\end{guidance}
+\begin{longtable}{|p{1.45in}|p{1.3in}|p{1.45in}|p{1.55in}|}
+  \hline
+  \textbf{Item} & \textbf{Method} & \textbf{Location} & \textbf{Notes}\\\hline\endhead
+  [Top assembly] & [Data plate, adhesive label] & [aft face, zone [B3]] & [per drawing note [5]]\\\hline
+  [Electronics unit] & [Polyimide label] & [cover, adjacent to nameplate] & [notes]\\\hline
+  [Chassis] & [Laser DPM] & [flange, non-sealing surface] & [anodize before marking]\\\hline
+\end{longtable}
+
+\section{Data Matrix Content and Syntax}
+\begin{guidance}
+  Machine-readable content uses ECC200 symbols, ISO/IEC 15434 message syntax,
+  and semantics per ISO/IEC 15418 (MH10.8.2 data identifiers or GS1 application
+  identifiers). Give the exact encoded string pattern for each construct used.
+\end{guidance}
+Construct \#2 encoding (MH10.8.2 data identifiers): format envelope [06],
+elements [17V] [CAGE], [1P] [original part number], [S] [serial number].
+
+\section{Mark Quality and Verification}
+\begin{guidance}
+  Verification standard and grade for symbol quality (e.g., ISO/IEC 15415 for
+  labels, AS9132 or ISO/IEC TR 29158 for DPM), when verification occurs, and
+  sampling. Tie acceptance to the QAP marking row.
+\end{guidance}
+
+\section{IUID Registry Submission}
+\begin{guidance}
+  UII data is submitted to the DoW IUID Registry, normally via WAWF/PIEE at
+  acceptance (per DFARS 252.211-7003 and DoWI 8320.04). State who submits,
+  when, which pedigree data accompany the UII, and how embedded-item
+  parent/child relationships are reported.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Item list reconciled against the CLIN structure and DFARS clause criteria.
+  \item[$\square$] Each item's marking method/location matches the released drawing marking note.
+  \item[$\square$] UII construct and encoded-string pattern validated with a scanned sample mark.
+  \item[$\square$] Verification standard and grade specified and reflected in the QAP.
+  \item[$\square$] Registry submission responsibility, timing, and parent/child reporting assigned.
+  \item[$\square$] Serial number assignment rules guarantee uniqueness for the chosen construct.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-130, \emph{Identification Marking of U.S. Military Property}.
+  \item DFARS 252.211-7003, \emph{Item Unique Identification and Valuation}.
+  \item DoWI 8320.04, \emph{Item Unique Identification (IUID) Standards for Tangible Personal Property}.
+  \item ISO/IEC 15434; ISO/IEC 15415; ANSI MH10.8.2 (syntax, quality, semantics).
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+\end{referencelist}
+\end{document}

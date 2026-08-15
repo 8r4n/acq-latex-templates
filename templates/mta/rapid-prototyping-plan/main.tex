@@ -1,0 +1,110 @@
+%% TEMPLATE: MTA Rapid Prototyping Plan
+%% SOURCE: DoWI 5000.80, Operation of the Middle Tier of Acquisition, 2019 (rapid prototyping path). Verified 2026-08-14.
+%% DID: n/a (pathway document)
+\documentclass[mta]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Rapid Prototyping Plan}
+\DocShortName{[ACR]-RPP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{MTA Rapid Prototyping}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MTA}{Middle Tier of Acquisition}
+\end{acronymtable}
+\startmainmatter
+
+\section{Prototype Objectives}
+\begin{guidance}
+  State what the prototype must demonstrate and the innovative technologies it
+  matures. Objectives must be achievable within five years of MTA program
+  start and traceable to the approved requirement. List measurable success
+  criteria, not aspirations.
+\end{guidance}
+[Prototype description, technologies matured, and measurable objectives.]
+
+\section{Residual Operational Capability}
+\begin{guidance}
+  DoWI 5000.80 expects rapid prototyping to field a prototype that can be
+  demonstrated in an operational environment and provide residual operational
+  capability. Identify what stays with the operational user after
+  demonstration --- articles, quantities, gaining unit, and the support
+  arrangement for the residuals.
+\end{guidance}
+[Residual articles, quantities, gaining unit(s), and support arrangement.]
+
+\section{Demonstration Events}
+\begin{guidance}
+  Lay out the demonstration campaign: each event, its operational environment,
+  what is measured, and the success criteria. The culminating event must occur
+  within the five-year window; show margin.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.0in}|p{1.4in}|p{1.9in}|}
+  \hline
+  \textbf{Event} & \textbf{Date} & \textbf{Venue / Environment} &
+  \textbf{Success Criteria}\\\hline\endhead
+  [Integration checkout] & [date] & [lab/range] & [criteria]\\ \hline
+  [Operational demo 1] & [date] & [exercise/unit] & [criteria]\\ \hline
+  [Culminating operational demonstration] & [date] & [environment] & [criteria; closes 5-year objective]\\ \hline
+\end{longtable}
+
+\section{Schedule and Resources}
+\begin{guidance}
+  Top-level schedule from MTA start through transition decision, and funding
+  by year/appropriation sufficient to execute the plan. Cite the cost estimate
+  rather than reproducing it.
+\end{guidance}
+[Schedule summary and funding profile; reference to program cost estimate.]
+
+\section{Off-Ramp and Transition Criteria}
+\begin{guidance}
+  Define, in advance, the conditions that trigger each outcome: transition to
+  a follow-on pathway (which one, on what evidence), continued
+  prototyping/iteration, fielding of residuals only, or termination. Criteria
+  should be objective so the decision authority can act on demonstration
+  results.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{2.4in}|p{1.7in}|}
+  \hline
+  \textbf{Outcome} & \textbf{Criteria} & \textbf{Decision Point}\\\hline\endhead
+  [Transition to (pathway)] & [evidence thresholds] & [event/date]\\ \hline
+  [Field residuals only] & [criteria] & [event/date]\\ \hline
+  [Terminate] & [criteria] & [event/date]\\ \hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Culminating demonstration is inside the 5-year statutory window with margin.
+  \item[$\square$] Every objective has a measurable success criterion and a demonstration event.
+  \item[$\square$] Residual capability, gaining unit, and support arrangement identified.
+  \item[$\square$] Off-ramp criteria are objective and agreed with the decision authority.
+  \item[$\square$] Funding profile covers all demonstration events and residual support.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.80, \emph{Operation of the Middle Tier of Acquisition (MTA)}, 2019.
+  \item Section 804, National Defense Authorization Act for FY 2016 (P.L. 114-92).
+\end{referencelist}
+\end{document}

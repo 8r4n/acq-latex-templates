@@ -1,0 +1,142 @@
+%% TEMPLATE: Test Report
+%% SOURCE: DI-NDTI-80809 (Test/Inspection Report), ASSIST database. Verified 2026-08-14.
+%% DID: DI-NDTI-80809
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Test Report}
+\DocShortName{[ACR]-TR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Test Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Test Director]}{Test Director}{[Test Organization]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{DR}{Deficiency Report}
+  \acro{UUT}{Unit Under Test}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-NDTI-80809 (Test/Inspection Report). Verify
+  required content against the DID as tailored in the CDRL. The report must
+  stand alone: a reader should reach the same pass/fail conclusions from the
+  data presented here without access to raw records.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Identify the test performed, dates and location, governing test plan and
+  procedures (with the as-run revision), the item tested with its as-tested
+  configuration, and the objectives addressed. Verify against the DID as
+  tailored in the CDRL.
+\end{guidance}
+\subsection{Test Identification}
+\subsection{Item Tested and Configuration}
+\subsection{Objectives}
+
+\section{Referenced Documents}
+\begin{guidance}
+  Test plan, procedures (as-run revisions including approved redlines),
+  specifications, and data records. Verify against the DID as tailored in the
+  CDRL.
+\end{guidance}
+
+\section{Summary of Results}
+\begin{guidance}
+  One row per objective/criterion: the requirement, the criterion from the
+  plan, the measured result, and the verdict. Every verdict must be
+  traceable to data in Section~5 or the appendices; update the VCRM status
+  from this table. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.0in}|p{1.6in}|p{1.5in}|p{0.7in}|p{0.6in}|}
+  \hline
+  \textbf{Requirement} & \textbf{Criterion (from Plan)} &
+  \textbf{Measured Result} & \textbf{Verdict} & \textbf{DR Ref.}\\\hline\endhead
+  [SSS-0010] & [28\,V $\pm$ 0.5\,V at TP1] & [28.2\,V] & [Pass] & [--]\\\hline
+  [SSS-0020] & [BIT $<$ 60\,s, no faults] & [72\,s] & [Fail] & [DR-001]\\\hline
+\end{longtable}
+
+\section{Test Conditions and Deviations}
+\begin{guidance}
+  Actual environmental and configuration conditions versus those planned, and
+  every deviation from the approved procedure (redlines, skipped or repeated
+  steps) with authorization and impact on validity of results. Verify against
+  the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{1.9in}|p{1.5in}|p{1.4in}|}
+  \hline
+  \textbf{Dev.\ No.} & \textbf{Deviation Description} &
+  \textbf{Authorization} & \textbf{Impact on Results}\\\hline\endhead
+  [DEV-01] & [step 12 repeated after setup fault] & [Test Director, date] &
+    [none; first run data discarded]\\\hline
+\end{longtable}
+
+\section{Detailed Results}
+\begin{guidance}
+  Per-objective narrative with reduced data, plots, and analysis supporting
+  each verdict in Section 3. Reference raw data location and retention.
+  Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Objective 1: [title]}
+\subsection{Objective 2: [title]}
+
+\section{Anomalies and Deficiency Reports}
+\begin{guidance}
+  Every anomaly observed, whether or not it produced a failed verdict, with
+  its disposition and the tracking DR. Open items must show a closure path.
+  Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{1.9in}|p{1.0in}|p{0.9in}|p{1.0in}|}
+  \hline
+  \textbf{DR No.} & \textbf{Anomaly Description} & \textbf{Severity} &
+  \textbf{Status} & \textbf{Disposition}\\\hline\endhead
+  [DR-001] & [BIT overran time limit] & [Major] & [Open] &
+    [fix in build 2.1]\\\hline
+\end{longtable}
+
+\section{Conclusions and Recommendations}
+\begin{guidance}
+  State whether each objective was met, the resulting verification credit to
+  claim in the VCRM, retest requirements, and recommendations. Conclusions
+  must not exceed what the data support. Verify against the DID as tailored
+  in the CDRL.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-NDTI-80809 as tailored in the CDRL.
+  \item[$\square$] Every verdict in the summary table traces to data in Section 5.
+  \item[$\square$] Every failed criterion has a DR; every DR appears in Section 6.
+  \item[$\square$] All deviations authorized and their validity impact assessed.
+  \item[$\square$] As-tested configuration recorded, including redlined procedure revision.
+  \item[$\square$] VCRM status updates prepared to match this report.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-NDTI-80809, \emph{Test/Inspection Report}.
+  \item [Governing Test Plan and Test Procedure deliverables, as-run revisions].
+  \item [Governing specification and VCRM, version, date].
+\end{referencelist}
+\end{document}

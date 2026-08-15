@@ -1,0 +1,57 @@
+%% TEMPLATE: Desk card — Test & Evaluation Lead
+%% SOURCE: docs/roles/raci.csv (generated data); PLAN-role-guidance.md. Verified 2026-08-14.
+%% DID: n/a
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\author[Role desk card]{DoW Acquisition Template Library}
+\date[2026-08-14]{2026-08-14}
+
+\begin{document}
+
+\begin{frame}{Test \& Evaluation Lead --- document quick reference}
+  \quadchart
+    {You own}{%
+      \begin{itemize}\tiny
+        \item TEMP: \texttt{templates/core/temp}
+        \item TRR Package: \texttt{templates/engineering/reviews/trr}
+        \item Test Plan: \texttt{templates/engineering/verification/test-plan}
+        \item Test Procedure: \texttt{templates/engineering/verification/test-procedure}
+        \item Test Report: \texttt{templates/engineering/verification/test-report}
+      \end{itemize}}
+    {Next due when}{%
+      \begin{itemize}\tiny
+        \item Milestone B: TEMP; updated each phase
+        \item Pre-TRR: Test Plan and Test Procedures
+        \item Test Readiness Review: TRR package
+        \item Post-test: Test Report
+        \item With TEMP updates: coordinate CY cyber annex
+      \end{itemize}}
+    {You contribute to}{%
+      \begin{itemize}\tiny
+        \item SEP (CE)
+        \item SSRA (CE)
+        \item VCRM (CE)
+        \item Software Test Plan (SW)
+        \item Security Assessment Plan (CY)
+        \item QASP (KO)
+      \end{itemize}}
+    {Top quality checks}{%
+      \begin{itemize}\tiny
+        \item Every KPP/KSA has a test event and resources in the TEMP
+        \item Procedures trace to plan objectives and VCRM entries
+        \item Pass/fail criteria quantitative and agreed before TRR
+        \item Report ties each result to a requirement and verdict
+        \item Ranges, targets, instrumentation booked before need dates
+      \end{itemize}}
+\end{frame}
+
+\begin{frame}{Pointers}
+  \begin{itemize}\scriptsize
+    \item Role guide: \texttt{docs/roles/te.md}
+    \item Master RACI matrix: \texttt{docs/roles/raci.md}
+    \item Build any template: \texttt{make one T=templates/briefings/desk-cards/te}
+    \item Guidance boxes in document templates disappear with the \texttt{[final]} class option.
+  \end{itemize}
+\end{frame}
+\end{document}

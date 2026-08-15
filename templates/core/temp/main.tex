@@ -1,0 +1,151 @@
+%% TEMPLATE: Test and Evaluation Master Plan (TEMP)
+%% SOURCE: DoWI 5000.89, Test and Evaluation; DOT&E TEMP Guidebook (current version). Verified 2026-08-14.
+%% DID: n/a (milestone document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Test and Evaluation Master Plan}
+\DocShortName{[ACR]-TEMP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / Chief Developmental Tester]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Chief Developmental Tester]}{Chief Developmental Tester}{[Program Office]}
+\AddSignature{[OTA Commander]}{Operational Test Agency}{[OTA]}
+\AddSignature{[Approval Authority]}{T\&E Approval Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{LFT\&E}{Live Fire Test and Evaluation}
+  \acro{OTA}{Operational Test Agency}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the TEMP format used with DoWI 5000.89. Verify the
+  part/annex structure against the current DoWI 5000.89 and the DOT\&E TEMP
+  Guidebook before submission; oversight programs must coordinate the format
+  with DOT\&E and the lead OTA early.
+\end{guidance}
+
+\section{Part I --- Program Overview}
+\begin{guidance}
+  Describe the mission, the system (key features, interfaces, variants), and
+  the capability requirements the T\&E program must evaluate. Reviewers look
+  for an evaluation-focused framing: what decisions the test data will
+  inform, traced to KPPs/KSAs and critical operational issues.
+\end{guidance}
+\subsection{Purpose and Mission Description}
+\subsection{System Description}
+\subsection{Key Capabilities and Evaluation Framework}
+\begin{longtable}{|p{1.6in}|p{1.2in}|p{1.4in}|p{1.4in}|}
+  \hline
+  \textbf{Capability / KPP} & \textbf{Measure} &
+  \textbf{Evaluated In (DT/OT/LF)} & \textbf{Decision Supported}\\\hline\endhead
+  [KPP 1] & [threshold value] & [DT event / IOT\&E] & [MS C / FRP]\\\hline
+  [KSA 1] & [measure] & [integrated test] & [fielding decision]\\\hline
+\end{longtable}
+
+\section{Part II --- Test Program Management and Schedule}
+\begin{guidance}
+  Describe the T\&E organization (WIPT, chief developmental tester, lead
+  DT\&E organization, OTA), decision-support linkage, deficiency reporting,
+  and the integrated test schedule. Reviewers check that the schedule shows
+  adequate time between test completion and the decisions the data support.
+\end{guidance}
+\subsection{T\&E Management Structure and Responsibilities}
+\subsection{Deficiency Reporting and Resolution}
+\subsection{Integrated Test Program Schedule}
+\begin{longtable}{|p{1.8in}|p{1.0in}|p{1.2in}|p{1.6in}|}
+  \hline
+  \textbf{Test Event / Phase} & \textbf{Dates (FY/Qtr)} &
+  \textbf{Type (DT/OT/LF/Cyber)} & \textbf{Entrance Basis / TRR}\\\hline\endhead
+  [contractor DT] & [FY/Qtr] & [DT] & [test article availability]\\\hline
+  [government DT / integrated test] & [FY/Qtr] & [DT/OT integrated] & [TRR criteria met]\\\hline
+  [operational assessment] & [FY/Qtr] & [OT] & [OTA readiness certification]\\\hline
+  [IOT\&E] & [FY/Qtr] & [OT] & [production-representative articles]\\\hline
+\end{longtable}
+
+\section{Part III --- Developmental Test and Evaluation}
+\begin{guidance}
+  Describe the DT\&E approach: what technical performance and system maturity
+  will be demonstrated before each decision point, modeling and simulation
+  use (with accreditation approach), and reliability growth testing.
+\end{guidance}
+\subsection{DT\&E Approach and Key Events}
+\subsection{Developmental Evaluation Framework}
+\subsection{Cyber DT\&E}
+\begin{guidance}
+  Summarize the cyber DT\&E approach (cooperative vulnerability
+  identification, adversarial DT) per DoWI 5000.89 and DoWM 5000.103-aligned
+  guidance. The detailed cyber T\&E content belongs in the cyber annex ---
+  use \texttt{templates/engineering/cyber/temp-cyber-annex} and reference it
+  here.
+\end{guidance}
+\subsection{Modeling, Simulation, and Test Beds}
+
+\section{Part IV --- Operational and Live Fire Test and Evaluation}
+\begin{guidance}
+  Describe the OT\&E concept: critical operational issues, operational test
+  events, test design/statistical rigor (design of experiments where
+  applicable), and the LFT\&E strategy including any waiver and alternative
+  plan. Reviewers (and DOT\&E, for oversight programs) look for adequate
+  articles, realistic threats, and defensible test design.
+\end{guidance}
+\subsection{Operational Test Approach and Critical Operational Issues}
+\subsection{Operational Test Events and Resources}
+\subsection{Live Fire Test and Evaluation Strategy}
+
+\section{Part V --- Test and Evaluation Resource Summary}
+\begin{guidance}
+  Identify all key T\&E resources: test articles, ranges and facilities,
+  threat representations, targets, instrumentation, M\&S, and funding by
+  fiscal year. Flag shortfalls and their impact on the evaluation.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.4in}|p{1.0in}|p{1.6in}|}
+  \hline
+  \textbf{Resource} & \textbf{Source / Facility} & \textbf{FY Needed} &
+  \textbf{Status / Shortfall}\\\hline\endhead
+  [test articles (qty)] & [contractor / depot] & [FY] & [on contract]\\\hline
+  [open-air range time] & [range name] & [FY] & [scheduled]\\\hline
+  [threat emulators] & [provider] & [FY] & [shortfall --- impact]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Format verified against current DoWI 5000.89 and DOT\&E TEMP Guidebook.
+  \item[$\square$] Every KPP/KSA maps to a test event and a decision supported.
+  \item[$\square$] Cyber annex (templates/engineering/cyber/temp-cyber-annex) attached or referenced.
+  \item[$\square$] OTA concurrence obtained; DOT\&E coordination complete for oversight programs.
+  \item[$\square$] LFT\&E strategy addresses statute or documents the approved waiver.
+  \item[$\square$] Resource table reconciled with budget exhibits; shortfalls flagged.
+  \item[$\square$] Schedule consistent with the IMS and APB.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.89, \emph{Test and Evaluation}.
+  \item DOT\&E, \emph{TEMP Guidebook} (current version).
+  \item DoWM 5000.103 / DoW, \emph{Cyber Test and Evaluation guidance} (current issuance).
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+\end{referencelist}
+\end{document}

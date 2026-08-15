@@ -1,0 +1,168 @@
+%% TEMPLATE: Acquisition Strategy (AS)
+%% SOURCE: DoWI 5000.85, Major Capability Acquisition (Change 1); DoWI 5000.02, Operation of the Adaptive Acquisition Framework. Verified 2026-08-14.
+%% DID: n/a (milestone/decision-point document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Acquisition Strategy}
+\DocShortName{[ACR]-AS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[PEO]}{Program Executive Officer}{[PEO]}
+\AddSignature{[MDA]}{Milestone Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{IDIQ}{Indefinite Delivery/Indefinite Quantity}
+  \acro{MOSA}{Modular Open Systems Approach}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Tailoring]
+  This template targets the Major Capability Acquisition pathway under
+  DoWI 5000.85. If your program uses the Middle Tier of Acquisition or
+  Software Acquisition pathway, use the tailored variants in
+  \texttt{templates/mta} and \texttt{templates/swp} instead. Verify the
+  required strategy content against the current DoWI 5000.85 and any
+  Component supplement before submission.
+\end{guidance}
+
+\section{Introduction and Program Overview}
+\begin{guidance}
+  Describe the capability gap, the materiel solution, the acquisition
+  pathway and phase, and the decision this strategy supports. Reviewers
+  look for a clear, executable business and technical management approach
+  --- not a restatement of the requirement documents.
+\end{guidance}
+
+\section{Program Structure and Schedule}
+\begin{guidance}
+  Show the overall program structure: increments, phases, decision points,
+  and major events, with the rationale for the chosen structure. Identify
+  dependencies on other programs.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.1in}|p{2.9in}|}
+  \hline
+  \textbf{Event / Decision Point} & \textbf{Planned Date} &
+  \textbf{Entrance Basis / Key Products}\\\hline\endhead
+  [Milestone B] & [FY/Qtr] & [approved AS, APB, SEP, TEMP, LCSP]\\\hline
+  [CDR] & [FY/Qtr] & [design maturity criteria]\\\hline
+  [Milestone C / LRIP] & [FY/Qtr] & [production readiness basis]\\\hline
+\end{longtable}
+
+\section{Business Approach}
+\begin{guidance}
+  Summarize the overall business strategy: how the program will use
+  competition, market research results, small business participation, and
+  MOSA to control cost and sustain leverage over the lifecycle.
+\end{guidance}
+\subsection{Market Research}
+\subsection{Competition Strategy}
+\begin{guidance}
+  Describe how competition is obtained and preserved at prime and
+  subcontract levels through the lifecycle, or justify other-than-full-and-open
+  approaches (reference the J\&A where applicable).
+\end{guidance}
+\subsection{Small Business and Industrial Base Considerations}
+\begin{guidance}
+  Address small business utilization goals and any industrial base
+  fragility, sole-source suppliers, or DMSMS concerns that shape the
+  strategy.
+\end{guidance}
+
+\section{Contracting Strategy}
+\begin{guidance}
+  Describe major planned contracts, contract types, and the incentive
+  structure, with rationale tied to risk allocation. Reviewers look for
+  contract type matched to requirement maturity and incentives tied to
+  outcomes the government actually values.
+\end{guidance}
+\subsection{Major Contracts}
+\begin{longtable}{|p{1.5in}|p{1.0in}|p{1.2in}|p{1.9in}|}
+  \hline
+  \textbf{Contract / Effort} & \textbf{Type} & \textbf{Competition} &
+  \textbf{Key Incentives / Notes}\\\hline\endhead
+  [EMD contract] & [CPIF] & [full \& open] & [incentive fee criteria]\\\hline
+  [Production Lot 1] & [FPIF] & [follow-on] & [option structure]\\\hline
+  [Sustainment IDIQ] & [FFP/CPFF] & [competitive] & [performance metrics]\\\hline
+\end{longtable}
+\subsection{Contract Incentives and Risk Allocation}
+\subsection{Multiyear and Options Strategy}
+
+\section{Intellectual Property Strategy Summary}
+\begin{guidance}
+  Summarize the IP strategy required by DoWI 5010.44: the technical data
+  and software rights needed for the planned sustainment approach, how
+  they will be priced and acquired, and how deliverables are captured on
+  CDRLs. The full IP Strategy is a separate document --- see
+  \texttt{templates/core/ip-strategy}.
+\end{guidance}
+
+\section{Risk Management Summary}
+\begin{guidance}
+  Identify the top program risks (cost, schedule, performance, industrial
+  base) and how the acquisition strategy itself mitigates them (e.g.,
+  competitive prototyping, contract type, schedule margin). Detailed
+  process is in the RIO Management Plan (\texttt{templates/core/rio}).
+\end{guidance}
+
+\section{Cost, Funding, and Should-Cost}
+\begin{guidance}
+  Summarize the cost estimate basis, funding adequacy across the FYDP, and
+  should-cost initiatives with expected savings. Reviewers check
+  consistency with the APB and budget exhibits.
+\end{guidance}
+
+\section{International Acquisition and Exportability}
+\begin{guidance}
+  Address cooperative development opportunities, foreign military sales
+  potential, and defense exportability features considered in design.
+\end{guidance}
+
+\section{Life Cycle Sustainment Considerations}
+\begin{guidance}
+  Summarize the product support strategy and how sustainment drove
+  business decisions (data rights, depot standup, PBL candidates).
+  Detail belongs in the LCSP (\texttt{templates/core/lcsp}).
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Strategy content verified against current DoWI 5000.85 and Component supplement.
+  \item[$\square$] Contract types and incentives justified against program risk.
+  \item[$\square$] Competition approach documented; J\&A referenced where sole-source.
+  \item[$\square$] IP strategy summary consistent with the standalone IP Strategy and CDRLs.
+  \item[$\square$] Schedule events consistent with the APB and IMS.
+  \item[$\square$] Small business and industrial base considerations coordinated with the contracting officer.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+  \item DoWI 5000.02, \emph{Operation of the Adaptive Acquisition Framework}.
+  \item DoWI 5010.44, \emph{Intellectual Property Acquisition and Licensing}.
+  \item DoW, \emph{Risk, Issue, and Opportunity Management Guide for Defense Acquisition Programs}.
+\end{referencelist}
+\end{document}

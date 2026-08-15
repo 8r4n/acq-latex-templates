@@ -1,0 +1,126 @@
+%% TEMPLATE: User Agreement — Software Acquisition Pathway
+%% SOURCE: DoWI 5000.87, Operation of the Software Acquisition Pathway, 2 Oct 2020. Verified 2026-08-14.
+%% DID: n/a (pathway artifact; no DID)
+\documentclass[swp]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{User Agreement}
+\DocShortName{[ACR]-UA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+% Signature blocks required by this agreement:
+\AddSignature{[Operational Sponsor]}{Operational Sponsor}{[Sponsor Organization]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{UA}{User Agreement}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  DoWI 5000.87 requires a user agreement between the operational sponsor and
+  the program office to ensure active user involvement throughout development.
+  Keep commitments specific and resourced --- named roles, hours, and cadences
+  --- so both parties can be held to them. The signature page in the front
+  matter records both parties' approval.
+\end{guidance}
+
+\section{Purpose and Parties}
+\begin{guidance}
+  Identify the software program covered, the operational sponsor organization,
+  the program office, and the user communities represented. State the
+  agreement's effective date and review cycle.
+\end{guidance}
+[Identify the program, sponsor, PM organization, and represented user groups.]
+
+\section{Operational Sponsor Commitments}
+\begin{guidance}
+  Enumerate what the sponsor commits to provide: designated product owner or
+  user representatives (by billet, with allocated time), timely prioritization
+  decisions, access to operational users and environments for testing and
+  feedback, and participation in value assessments.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[Designate a product owner / empowered user representative(s): billet, \% time]
+  \item {}[Provide prioritization and acceptance decisions within [n] business days]
+  \item {}[Provide access to operational users and representative environments]
+  \item {}[Participate in value assessments and roadmap reviews]
+\end{itemize}
+
+\section{Program Office Commitments}
+\begin{guidance}
+  State reciprocal PM commitments: release cadence, demo frequency, response
+  to user feedback, transparency of backlog and metrics.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[Deliver on the committed release cadence and demo schedule]
+  \item {}[Maintain a visible backlog and metrics dashboard for the sponsor]
+  \item {}[Disposition user feedback within [n] days]
+\end{itemize}
+
+\section{User Engagement Cadence}
+\begin{guidance}
+  Lay out the recurring engagement battle rhythm. Reviewers look for
+  engagement embedded in the development cycle, not milestone-only reviews.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{1.1in}|p{1.6in}|p{1.2in}|}
+  \hline
+  \textbf{Event} & \textbf{Cadence} & \textbf{Participants} &
+  \textbf{Output}\\\hline\endhead
+  [Backlog refinement] & [bi-weekly] & [product owner, team] & [prioritized backlog]\\\hline
+  [Sprint/iteration demo] & [per iteration] & [users, sponsor] & [feedback log]\\\hline
+  [Roadmap review] & [quarterly] & [sponsor, PM] & [updated roadmap]\\\hline
+\end{longtable}
+
+\section{Feedback and Acceptance Process}
+\begin{guidance}
+  Describe how user feedback is captured, triaged, and dispositioned, and how
+  the sponsor accepts capability releases (who accepts, against what criteria,
+  within what timeframe). Note the tooling used (e.g., the program's backlog
+  or ticketing system).
+\end{guidance}
+[Describe the feedback intake, triage, disposition, and release acceptance
+process, including acceptance criteria and timelines.]
+
+\section{Duration, Review, and Modification}
+\begin{guidance}
+  State how long the agreement remains in force, the review/renewal cycle
+  (at least annually is typical), and how either party proposes changes.
+\end{guidance}
+[State the effective period, review cycle, and modification process.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Product owner / user representatives named with allocated time.
+  \item[$\square$] Engagement cadence table complete with participants and outputs.
+  \item[$\square$] Acceptance criteria and decision timelines are explicit.
+  \item[$\square$] Commitments are reciprocal (sponsor and program office).
+  \item[$\square$] Signature blocks completed by sponsor and PM; review date set.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway},
+    2 October 2020.
+  \item USD(A\&S), \emph{Software Acquisition Pathway Guidance} (AAF website).
+\end{referencelist}
+\end{document}

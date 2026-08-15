@@ -1,0 +1,195 @@
+%% TEMPLATE: Preliminary Design Review (PDR) Package
+%% SOURCE: Systems Engineering Guidebook (Feb 2022) technical review criteria; IEEE 15288.2 conventions. Verified 2026-08-14
+%% DID: n/a
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Preliminary Design Review (PDR) Package}
+\DocShortName{[ACR]-PDR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase / Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Review Chair]}{Technical Review Chair}{[Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer / Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CI}{Configuration Item}
+  \acro{RID}{Review Item Discrepancy}
+  \acro{TPM}{Technical Performance Measure}
+\end{acronymtable}
+\startmainmatter
+
+\section{Review Identification and Purpose}
+\begin{guidance}
+  The PDR assesses whether the preliminary design satisfies the functional
+  baseline with acceptable risk, and establishes the allocated baseline ---
+  item performance specifications for each configuration item plus interface
+  definitions. Reviewers look for prototype, model, and analysis evidence that
+  each CI design approach is feasible, and for a design that closes on cost,
+  schedule, and TPM targets. For MDAPs, plan for the post-PDR assessment
+  reported to the MDA (10 U.S.C. \S 4252).
+\end{guidance}
+Review: Preliminary Design Review for [Program Name] ([ACR]).\par
+Date/location: [date], [location/virtual]. Chair: [name, organization].\par
+Scope: [system/increment and CIs under review]; baseline to be established:
+allocated baseline (item performance specifications, [document list]).
+
+\section{Entry Criteria}
+\begin{guidance}
+  Prepopulated from SE Guidebook PDR conventions; tailor per the SEP. CI-level
+  (subsystem) PDRs should complete before the system-level PDR.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Entry Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  SFR action items and Category~1 RIDs closed; functional baseline stable &
+    [SFR RID/action log] & [status]\\\hline
+  Item performance specifications drafted for every CI &
+    [spec list/revs] & [status]\\\hline
+  Preliminary design artifacts complete for each CI (drawings, models,
+    software architecture) & [design description] & [status]\\\hline
+  Prototype, engineering model, or analysis evidence demonstrates feasibility
+    of high-risk design elements & [prototype test reports] & [status]\\\hline
+  Internal and external interface control documents drafted &
+    [ICD list] & [status]\\\hline
+  Draft VCRM updated to item-level requirements &
+    [draft VCRM] & [status]\\\hline
+  TPMs tracking within planned margins &
+    [TPM report] & [status]\\\hline
+  Reliability, maintainability, HSI, and producibility assessments of the
+    preliminary design complete & [specialty reports] & [status]\\\hline
+  RIO register current; design risks assessed with mitigations &
+    [RIO register] & [status]\\\hline
+  Review agenda, board membership, and RID process published &
+    [review notice] & [status]\\\hline
+\end{longtable}
+
+\section{Data Package Index}
+\begin{guidance}
+  Map each required artifact to its repo template (or mark it an external
+  artifact) and note delivery status. Distribute the package no later than
+  [10] working days before the review.
+\end{guidance}
+\begin{longtable}{|p{2.3in}|p{2.7in}|p{0.8in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Template / Source} & \textbf{Status}\\\hline\endhead
+  Item performance specifications (proposed allocated baseline) &
+    \texttt{templates/engineering/specs/sss} (adapt per CI) & [status]\\\hline
+  System Performance Specification (functional baseline reference) &
+    \texttt{templates/engineering/specs/sss} & [status]\\\hline
+  PDR briefing deck &
+    \texttt{templates/briefings/review-deck} & [status]\\\hline
+  Program Protection Plan (secure design evidence) &
+    \texttt{templates/core/ppp} & [status]\\\hline
+  HSI Plan (human-machine interface design) &
+    \texttt{templates/core/hsi-plan} & [status]\\\hline
+  Preliminary design descriptions and models & [external artifact] & [status]\\\hline
+  Prototype/engineering-model test reports & [external artifact] & [status]\\\hline
+  Interface control documents & [external artifact] & [status]\\\hline
+  Draft VCRM & [external artifact] & [status]\\\hline
+  RIO register extract & [external artifact] & [status]\\\hline
+\end{longtable}
+
+\section{Exit Criteria}
+\begin{guidance}
+  The board assesses each criterion and records the determination; unmet
+  criteria require a Category~1 RID or a chair-approved waiver with a closure
+  plan before the review is closed.
+\end{guidance}
+\begin{longtable}{|p{3.1in}|p{1.9in}|p{0.8in}|}
+  \hline
+  \textbf{Exit Criterion} & \textbf{Evidence Artifact} & \textbf{Status}\\\hline\endhead
+  Preliminary design satisfies the functional baseline with acceptable risk &
+    [board assessment] & [status]\\\hline
+  Allocated baseline established and placed under configuration management &
+    [CM baseline record] & [status]\\\hline
+  Item performance specifications approved for every CI &
+    [approval records] & [status]\\\hline
+  Prototype/analysis evidence supports feasibility of the selected design
+    approaches & [prototype test reports] & [status]\\\hline
+  Interfaces defined and under interface management control &
+    [ICD status] & [status]\\\hline
+  TPMs and margins support proceeding to detailed design &
+    [TPM report] & [status]\\\hline
+  Cost and schedule estimates consistent with the preliminary design &
+    [cost/schedule assessment] & [status]\\\hline
+  Post-PDR assessment inputs prepared for the MDA (MDAPs) &
+    [assessment draft] & [status]\\\hline
+  All RIDs dispositioned; action items assigned with due dates &
+    [RID log, \S 5] & [status]\\\hline
+\end{longtable}
+
+\section{Review Item Discrepancy and Action Item Log}
+\begin{guidance}
+  Severity: Category~1 (must be resolved before exit criteria are satisfied)
+  or Category~2 (resolution may proceed in parallel). Carry open items into
+  the program action-item system after review closure.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{0.75in}|p{1.55in}|p{0.45in}|p{0.75in}|p{0.6in}|p{0.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Originator} & \textbf{Description} & \textbf{Sev.} &
+  \textbf{Assignee} & \textbf{Due} & \textbf{Status}\\\hline\endhead
+  [PDR-001] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [PDR-002] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+  [PDR-003] & [name] & [discrepancy or action description] & [1/2] &
+    [name] & [date] & [open]\\\hline
+\end{longtable}
+
+\section{Minutes and Decision Record}
+\begin{guidance}
+  Record attendance, key discussion, the chair's determination, and any
+  conditions. The signed decision record, the CM record establishing the
+  allocated baseline, and the closed RID log constitute the closure evidence.
+\end{guidance}
+\subsection{Attendance}
+[Attach roster: name, organization, role, board member (Y/N).]
+\subsection{Summary of Proceedings}
+[Summarize presentations, key findings, and dissenting opinions.]
+\subsection{Board Determination}
+Determination: [approved / approved with actions / not approved].\par
+Allocated baseline establishment: [effective date, CM record number].\par
+Chair signature/date: [signature block].
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Review Package Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] CI-level PDR results rolled up into the system PDR package.
+  \item[$\square$] Data package distributed [10] working days before the review.
+  \item[$\square$] Prototype evidence mapped to the risks it retires.
+  \item[$\square$] Exit criteria dispositioned and decision record signed.
+  \item[$\square$] Allocated baseline entered in the CM system.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(R\&E), \emph{Systems Engineering Guidebook}, February 2022,
+    \S 3.6 (Preliminary Design Review).
+  \item IEEE 15288.2-2014, \emph{Standard for Technical Reviews and Audits on
+    Defense Programs}.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item 10 U.S.C. \S 4252, \emph{Major defense acquisition programs:
+    certification required before Milestone B approval}.
+\end{referencelist}
+\end{document}

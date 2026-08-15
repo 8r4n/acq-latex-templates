@@ -1,0 +1,171 @@
+%% TEMPLATE: System Security Plan (SSP)
+%% SOURCE: DoWI 8510.01 (Risk Management Framework for DoW Systems); NIST SP 800-18 Rev.\ 1. Verified 2026-08-14.
+%% DID: n/a (RMF authorization package artifact)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{System Security Plan}
+\DocShortName{[ACR]-SSP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / ISSM]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% SSPs are normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[ISSM]}{Information System Security Manager}{[Office]}
+\AddSignature{[System Owner]}{System Owner / Program Manager}{[Office]}
+\AddSignature{[AO]}{Authorizing Official}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AO}{Authorizing Official}
+  \acro{eMASS}{Enterprise Mission Assurance Support Service}
+  \acro{ISSM}{Information System Security Manager}
+  \acro{ISSO}{Information System Security Officer}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  eMASS is the system of record for the SSP and the RMF authorization package.
+  This template supports drafting, engineering review, and AO read-ahead; keep
+  it synchronized with the eMASS record and state the eMASS system ID and the
+  date of last synchronization in Section~\ref{sec:ident}.
+\end{guidance}
+
+\section{System Identification}\label{sec:ident}
+\begin{guidance}
+  Unique identifiers and accountable officials. Reviewers check that names here
+  match eMASS role assignments exactly.
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{3.9in}|}
+  \hline
+  \textbf{Field} & \textbf{Value}\\\hline\endhead
+  System name / acronym & [name] ([acronym])\\\hline
+  eMASS system ID & [ID; system of record]\\\hline
+  DITPR / DITPR-DON ID & [ID or n/a]\\\hline
+  System type & [IS / PIT system / PIT / IT service / IT product]\\\hline
+  Operational status & [operational / under development / major modification]\\\hline
+  Authorizing Official & [name, organization]\\\hline
+  System Owner / PM & [name, organization]\\\hline
+  ISSM / ISSO & [names, organizations]\\\hline
+  Authorization status & [ATO / IATT / cATO; expiration date]\\\hline
+\end{longtable}
+
+\section{System Description and Mission}
+\begin{guidance}
+  Describe the system's purpose, missions supported, users, and operating
+  environment(s). Write for an AO audience: what the system does and why an
+  authorization decision matters to the mission.
+\end{guidance}
+
+\section{Authorization Boundary}
+\begin{guidance}
+  Describe (and depict) the authorization boundary: components inside the
+  boundary, external services relied upon, inherited common controls and their
+  providers, and all interconnections with agreements (ISA/MOU/MOA). The
+  boundary here must match the registered eMASS boundary diagram.
+\end{guidance}
+\subsection{Boundary Description and Diagram}
+\subsection{External Interconnections}
+\begin{longtable}{|p{1.4in}|p{1.4in}|p{1.3in}|p{1.5in}|}
+  \hline
+  \textbf{Interconnected System} & \textbf{Connection / Data Exchanged} &
+  \textbf{Agreement (ISA/MOU)} & \textbf{Remote AO / POC}\\\hline\endhead
+  [system] & [connection and data] & [agreement, date] & [AO/POC]\\\hline
+\end{longtable}
+
+\section{Security Categorization}
+\begin{guidance}
+  Record the CNSSI 1253 categorization by information type and the resulting
+  system categorization (confidentiality / integrity / availability), plus any
+  overlays applied (e.g., privacy, cross domain, space, tactical).
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{1.2in}|p{1.2in}|p{1.2in}|}
+  \hline
+  \textbf{Information Type / System} & \textbf{Confidentiality} &
+  \textbf{Integrity} & \textbf{Availability}\\\hline\endhead
+  [information type] & [L/M/H] & [L/M/H] & [L/M/H]\\\hline
+  \textbf{System categorization} & \textbf{[L/M/H]} & \textbf{[L/M/H]} &
+  \textbf{[L/M/H]}\\\hline
+\end{longtable}
+\subsection{Applied Overlays and Tailoring Rationale}
+
+\section{Control Implementation Summary}
+\begin{guidance}
+  Summarize implementation status by NIST SP 800-53 control family. Full
+  control-by-control implementation statements live in eMASS; this table gives
+  reviewers the roll-up and flags families with open work. Status values:
+  Implemented, Partially Implemented, Planned, Inherited, Not Applicable.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.1in}|p{3.0in}|}
+  \hline
+  \textbf{Control Family} & \textbf{Status} & \textbf{Implementation Summary}\\\hline\endhead
+  AC -- Access Control & [status] & [summary; note inherited providers]\\\hline
+  AU -- Audit and Accountability & [status] & [summary]\\\hline
+  CA -- Assessment, Authorization, and Monitoring & [status] & [summary]\\\hline
+  CM -- Configuration Management & [status] & [summary]\\\hline
+  CP -- Contingency Planning & [status] & [summary]\\\hline
+  IA -- Identification and Authentication & [status] & [summary]\\\hline
+  IR -- Incident Response & [status] & [summary]\\\hline
+  MA -- Maintenance & [status] & [summary]\\\hline
+  MP -- Media Protection & [status] & [summary]\\\hline
+  PE -- Physical and Environmental Protection & [status] & [summary]\\\hline
+  PL -- Planning & [status] & [summary]\\\hline
+  PM -- Program Management & [status] & [summary]\\\hline
+  PS -- Personnel Security & [status] & [summary]\\\hline
+  RA -- Risk Assessment & [status] & [summary]\\\hline
+  SA -- System and Services Acquisition & [status] & [summary]\\\hline
+  SC -- System and Communications Protection & [status] & [summary]\\\hline
+  SI -- System and Information Integrity & [status] & [summary]\\\hline
+  SR -- Supply Chain Risk Management & [status] & [summary]\\\hline
+\end{longtable}
+
+\section{Roles, Responsibilities, and Rules of Behavior}
+\begin{guidance}
+  Security roles beyond the officials above (privileged users, cyber defense
+  service provider), user rules of behavior, and training requirements.
+\end{guidance}
+
+\section{Plan Maintenance}
+\begin{guidance}
+  Update triggers (major change, annual review, incident) and how updates are
+  reflected in eMASS before the drafting copy is revised.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] eMASS record is the system of record; this document matches it as of the stated sync date.
+  \item[$\square$] Boundary diagram matches the registered eMASS boundary and all interconnections have current agreements.
+  \item[$\square$] Categorization is CNSSI 1253-conformant and overlay selections are justified.
+  \item[$\square$] Every control family has a status; Planned/Partially Implemented items trace to POA\&M entries.
+  \item[$\square$] Officials named match current eMASS role assignments.
+  \item[$\square$] CUI markings and distribution statement verified before release.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 8510.01, \emph{Risk Management Framework for DoW Systems}.
+  \item NIST SP 800-18 Rev.\ 1, \emph{Guide for Developing Security Plans for
+    Federal Information Systems}.
+  \item CNSSI 1253, \emph{Security Categorization and Control Selection for
+    National Security Systems}.
+  \item NIST SP 800-53 Rev.\ 5, \emph{Security and Privacy Controls}.
+\end{referencelist}
+\end{document}

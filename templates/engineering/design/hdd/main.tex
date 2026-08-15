@@ -1,0 +1,154 @@
+%% TEMPLATE: Hardware Design Description (HDD)
+%% SOURCE: Program-unique hardware design deliverable; structure informed by
+%%         MIL-STD-961E detail-design practice and legacy MIL-STD-490 Type C
+%%         content. Verified 2026-08-14.
+%% DID: n/a (program-unique CDRL; insert the DID cited in your CDRL, e.g., a
+%%      tailored design-description or developmental-drawing DID)
+\documentclass[mca]{dodacqdoc}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Hardware Design Description: [HWCI Name]}
+\DocShortName{[ACR]-HDD}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{HWCI}{Hardware Configuration Item}
+  \acro{PMP}{Parts, Materials, and Processes}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This HDD records the design of the [HWCI name] --- what it is, how it is
+  organized into assemblies, how parts were selected and derated, and where
+  the supporting analyses live. There is no single governing DID; verify the
+  outline and content against the DID as tailored in the CDRL, and keep this
+  document consistent with the released drawing package (drawings govern).
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose and Scope}
+\subsection{HWCI Identification}
+This document describes [HWCI name], [part number], satisfying the
+requirements of [item specification number].
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Hardware Architecture}
+\begin{guidance}
+  Block diagram of the HWCI, its major assemblies, and internal/external
+  interfaces. Explain the key design drivers (performance, environment,
+  producibility, cost) and how the architecture responds to them.
+\end{guidance}
+\subsection{Architecture Overview}
+\subsection{Assemblies and Subassemblies}
+\begin{longtable}{|p{0.7in}|p{1.5in}|p{1.0in}|p{0.4in}|p{1.5in}|p{0.9in}|}
+  \hline
+  \textbf{Ref Des} & \textbf{Assembly / Subassembly} & \textbf{Part No.} &
+  \textbf{Qty} & \textbf{Function} & \textbf{Drawing}\\\hline\endhead
+  [A1] & [assembly name] & [P/N] & [1] & [function] & [dwg no./rev]\\\hline
+  [A1A1] & [subassembly name] & [P/N] & [2] & [function] & [dwg no./rev]\\\hline
+  [A2] & [assembly name] & [P/N] & [1] & [function] & [dwg no./rev]\\\hline
+\end{longtable}
+\subsection{Internal Interfaces}
+\subsection{External Interfaces}
+Interface design is controlled by [ICD number(s)]; summarize here only.
+
+\section{Detailed Design}
+\begin{guidance}
+  One subsection per assembly from the table above: circuit/mechanical
+  description, key components, operating principles, adjustments, and design
+  margin highlights. Reference schematics and drawings rather than
+  duplicating them.
+\end{guidance}
+\subsection{Assembly [A1]: [Name]}
+\subsection{Assembly [A2]: [Name]}
+
+\section{Parts, Materials, and Processes Selection}
+\begin{guidance}
+  Selection criteria and order of precedence (e.g., program PMP selection
+  list, standard parts, qualified sources), EEE parts class/grade, COTS and
+  obsolescence posture, and any nonstandard-part approvals.
+\end{guidance}
+\subsection{Selection Criteria and Order of Precedence}
+\subsection{EEE Parts}
+\subsection{Materials and Processes}
+\subsection{Nonstandard and Limited-Life Items}
+\begin{longtable}{|p{1.2in}|p{1.2in}|p{1.7in}|p{1.6in}|}
+  \hline
+  \textbf{Item / P/N} & \textbf{Category} & \textbf{Issue} &
+  \textbf{Approval / Mitigation}\\\hline\endhead
+  [part] & [nonstandard / limited-life / single-source] & [issue] &
+    [NSPAR ref / plan]\\\hline
+\end{longtable}
+
+\section{Derating}
+\begin{guidance}
+  State the derating standard applied (e.g., program derating criteria,
+  MIL-STD-975/1547 heritage, or contractor manual), the analysis method, and
+  summarize compliance. Full stress analysis belongs in the referenced
+  report; flag all waivers here.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.3in}|p{1.0in}|p{1.0in}|p{1.1in}|}
+  \hline
+  \textbf{Part Family} & \textbf{Parameter} & \textbf{Derating Limit} &
+  \textbf{Worst-Case Stress} & \textbf{Status}\\\hline\endhead
+  [resistors] & [power] & [50\%] & [value] & [compliant]\\\hline
+  [capacitors] & [voltage] & [60\%] & [value] & [compliant]\\\hline
+  [semiconductors] & [junction temp] & [110~$^{\circ}$C] & [value] &
+    [waiver ref]\\\hline
+\end{longtable}
+
+\section{Design Analyses Cross-Reference}
+\begin{guidance}
+  Index every analysis substantiating this design; each entry cites the
+  report, revision/status, and the minimum margin it demonstrates.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.2in}|p{0.9in}|p{1.0in}|p{1.0in}|}
+  \hline
+  \textbf{Analysis} & \textbf{Report No.} & \textbf{Status} &
+  \textbf{Min.\ Margin} & \textbf{Applies To}\\\hline\endhead
+  [Structural] & [doc no.] & [released] & [MS value] & [A1]\\\hline
+  [Thermal] & [doc no.] & [draft] & [margin] & [HWCI]\\\hline
+  [Worst-case circuit] & [doc no.] & [released] & [margin] & [A2]\\\hline
+  [Reliability prediction] & [doc no.] & [released] & [MTBF] & [HWCI]\\\hline
+  [EMI/EMC] & [doc no.] & [planned] & [TBD] & [HWCI]\\\hline
+\end{longtable}
+
+\section{Environmental, Safety, and Reliability Considerations}
+\subsection{Environmental Design Features}
+\subsection{Safety Design Features}
+\subsection{Reliability and Maintainability Features}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against the DID as tailored in the CDRL.
+  \item[$\square$] Assemblies table matches the released drawing tree and
+    parts lists (part numbers and revisions current).
+  \item[$\square$] Every detailed-design subsection corresponds to a row in
+    the assemblies table.
+  \item[$\square$] Derating table complete; all exceedances carry approved
+    waivers.
+  \item[$\square$] Every claimed margin cites a released (or statused)
+    analysis report in the cross-reference table.
+  \item[$\square$] Nonstandard/limited-life items dispositioned.
+\end{itemize}
+
+\begin{referencelist}
+  \item [Item Performance/Detail Specification for this HWCI].
+  \item [Program PMP Selection List / derating criteria document].
+  \item MIL-HDBK-338B, \emph{Electronic Reliability Design Handbook}.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,129 @@
+%% TEMPLATE: TDP Option Selection Worksheet
+%% SOURCE: MIL-STD-31000B, Technical Data Packages (Appendix A TDP option selection worksheet conventions). Verified 2026-08-14.
+%% DID: DI-SESS-80776 (Technical Data Package; worksheet tailors the DID)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{TDP Option Selection Worksheet}
+\DocShortName{[ACR]-TDP-OSW}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Name]}{Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Name]}{Data Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+% shorthand for a worksheet row: element & select & not-required & remarks
+\newcommand\osw[2]{#1 & $\square$ & $\square$ & #2\\\hline}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{QAP}{Quality Assurance Provisions}
+  \acro{SIE}{Special Inspection Equipment}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  MIL-STD-31000B is not self-executing: the Government must select the TDP
+  type, elements, formats, and data management options and put the selections
+  on contract (SOW plus tailored DI-SESS-80776 CDRL). This worksheet records
+  those selections. Check exactly one box per row; every ``Selected'' row must
+  trace to a CDRL, and every ``Not required'' row should carry a short
+  rationale in Remarks. Attach the completed worksheet to the solicitation.
+\end{guidance}
+
+\section{Purpose and Instructions}
+\begin{guidance}
+  Identify the acquisition, the contemplated contract, and who completed and
+  approved the worksheet. State that selections below tailor MIL-STD-31000B
+  and DI-SESS-80776 for this procurement.
+\end{guidance}
+Completed by [name/office] on [date] for solicitation [number]. Mark one box
+per row: \textbf{Sel} (selected/required) or \textbf{N/R} (not required).
+
+\section{Part 1 --- TDP Type Selection}
+\begin{longtable}{|p{2.7in}|c|c|p{2.1in}|}
+  \hline
+  \textbf{TDP Type} & \textbf{Sel} & \textbf{N/R} & \textbf{Remarks / Rationale}\\\hline\endhead
+  \osw{Conceptual design TDP}{[e.g., trade-study phase only]}
+  \osw{Developmental design TDP}{[remarks]}
+  \osw{Production TDP (full design disclosure)}{[remarks]}
+  \osw{Commercial / modified-commercial TDP}{[remarks]}
+\end{longtable}
+
+\section{Part 2 --- TDP Element Selection}
+\begin{longtable}{|p{2.7in}|c|c|p{2.1in}|}
+  \hline
+  \textbf{TDP Element} & \textbf{Sel} & \textbf{N/R} & \textbf{Remarks / Rationale}\\\hline\endhead
+  \osw{Conceptual design drawings/models}{[remarks]}
+  \osw{Developmental design drawings/models and associated lists}{[remarks]}
+  \osw{Production drawings/models and associated lists}{[remarks]}
+  \osw{Commercial drawings/models and associated lists}{[remarks]}
+  \osw{Special inspection equipment (SIE) drawings/models}{[remarks]}
+  \osw{Special tooling drawings/models}{[remarks]}
+  \osw{Specifications (item detail, performance)}{[remarks]}
+  \osw{Software documentation}{[remarks]}
+  \osw{Quality assurance provisions (QAP)}{[remarks]}
+  \osw{Packaging data (MIL-STD-2073 codes / SPI)}{[remarks]}
+  \osw{Test requirements data}{[remarks]}
+  \osw{IUID marking data (MIL-STD-130)}{[remarks]}
+  \osw{Source/specification control documents (ASME Y14.24)}{[remarks]}
+\end{longtable}
+
+\section{Part 3 --- Format and Data Management Options}
+\begin{longtable}{|p{2.7in}|c|c|p{2.1in}|}
+  \hline
+  \textbf{Option} & \textbf{Sel} & \textbf{N/R} & \textbf{Remarks / Rationale}\\\hline\endhead
+  \osw{Native CAD models (specify system: [CAD system])}{[remarks]}
+  \osw{Neutral 3D format (STEP AP242 with PMI)}{[remarks]}
+  \osw{2D drawings derived from models (PDF)}{[remarks]}
+  \osw{Digital delivery via Government repository}{[remarks]}
+  \osw{TDP index / TDP list required}{[remarks]}
+  \osw{TDP validation (build-to demonstration) required}{[remarks]}
+  \osw{Contractor configuration control until [event]}{[remarks]}
+\end{longtable}
+
+\section{Part 4 --- Rights and Markings Options}
+\begin{longtable}{|p{2.7in}|c|c|p{2.1in}|}
+  \hline
+  \textbf{Option} & \textbf{Sel} & \textbf{N/R} & \textbf{Remarks / Rationale}\\\hline\endhead
+  \osw{DFARS 252.227-7017 pre-award assertions required}{[remarks]}
+  \osw{Restrictive legends per DFARS 252.227-7013/-7014}{[remarks]}
+  \osw{Distribution statements per DoWI 5230.24 on all elements}{[remarks]}
+  \osw{Export-control (ITAR/EAR) marking review}{[remarks]}
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Exactly one box checked per row; no row left blank.
+  \item[$\square$] Every ``Selected'' element traces to a CDRL with a tailored DI-SESS-80776 (or element-specific DID).
+  \item[$\square$] Every ``Not required'' row has a rationale in Remarks.
+  \item[$\square$] TDP type selection is consistent with the acquisition phase and product support strategy.
+  \item[$\square$] Format selections coordinated with the receiving repository and engineering tools.
+  \item[$\square$] Worksheet approved by the PM (or designee) and attached to the solicitation.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+  \item DI-SESS-80776, \emph{Technical Data Package}.
+  \item DFARS 252.227-7013/-7014/-7017 (data rights clauses).
+  \item DoWI 5230.24, \emph{Distribution Statements on DoW Technical Information}.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,153 @@
+%% TEMPLATE: Software Requirements Specification (SRS)
+%% SOURCE: DI-IPSC-81433 (Software Requirements Specification); MIL-STD-498
+%%         heritage outline. Verified 2026-08-14.
+%% DID: DI-IPSC-81433
+\documentclass[mca]{dodacqspec}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Software Requirements Specification: [CSCI Name]}
+\DocShortName{[ACR]-SRS}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+\ReqPrefix{SRS}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The SRS specifies the requirements for one CSCI and the methods used to
+  ensure each has been met. Outline follows DI-IPSC-81433 --- verify against
+  the DID as tailored in the CDRL. Requirements use
+  \texttt{\textbackslash req} (auto-numbered SRS-0010, 0020,~\dots); every
+  requirement maps to a qualification method in Section~\ref{sec:qual} and to
+  a parent in Section~\ref{sec:trace}.
+\end{guidance}
+
+\section{Scope}
+\subsection{Identification}
+This specification applies to [CSCI name], [project-unique identifier], a
+CSCI of [system name].
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Requirements}
+\subsection{Required States and Modes}
+\req[modes]{The CSCI shall operate in the following modes: [initialization,
+operational, degraded, maintenance/test, shutdown].}
+\subsection{CSCI Capability Requirements}
+\begin{guidance}
+  Organize by capability; each capability gets its own subsubsection with its
+  ``shall'' statements, conditions, and tolerances.
+\end{guidance}
+\subsubsection{Capability: [Name]}
+\req[cap-1]{The CSCI shall [capability function] within [value and units]
+under [conditions].}
+\req[cap-2]{The CSCI shall [second capability function], accepting inputs of
+[range] and producing [output with tolerance].}
+\subsection{CSCI External Interface Requirements}
+\req[if-ext]{The CSCI shall exchange data with [external system/CSCI] in
+accordance with [IRS/ICD reference].}
+\subsection{CSCI Internal Interface Requirements}
+\subsection{CSCI Internal Data Requirements}
+\subsection{Adaptation Requirements}
+\subsection{Safety Requirements}
+\req[saf-1]{The CSCI shall [inhibit/require confirmation for] [hazardous
+command] unless [safing precondition] is satisfied.}
+\req[saf-2]{Upon detection of [failure condition], the CSCI shall transition
+to [safe state] within [value] ms.}
+\subsection{Security and Privacy Requirements}
+\req[sec-1]{The CSCI shall authenticate [users/interfacing systems] in
+accordance with [security requirement source].}
+\req[sec-2]{The CSCI shall record security-relevant events of [event list]
+in an audit log conforming to [reference].}
+\subsection{CSCI Environment Requirements}
+\subsection{Computer Resource Requirements}
+\req[res-1]{The CSCI shall use no more than [value]\% of allocated
+[CPU/memory/storage] under the worst-case load of [scenario].}
+\subsection{Software Quality Factors}
+\subsection{Design and Implementation Constraints}
+\subsection{Personnel-Related Requirements}
+\subsection{Training-Related Requirements}
+\subsection{Logistics-Related Requirements}
+\subsection{Packaging Requirements}
+\subsection{Precedence and Criticality of Requirements}
+
+\section{Qualification Provisions}\label{sec:qual}
+\begin{guidance}
+  Define each method, then map every Section~3 requirement in the VCRM.
+  Methods: I = Inspection, A = Analysis, D = Demonstration, T = Test. Verify
+  coverage against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Qualification Methods}
+\begin{longtable}{|c|p{1.1in}|p{3.7in}|}
+  \hline
+  \textbf{Abbr} & \textbf{Method} & \textbf{Definition}\\\hline\endhead
+  \vmI & Inspection & Visual examination of the software, documentation, or
+    code. \\\hline
+  \vmA & Analysis & Processing of accumulated data or modeling/simulation to
+    show compliance. \\\hline
+  \vmD & Demonstration & Operation of the CSCI relying on observable
+    functional behavior, without instrumentation. \\\hline
+  \vmT & Test & Operation of the CSCI with instrumentation and the collection
+    and analysis of quantitative data. \\\hline
+\end{longtable}
+\subsection{Verification Cross-Reference Matrix}
+\begin{longtable}{|p{1.0in}|p{2.8in}|c|c|c|c|}
+  \hline
+  \textbf{Req ID} & \textbf{Requirement Summary} &
+  \textbf{\vmI} & \textbf{\vmA} & \textbf{\vmD} & \textbf{\vmT}\\\hline\endhead
+  \reqref{modes}  & [summary] &   &   & X & \\\hline
+  \reqref{cap-1}  & [summary] &   &   &   & X\\\hline
+  \reqref{cap-2}  & [summary] &   &   &   & X\\\hline
+  \reqref{if-ext} & [summary] &   &   &   & X\\\hline
+  \reqref{saf-1}  & [summary] &   &   & X & X\\\hline
+  \reqref{saf-2}  & [summary] &   &   &   & X\\\hline
+  \reqref{sec-1}  & [summary] &   &   & X & \\\hline
+  \reqref{sec-2}  & [summary] & X &   &   & X\\\hline
+  \reqref{res-1}  & [summary] &   & X &   & X\\\hline
+\end{longtable}
+
+\section{Requirements Traceability}\label{sec:trace}
+\begin{longtable}{|p{1.1in}|p{2.0in}|p{2.0in}|}
+  \hline
+  \textbf{SRS Req} & \textbf{Parent (SSS/SSDD)} &
+  \textbf{Allocation Rationale}\\\hline\endhead
+  \reqref{cap-1} & [parent ID] & [rationale]\\\hline
+  \reqref{saf-1} & [parent ID] & [rationale]\\\hline
+\end{longtable}
+
+\section{Notes}
+\subsection{Definitions}
+\subsection{Acronyms}
+\begin{acronymtable}\input{dodacronyms}\end{acronymtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Outline verified against DI-IPSC-81433 as tailored in the
+    CDRL; inapplicable paragraphs marked, not deleted.
+  \item[$\square$] Each requirement is singular, testable, and carries values
+    with units.
+  \item[$\square$] Every requirement appears in the VCRM with at least one
+    method.
+  \item[$\square$] Two-way traceability to system-level requirements is
+    complete.
+  \item[$\square$] Safety and security requirements coordinated with the
+    safety and cybersecurity leads.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81433, \emph{Software Requirements Specification (SRS)}.
+  \item MIL-STD-498 (heritage), \emph{Software Development and
+    Documentation}.
+  \item [Parent SSS/SSDD; applicable IRS documents].
+\end{referencelist}
+\end{document}

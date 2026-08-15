@@ -1,0 +1,126 @@
+%% TEMPLATE: Statement of Objectives (SOO)
+%% SOURCE: MIL-HDBK-245E (SOO as SOW alternative); FAR 37.602(c) conventions for objectives-based work statements. Verified 2026-08-14.
+%% DID: n/a (solicitation document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Statement of Objectives}
+\DocShortName{[ACR]-SOO}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{A}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SOO}{Statement of Objectives}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  A SOO is deliberately short --- typically two to ten pages. It states the
+  Government's top-level objectives and lets offerors propose the statement of
+  work (or performance work statement) that best achieves them; the winning
+  offeror's SOW/PWS is then placed on contract and the SOO is removed. Do not
+  include ``shall'' task statements, data requirements, or how-to direction
+  here. Your contracting officer owns the final format and where the SOO sits
+  in the solicitation.
+\end{guidance}
+
+\section{Purpose}
+\begin{guidance}
+  One or two paragraphs: what is being acquired and how the SOO will be used
+  (offerors respond with a proposed SOW/PWS, IMP/IMS, and CDRL candidates as
+  directed in Section L).
+\end{guidance}
+[This Statement of Objectives communicates the Government's objectives for
+the [effort name] acquisition. Offerors shall use it to develop their proposed
+[SOW/PWS] in accordance with Section L.]
+
+\section{Background}
+[Brief program background: capability need, current state, and relationship to
+other efforts. Reference --- do not restate --- the capability requirement
+documents.]
+
+\section{Scope}
+[One paragraph bounding the effort: system or services covered, life-cycle
+phases included, and anticipated period of performance.]
+
+\section{Program Objectives}
+\begin{guidance}
+  The heart of the SOO: a short list of outcome-oriented objectives. Each
+  should be traceable to requirement documents and to the Section~M evaluation
+  factors. State \emph{what} success is, never \emph{how} to achieve it.
+\end{guidance}
+\begin{enumerate}[leftmargin=*]
+  \item [Objective 1 --- e.g., deliver an initial operational capability that
+    meets the threshold requirements of the capability development document
+    by the required date.]
+  \item [Objective 2 --- e.g., maximize system availability and minimize
+    operating and support cost across the planned service life.]
+  \item [Objective 3 --- e.g., provide an open, modular architecture enabling
+    competitive technology insertion.]
+  \item [Objective 4 --- e.g., mature and transition manufacturing processes
+    to support the planned production ramp.]
+\end{enumerate}
+
+\section{Desired Outcomes}
+[For each objective, the observable end state the Government expects at the
+end of the period of performance --- the results against which proposed
+SOW/PWS content will be judged.]
+
+\section{Constraints}
+\begin{guidance}
+  List only true constraints: statutes, directive-level policy, mandatory
+  standards and interfaces, security and cybersecurity requirements,
+  Government-furnished property, and funding or schedule boundaries. Every
+  constraint invites cost --- challenge each one before it stays in.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item [Constraint 1 --- e.g., compliance with (specific mandatory standard
+    or interface).]
+  \item [Constraint 2 --- e.g., operation within (security/classification
+    boundary).]
+  \item [Constraint 3 --- e.g., use of (specified GFP/GFI).]
+\end{itemize}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] SOO contains objectives and constraints only --- no
+    ``shall'' statements, tasks, or data requirements.
+  \item[$\square$] Each objective traces to a requirement document and to a
+    Section~M evaluation factor.
+  \item[$\square$] Section~L instructs offerors what to build from the SOO
+    (SOW/PWS, IMP/IMS, CDRL candidates).
+  \item[$\square$] Constraints reviewed and each one justified.
+  \item[$\square$] Length is consistent with intent (short); detail moved to
+    attachments or the requirement documents.
+  \item[$\square$] Contracting officer has approved format and placement in
+    the solicitation.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-HDBK-245E, \emph{Preparation of Statement of Work (SOW)}.
+  \item FAR Subpart 37.6, \emph{Performance-Based Acquisition}.
+  \item DAU, \emph{Statement of Objectives community references}.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,59 @@
+%% TEMPLATE: Desk card — Chief Engineer / Lead Systems Engineer
+%% SOURCE: docs/roles/raci.csv (generated data); PLAN-role-guidance.md. Verified 2026-08-14.
+%% DID: n/a
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\author[Role desk card]{DoW Acquisition Template Library}
+\date[2026-08-14]{2026-08-14}
+
+\begin{document}
+
+\begin{frame}{Chief Engineer / Lead Systems Engineer --- document quick reference}
+  \quadchart
+    {You own}{%
+      \begin{itemize}\tiny
+        \item SEP: \texttt{templates/core/sep}
+        \item TRA Report: \texttt{templates/core/tra-report}
+        \item ISP: \texttt{templates/core/isp}
+        \item SSRA: \texttt{templates/core/ssra}
+        \item Digital Eng.\ / M\&S Plan: \texttt{templates/core/de-ms-plan}
+        \item System Spec (SSS): \texttt{templates/engineering/specs/sss}
+        \item VCRM: \texttt{templates/engineering/verification/vcrm}
+        \item +11 more, see raci.md
+      \end{itemize}}
+    {Next due when}{%
+      \begin{itemize}\tiny
+        \item Milestone A: Digital Engineering / M\&S Plan
+        \item Every milestone: SEP update
+        \item Milestone B: ISP, SSRA, TRA Report
+        \item SFR: SSS (functional baseline); VCRM living from SFR on
+        \item PDR/CDR: ICDs, item specs, review packages
+      \end{itemize}}
+    {You contribute to}{%
+      \begin{itemize}\tiny
+        \item Acquisition Strategy (PM)
+        \item Acquisition Program Baseline (PM)
+        \item TEMP (TE)
+        \item LCSP (PSM)
+        \item PPP (PPL)
+      \end{itemize}}
+    {Top quality checks}{%
+      \begin{itemize}\tiny
+        \item Every SSS requirement verifiable and mapped in the VCRM
+        \item SEP events match the IMS and contract milestones
+        \item TRA TRL claims cite test or demonstration evidence
+        \item Interfaces under configuration control before PDR
+        \item Review entry/exit criteria objective and pre-briefed
+      \end{itemize}}
+\end{frame}
+
+\begin{frame}{Pointers}
+  \begin{itemize}\scriptsize
+    \item Role guide: \texttt{docs/roles/ce.md}
+    \item Master RACI matrix: \texttt{docs/roles/raci.md}
+    \item Build any template: \texttt{make one T=templates/briefings/desk-cards/ce}
+    \item Guidance boxes in document templates disappear with the \texttt{[final]} class option.
+  \end{itemize}
+\end{frame}
+\end{document}

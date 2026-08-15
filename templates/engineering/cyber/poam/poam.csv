@@ -1,0 +1,6 @@
+item,weakness,severity,mitigation,resources,milestone,status
+POAM-001,Audit logs not forwarded to enclave SIEM (AU-6),CAT II,Deploy log-forwarder agent to all servers and validate SIEM ingest,0.2 FTE sysadmin; existing SIEM license,2026-10-15,Ongoing
+POAM-002,Missing STIG hardening on database servers (CM-6),CAT I,Apply DISA database STIG; verify with SCAP benchmark scan,0.5 FTE DBA; ACAS scan support,2026-09-30,Ongoing
+POAM-003,Stale privileged accounts beyond 35 days (AC-2),CAT II,Enable automated account-disable policy in directory services,Directory services team; no additional cost,2026-09-15,Completed
+POAM-004,Unsupported OS on two lab workstations (SI-2),CAT I,Migrate lab workstations to supported OS baseline image,USD 8K hardware refresh; 0.1 FTE,2026-11-30,Ongoing
+POAM-005,Contingency plan test overdue (CP-4),CAT III,Schedule and execute tabletop contingency exercise; record results in eMASS,ISSM and system owner time,2026-12-15,Not Started

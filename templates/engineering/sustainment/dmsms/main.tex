@@ -1,0 +1,136 @@
+%% TEMPLATE: DMSMS Management Plan
+%% SOURCE: SD-22, DMSMS: A Guidebook of Best Practices for Implementing a Robust DMSMS Management Program (DSPO; verify current edition); DoWI 4245.15. Verified 2026-08-14.
+%% DID: cite the CDRL-invoked DID for the DMSMS management/plan deliverable; SD-22 provides the plan outline.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Diminishing Manufacturing Sources and Material Shortages Management Plan}
+\DocShortName{[ACR]-DMSMS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Phase]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[DMSMS Management Team Lead]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[DMT Lead]}{DMSMS Management Team Lead}{[Org]}
+\AddSignature{[Product Support Manager]}{Product Support Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{DMT}{DMSMS Management Team}
+  \acro{GIDEP}{Government-Industry Data Exchange Program}
+  \acro{BOM}{Bill of Materials}
+  \acro{LON}{Life-of-Need (buy)}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, scope (hardware items, software/COTS, materials), and the SD-22
+  proactive-management objective: resolve obsolescence before it drives cost
+  or readiness impact. State how this plan implements DoWI 4245.15 and links
+  to the LCSP. Reviewers look for a funded, proactive program --- not
+  case-by-case reaction.
+\end{guidance}
+
+\section{DMSMS Management Team and Governance}
+\begin{guidance}
+  DMT membership (program office, engineering, supply, contractor, DLA),
+  chair, meeting cadence, decision authority for resolution selection, and
+  escalation thresholds (cost, readiness impact).
+\end{guidance}
+
+\section{Monitoring and Surveillance Approach}
+\begin{guidance}
+  Describe the proactive monitoring pipeline: BOM baseline and indenture depth
+  monitored, predictive/obsolescence tools ([tool name]), GIDEP alert
+  processing, supplier notifications, health assessments of critical items,
+  and the refresh cadence. State BOM coverage as a metric (percentage of parts
+  under surveillance).
+\end{guidance}
+
+\section{Case Management Workflow}
+\begin{guidance}
+  Define the standard case lifecycle per SD-22: identify $\rightarrow$ assess
+  impact (where used, stock posture, demand) $\rightarrow$ analyze resolution
+  options $\rightarrow$ select/fund resolution $\rightarrow$ implement
+  $\rightarrow$ close and record cost avoidance. Give target cycle times per
+  step and the tracking system of record.
+\end{guidance}
+\begin{enumerate}[leftmargin=*]
+  \item \textbf{Identify:} [alert source logged as case within [n] days]
+  \item \textbf{Assess:} [where-used, stock, demand, need date]
+  \item \textbf{Analyze:} [candidate resolutions and rough-order costs]
+  \item \textbf{Resolve:} [DMT selects; funding source identified]
+  \item \textbf{Implement/Close:} [ECP/buy executed; cost avoidance recorded]
+\end{enumerate}
+
+\section{Resolution Options}
+\begin{guidance}
+  List the SD-22 resolution hierarchy the program will consider, lowest-cost
+  first where feasible: approved item (existing stock), life-of-need buy,
+  repair/refurbishment, substitute, alternate source, emulation/re-engineered
+  part, and redesign (minor/major). State the approval level required for each.
+\end{guidance}
+
+\section{Case Tracking}
+\begin{longtable}{|p{0.6in}|p{1in}|p{0.9in}|p{0.8in}|p{0.9in}|p{0.7in}|p{0.9in}|}
+  \hline \textbf{Case} & \textbf{Item / Part No.} & \textbf{Trigger} &
+  \textbf{Status} & \textbf{Resolution} & \textbf{Need Date} &
+  \textbf{Cost Avoidance}\\\hline\endhead
+  [DM-001] & [item, P/N] & [EOL notice / GIDEP] & [assess / resolve / closed]
+  & [LON buy / substitute] & [date] & [\$]\\\hline
+\end{longtable}
+\begin{guidance}
+  Keep one row per open or recently closed case; archive closed cases in the
+  tracking system. Status should map to the workflow steps above.
+\end{guidance}
+
+\section{Metrics and Cost Avoidance}
+\begin{guidance}
+  Report the program's DMSMS metrics: cases opened/closed, average resolution
+  time, BOM surveillance coverage, and cost avoidance computed with the SD-22
+  standard cost-avoidance factors (cite the edition used). Cost avoidance
+  justifies the proactive program budget --- show the ratio of avoidance to
+  program cost.
+\end{guidance}
+
+\section{Resourcing and Contract Integration}
+\begin{guidance}
+  Funding lines for DMT operations, monitoring tools, and resolutions;
+  DMSMS requirements flowed to contractors (BOM delivery, notification
+  clauses, GIDEP participation); and technology roadmap/refresh alignment.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] BOM surveillance coverage stated with tool and refresh cadence.
+  \item[$\square$] Case workflow has target cycle times and a named system of record.
+  \item[$\square$] Resolution options include approval levels and funding sources.
+  \item[$\square$] Cost avoidance method cites the SD-22 factors edition used.
+  \item[$\square$] Contract clauses require BOM delivery and obsolescence notification.
+  \item[$\square$] Plan coordinated with the LCSP and technology refresh roadmap.
+\end{itemize}
+
+\begin{referencelist}
+  \item Defense Standardization Program Office, SD-22, \emph{Diminishing
+    Manufacturing Sources and Material Shortages: A Guidebook of Best
+    Practices} (current edition).
+  \item DoWI 4245.15, \emph{Diminishing Manufacturing Sources and Material
+    Shortages Management}.
+  \item GIDEP Operations Manual (S0300-BT-PRO-010).
+\end{referencelist}
+\end{document}

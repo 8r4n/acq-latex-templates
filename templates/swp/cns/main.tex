@@ -1,0 +1,112 @@
+%% TEMPLATE: Capability Needs Statement (CNS) — Software Acquisition Pathway
+%% SOURCE: DoWI 5000.87, Operation of the Software Acquisition Pathway, 2 Oct 2020. Verified 2026-08-14.
+%% DID: n/a (pathway artifact; no DID)
+\documentclass[swp]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Capability Needs Statement}
+\DocShortName{[ACR]-CNS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Sponsor Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Operational Sponsor]}{Operational Sponsor}{[Sponsor Organization]}
+\AddSignature{[Decision Authority]}{Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CNS}{Capability Needs Statement}
+  \acro{MVCR}{Minimum Viable Capability Release}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  DoWI 5000.87 requires a sponsor-approved CNS before entering the execution
+  phase. Keep it short, outcome-focused, and free of implementation detail:
+  it states the mission problem and desired outcomes, not a system design.
+  The CNS is a living document --- update it as user needs evolve.
+\end{guidance}
+
+\section{Mission Deficiency}
+\begin{guidance}
+  Describe the operational mission, the current gap or deficiency, and its
+  impact (mission risk, cost, workarounds in use today). Identify the user
+  community affected and any threat or timeline drivers. Reviewers look for a
+  problem statement traceable to mission outcomes, not a solution statement.
+\end{guidance}
+[Describe the mission, the deficiency, affected users, and operational impact.]
+
+\section{Desired Capabilities and Features}
+\begin{guidance}
+  List desired capabilities in priority order, stated as outcomes users need.
+  High-level features may be grouped under each capability; leave detailed
+  requirements to the product backlog. Priorities inform MVCR scoping and
+  roadmap sequencing.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.7in}|p{2.4in}|p{1.0in}|}
+  \hline
+  \textbf{Pri} & \textbf{Capability} & \textbf{Desired Outcome / Features} &
+  \textbf{Users}\\\hline\endhead
+  [1] & [capability] & [outcome; candidate features] & [user group]\\\hline
+  [2] & [capability] & [outcome; candidate features] & [user group]\\\hline
+\end{longtable}
+
+\section{Operational Constraints and Dependencies}
+\begin{guidance}
+  Capture constraints the solution must respect: interoperability with named
+  systems, data standards, cybersecurity and classification environments,
+  hosting or connectivity limits (e.g., disconnected operations), legacy
+  system transition, and statutory or policy constraints.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[Interoperability: systems/interfaces the software must work with]
+  \item {}[Cybersecurity/classification environment constraints]
+  \item {}[Infrastructure, hosting, or connectivity constraints]
+  \item {}[Legacy transition or data dependencies]
+\end{itemize}
+
+\section{Measures}
+\begin{guidance}
+  Define outcome-based measures of effectiveness and performance the sponsor
+  will use to judge value delivered. These seed the Value Assessment and the
+  program's metrics baseline --- each measure needs a way to collect it.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.5in}|p{1.2in}|p{1.1in}|}
+  \hline
+  \textbf{Measure} & \textbf{Target / Threshold} & \textbf{Data Source} &
+  \textbf{Cadence}\\\hline\endhead
+  [measure] & [target] & [source] & [cadence]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Deficiency stated as a mission problem, not a solution.
+  \item[$\square$] Capabilities prioritized and outcome-oriented; no design detail.
+  \item[$\square$] Constraints reviewed with the interoperability and cyber leads.
+  \item[$\square$] Every measure has a target, data source, and collection cadence.
+  \item[$\square$] Operational sponsor signature obtained; update cadence agreed.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway},
+    2 October 2020.
+  \item USD(A\&S), \emph{Software Acquisition Pathway Guidance} (AAF website).
+\end{referencelist}
+\end{document}

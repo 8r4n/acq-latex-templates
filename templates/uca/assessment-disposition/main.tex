@@ -1,0 +1,106 @@
+%% TEMPLATE: Assessment & Disposition Document (Urgent Capability Acquisition)
+%% SOURCE: DoWI 5000.81, Urgent Capability Acquisition, 2019 (operations/support phase assessment and disposition). Verified 2026-08-14.
+%% DID: n/a (pathway document)
+\documentclass[uca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Urgent Need / Effort Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Assessment and Disposition}
+\DocShortName{[ACR]-A\&D}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{[Disposition Decision]}
+\PM{[Program Manager]}
+\PEO{[PEO / Sponsoring Office]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Decision Authority]}{Disposition Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+\end{acronymtable}
+\startmainmatter
+
+\section{Purpose and Background}
+\begin{guidance}
+  DoWI 5000.81 requires an assessment of the fielded capability and a
+  disposition decision once the urgent effort's utility is understood.
+  Summarize the fielded capability, the validated need it answered, quantities
+  fielded, and how long it has been in operational use.
+\end{guidance}
+[Fielded capability, need reference, quantities, time in service.]
+
+\section{Operational Assessment Results}
+\begin{guidance}
+  Summarize operational performance against the validated need: effectiveness
+  in theater, suitability (reliability, maintainability, training burden,
+  logistics footprint), safety record, and user/combatant-command feedback.
+  Cite the assessment reports and data sources; note limitations of the data.
+\end{guidance}
+\subsection{Effectiveness}
+[Results against the capability required by the validated need.]
+\subsection{Suitability and Support Experience}
+[Reliability/availability data, sustainment burden, training experience.]
+\subsection{User and Sponsor Feedback}
+[Combatant command / user assessments, remaining shortfalls.]
+
+\section{Disposition Analysis}
+\begin{guidance}
+  Analyze the disposition options the decision authority must choose among.
+  For each: what it entails, cost and funding source, sustainment
+  implications, and residual risk. The enduring-capability question ---
+  is there a lasting requirement beyond the current contingency? --- drives
+  the choice; state the requirement sponsor's position.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{2.4in}|p{1.9in}|}
+  \hline
+  \textbf{Disposition Option} & \textbf{Rationale / Analysis} &
+  \textbf{Implications}\\\hline\endhead
+  Transition to program of record ([destination pathway]) & [enduring
+  requirement evidence; sponsor position] & [documentation, funding line,
+  decision authority actions]\\ \hline
+  Sustain for current contingency & [continuing operational need; duration]
+  & [sustainment owner, funding, review date]\\ \hline
+  Terminate and demilitarize/divest & [need lapsed or capability superseded]
+  & [disposal, contract closeout, lessons capture]\\ \hline
+\end{longtable}
+
+\section{Recommendation and Decisions Required}
+\begin{guidance}
+  State the recommended disposition, the rationale in one paragraph, and the
+  specific decisions and taskings requested (funding realignment, requirement
+  document initiation, transition planning start, disposal direction).
+\end{guidance}
+[Recommendation, rationale, decisions requested, taskings with owners and dates.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Assessment results cite dated reports and identify data limitations.
+  \item[$\square$] Requirement sponsor's position on an enduring need is documented.
+  \item[$\square$] Each disposition option includes cost, funding source, and owner.
+  \item[$\square$] Recommended option names the destination pathway (if transitioning).
+  \item[$\square$] Decisions requested are explicit enough to be lifted into the ADM.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.81, \emph{Urgent Capability Acquisition}, 2019.
+  \item DoWD 5000.71, \emph{Rapid Fulfillment of Combatant Commander Urgent
+    Operational Needs and Other Quick Action Requirements}.
+  \item \relax[Operational assessment report(s), organization, date.]
+\end{referencelist}
+\end{document}

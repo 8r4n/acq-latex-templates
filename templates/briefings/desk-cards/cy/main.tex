@@ -1,0 +1,58 @@
+%% TEMPLATE: Desk card — Cybersecurity Lead (ISSM/ISSE)
+%% SOURCE: docs/roles/raci.csv (generated data); PLAN-role-guidance.md. Verified 2026-08-14.
+%% DID: n/a
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\author[Role desk card]{DoW Acquisition Template Library}
+\date[2026-08-14]{2026-08-14}
+
+\begin{document}
+
+\begin{frame}{Cybersecurity Lead (ISSM/ISSE) --- document quick reference}
+  \quadchart
+    {You own}{%
+      \begin{itemize}\tiny
+        \item SSP: \texttt{templates/engineering/cyber/ssp}
+        \item SAP: \texttt{templates/engineering/cyber/sap}
+        \item SAR: \texttt{templates/engineering/cyber/sar}
+        \item POA\&M: \texttt{templates/engineering/cyber/poam}
+        \item ConMon Plan: \texttt{templates/engineering/cyber/conmon}
+        \item TEMP Cyber Annex: \texttt{templates/engineering/cyber/temp-cyber-annex}
+        \item +4 more, see raci.md
+      \end{itemize}}
+    {Next due when}{%
+      \begin{itemize}\tiny
+        \item Milestone B / pre-ATO: System Security Plan
+        \item Pre-assessment: SAP; assessment complete: SAR
+        \item Continuous after assessment: POA\&M
+        \item Post-ATO: ConMon reporting
+        \item With TEMP: cyber annex; adversarial DT\&E: ACD
+      \end{itemize}}
+    {You contribute to}{%
+      \begin{itemize}\tiny
+        \item TEMP (TE)
+        \item PPP (PPL)
+        \item ISP (CE)
+        \item Test Plan (TE)
+        \item SRS (SW)
+      \end{itemize}}
+    {Top quality checks}{%
+      \begin{itemize}\tiny
+        \item SSP controls match the authorized baseline and overlays
+        \item Every open SAR finding has a resourced POA\&M entry
+        \item SAP scope traces to the authorization boundary
+        \item ConMon metrics reach the AO on the agreed cadence
+        \item Cyber test events synchronized with the TEMP schedule
+      \end{itemize}}
+\end{frame}
+
+\begin{frame}{Pointers}
+  \begin{itemize}\scriptsize
+    \item Role guide: \texttt{docs/roles/cy.md}
+    \item Master RACI matrix: \texttt{docs/roles/raci.md}
+    \item Build any template: \texttt{make one T=templates/briefings/desk-cards/cy}
+    \item Guidance boxes in document templates disappear with the \texttt{[final]} class option.
+  \end{itemize}
+\end{frame}
+\end{document}

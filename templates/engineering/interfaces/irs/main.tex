@@ -1,0 +1,146 @@
+%% TEMPLATE: Interface Requirements Specification (IRS)
+%% SOURCE: DI-IPSC-81434 (Interface Requirements Specification); MIL-STD-498
+%%         heritage outline. Verified 2026-08-14.
+%% DID: DI-IPSC-81434
+\documentclass[mca]{dodacqspec}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Interface Requirements Specification: [System/CSCI Name]}
+\DocShortName{[ACR]-IRS}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+\ReqPrefix{IRS}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The IRS specifies the \emph{requirements} imposed on one or more interfaces
+  (the ICD/IDD records the design that satisfies them). Outline follows
+  DI-IPSC-81434 --- verify against the DID as tailored in the CDRL.
+  Requirements use \texttt{\textbackslash req} (auto-numbered IRS-0010,
+  0020,~\dots); every requirement maps to a qualification method in
+  Section~\ref{sec:qual}.
+\end{guidance}
+
+\section{Scope}
+\subsection{Identification}
+This specification applies to the interfaces of [system/subsystem/CSCI],
+identified as [project-unique identifier].
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Requirements}
+\subsection{Interface Identification and Diagrams}
+\begin{guidance}
+  Assign a project-unique identifier to each interface, and provide one or
+  more interface diagrams. One subsection per interface follows; replicate
+  the pattern of \S\ref{sec:if1} for each additional interface.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{1.6in}|p{1.2in}|p{1.2in}|p{0.9in}|}
+  \hline
+  \textbf{IF ID} & \textbf{Interface Name} & \textbf{This System} &
+  \textbf{Interfacing Entity} & \textbf{Section}\\\hline\endhead
+  [IF-01] & [name] & [element] & [external system] & [\S\ref{sec:if1}]\\\hline
+  [IF-02] & [name] & [element] & [external system] & [3.x]\\\hline
+\end{longtable}
+
+\subsection{Interface [IF-01]: [Name]}\label{sec:if1}
+\begin{guidance}
+  For each interface, cover as applicable: priority; type of interface;
+  required characteristics of individual data elements, data element
+  assemblies (messages, files), and communication methods (protocols,
+  timing, throughput, safety/security); and characteristics of protocols.
+  State each as a ``shall'' with \texttt{\textbackslash req}.
+\end{guidance}
+\subsubsection{Interface Description and Priority}
+\subsubsection{Data Element Requirements}
+\req[if1-elem]{[System] shall exchange the data elements of
+[table/appendix reference] across [IF-01], each within the stated range,
+units, and resolution.}
+\req[if1-valid]{[System] shall reject and log any [IF-01] data element
+received outside its specified range.}
+\subsubsection{Message and Data Assembly Requirements}
+\req[if1-msg]{[System] shall transmit [message name] on [IF-01] at
+[rate] with the content and format of [reference].}
+\subsubsection{Communication Method Requirements}
+\req[if1-proto]{[System] shall implement [protocol/standard, e.g.,
+MIL-STD-1553B RT / IEEE 802.3] on [IF-01].}
+\req[if1-latency]{[System] shall deliver [message name] across [IF-01]
+within [value] ms of [triggering event].}
+\subsubsection{Safety and Security Requirements}
+\req[if1-sec]{[System] shall authenticate all commands received on [IF-01]
+in accordance with [security standard/reference].}
+
+\subsection{Interface [IF-02]: [Name]}
+\begin{guidance}
+  Replicate the \S\ref{sec:if1} pattern for each additional interface.
+\end{guidance}
+\req[if2-elem]{[System] shall provide [data/service] to [external system]
+across [IF-02] in accordance with [reference].}
+
+\subsection{Precedence and Criticality of Requirements}
+
+\section{Qualification Provisions}\label{sec:qual}
+\begin{guidance}
+  Methods: I = Inspection, A = Analysis, D = Demonstration, T = Test. The
+  VCRM below is the authoritative requirement-to-method map; verify coverage
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Verification Cross-Reference Matrix}
+\begin{longtable}{|p{1.0in}|p{2.8in}|c|c|c|c|}
+  \hline
+  \textbf{Req ID} & \textbf{Requirement Summary} &
+  \textbf{\vmI} & \textbf{\vmA} & \textbf{\vmD} & \textbf{\vmT}\\\hline\endhead
+  \reqref{if1-elem}    & [summary] &   &   &   & X\\\hline
+  \reqref{if1-valid}   & [summary] &   &   &   & X\\\hline
+  \reqref{if1-msg}     & [summary] &   &   &   & X\\\hline
+  \reqref{if1-proto}   & [summary] & X &   &   & X\\\hline
+  \reqref{if1-latency} & [summary] &   & X &   & X\\\hline
+  \reqref{if1-sec}     & [summary] &   &   & X & \\\hline
+  \reqref{if2-elem}    & [summary] &   &   &   & X\\\hline
+\end{longtable}
+
+\section{Requirements Traceability}
+\begin{longtable}{|p{1.0in}|p{1.8in}|p{1.8in}|}
+  \hline
+  \textbf{IRS Req} & \textbf{Parent (SSS/SRS)} &
+  \textbf{Design Reference (ICD/IDD)}\\\hline\endhead
+  \reqref{if1-elem} & [parent ID] & [ICD para.]\\\hline
+  \reqref{if1-msg}  & [parent ID] & [ICD para.]\\\hline
+\end{longtable}
+
+\section{Notes}
+\subsection{Definitions}
+\subsection{Acronyms}
+\begin{acronymtable}\input{dodacronyms}\end{acronymtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Outline verified against DI-IPSC-81434 as tailored in the
+    CDRL.
+  \item[$\square$] Every interface in the identification table has its own
+    requirements subsection.
+  \item[$\square$] Every IRS requirement appears in the VCRM with at least
+    one method, and in the traceability table with a parent.
+  \item[$\square$] Data element characteristics (range, units, resolution,
+    rate) are specified or explicitly deferred to the ICD with a TBD date.
+  \item[$\square$] Section~2 lists only documents actually cited.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81434, \emph{Interface Requirements Specification (IRS)}.
+  \item MIL-STD-498 (heritage), \emph{Software Development and
+    Documentation}.
+  \item [Governing SSS/SRS and ICDs for the interfaces herein].
+\end{referencelist}
+\end{document}

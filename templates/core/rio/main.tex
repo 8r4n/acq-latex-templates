@@ -1,0 +1,161 @@
+%% TEMPLATE: Risk, Issue, and Opportunity (RIO) Management Plan
+%% SOURCE: DoW Risk, Issue, and Opportunity Management Guide for Defense Acquisition Programs (current version). Verified 2026-08-14.
+%% DID: n/a (program management plan; some contracts levy a risk plan DID)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Risk, Issue, and Opportunity Management Plan}
+\DocShortName{[ACR]-RIO}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Risk Manager]}{Risk Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{RMB}{Risk Management Board}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the DoW RIO Management Guide. Verify terminology,
+  the matrix banding, and reporting expectations against the current guide
+  version and any Component risk policy before submission.
+\end{guidance}
+
+\section{Introduction and Purpose}
+\begin{guidance}
+  State the plan's purpose and scope (which contracts, increments, and
+  organizations it covers) and define risk, issue, and opportunity as used
+  by the program. Reviewers look for one integrated process covering
+  government and contractor, not parallel stovepipes.
+\end{guidance}
+
+\section{Roles, Responsibilities, and Governance}
+\begin{guidance}
+  Define the governance chain: risk/issue/opportunity owners, the risk
+  manager, working group, and the Risk Management Board (membership,
+  quorum, decision authority, meeting battle rhythm). State escalation
+  thresholds to PEO/Component level.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{4.0in}|}
+  \hline
+  \textbf{Role} & \textbf{Responsibilities}\\\hline\endhead
+  [Program Manager] & [accepts risk, chairs RMB, allocates mitigation resources]\\\hline
+  [Risk Manager] & [maintains register, facilitates boards, trains owners]\\\hline
+  [Risk/Issue Owner] & [executes mitigation plan, reports status]\\\hline
+  [IPT Leads] & [identify and analyze within their scope]\\\hline
+\end{longtable}
+
+\section{Risk Management Process}
+\subsection{Risk Planning}
+\subsection{Risk Identification}
+\begin{guidance}
+  Describe identification methods (WBS reviews, technical reviews, IMS
+  health checks, external interfaces) and the standard risk statement
+  format (``If [condition], then [consequence]'').
+\end{guidance}
+\subsection{Risk Analysis}
+\begin{guidance}
+  Define the likelihood and consequence scales (cost, schedule,
+  performance) and the reporting matrix below. Do not invent
+  program-unique scales without RMB approval; verify banding against the
+  current DoW RIO Guide.
+\end{guidance}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+  \hline
+  \textbf{Likelihood} & \multicolumn{5}{c|}{\textbf{Consequence}}\\\hline
+   & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5}\\\hline
+  \textbf{5} & \riskM{} & \riskH{} & \riskS{} & \riskS{} & \riskS{}\\\hline
+  \textbf{4} & \riskL{} & \riskM{} & \riskH{} & \riskS{} & \riskS{}\\\hline
+  \textbf{3} & \riskL{} & \riskM{} & \riskM{} & \riskH{} & \riskS{}\\\hline
+  \textbf{2} & \riskL{} & \riskL{} & \riskM{} & \riskM{} & \riskH{}\\\hline
+  \textbf{1} & \riskL{} & \riskL{} & \riskL{} & \riskM{} & \riskM{}\\\hline
+\end{tabular}
+\end{center}
+\begin{guidance}
+  Cell colors: green = low, yellow = moderate, orange = high, red = severe
+  (rendered with the class macros \texttt{\textbackslash riskL},
+  \texttt{\textbackslash riskM}, \texttt{\textbackslash riskH},
+  \texttt{\textbackslash riskS}).
+  Adjust the banding to match the current DoW RIO Guide matrix before use.
+\end{guidance}
+
+\subsection{Risk Mitigation}
+\begin{guidance}
+  Describe the mitigation options (accept, avoid, transfer, control), how
+  mitigation plans are resourced and placed in the IMS, and how burn-down
+  is tracked against planned risk reduction steps.
+\end{guidance}
+\subsection{Risk Monitoring}
+
+\section{Issue Management}
+\begin{guidance}
+  Define when a risk is realized and becomes an issue, the corrective
+  action planning process, and issue reporting to leadership. Issues are
+  managed for consequence only (likelihood has occurred).
+\end{guidance}
+
+\section{Opportunity Management}
+\begin{guidance}
+  Describe how opportunities (potential cost/schedule/performance
+  benefits) are captured, analyzed for benefit and cost to pursue, and
+  decided (pursue, defer, reject) by the RMB.
+\end{guidance}
+
+\section{RIO Register and Tools}
+\begin{guidance}
+  Identify the tool of record, access control, and data standards. The
+  register below is the minimum record content; the live register is
+  maintained in the tool.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.5in}|p{0.5in}|p{0.5in}|p{0.9in}|p{1.5in}|}
+  \hline
+  \textbf{ID} & \textbf{Risk Statement (If/Then)} & \textbf{L} &
+  \textbf{C} & \textbf{Owner} & \textbf{Mitigation / Next Step}\\\hline\endhead
+  [R-001] & [If \ldots, then \ldots] & [4] & [4] & [name] & [mitigation step, due date]\\\hline
+  [R-002] & [If \ldots, then \ldots] & [2] & [5] & [name] & [transfer via contract type]\\\hline
+  [I-001] & [issue statement] & [--] & [3] & [name] & [corrective action]\\\hline
+  [O-001] & [opportunity statement] & [3] & [2] & [name] & [pursue --- BCA due]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Terminology and matrix banding verified against the current DoW RIO Guide.
+  \item[$\square$] Likelihood/consequence criteria defined for cost, schedule, and performance.
+  \item[$\square$] RMB charter, membership, and battle rhythm documented.
+  \item[$\square$] Every open risk has an owner and a resourced mitigation plan in the IMS.
+  \item[$\square$] Contractor risk process integration addressed (data exchange, common scales).
+  \item[$\square$] Escalation thresholds to PEO/Component defined.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW, \emph{Risk, Issue, and Opportunity Management Guide for Defense
+    Acquisition Programs} (current version).
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+  \item DoW, \emph{Systems Engineering Guidebook}.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,146 @@
+%% TEMPLATE: Security Assessment Report (SAR)
+%% SOURCE: DoWI 8510.01 (Risk Management Framework for DoW Systems); NIST SP 800-53A Rev.\ 5; NIST SP 800-30 Rev.\ 1. Verified 2026-08-14.
+%% DID: n/a (RMF authorization package artifact)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Security Assessment Report}
+\DocShortName{[ACR]-SAR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Security Control Assessor organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% SARs are normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[SCA]}{Security Control Assessor}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SCA}{Security Control Assessor}
+  \acro{eMASS}{Enterprise Mission Assurance Support Service}
+  \acro{ATO}{Authorization to Operate}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The SAR is the Security Control Assessor's product and must present the
+  assessor's independent judgment. eMASS is the system of record for control
+  assessment results and the risk assessment; this template supports drafting
+  the narrative report and the AO read-ahead. Findings here must reconcile
+  exactly with eMASS test results and the POA\&M.
+\end{guidance}
+
+\section{Executive Summary}
+\begin{guidance}
+  One page: system assessed, assessment period, overall risk posture (with the
+  count of findings by risk level), and the assessor's authorization
+  recommendation. This is what the AO reads first.
+\end{guidance}
+
+\section{Assessment Overview}
+\subsection{System Identification}
+\begin{guidance}
+  System name, eMASS system ID, categorization, boundary reference (cite the
+  SSP), and the version/configuration assessed.
+\end{guidance}
+\subsection{Assessment Scope and Methods}
+\begin{guidance}
+  Reference the approved Security Assessment Plan; note any deviations from
+  planned scope, methods, or schedule and their impact on assessment
+  completeness.
+\end{guidance}
+\subsection{Assessment Team and Period of Performance}
+
+\section{Findings Summary}
+\begin{guidance}
+  Summarize all other-than-satisfied controls. Risk levels follow NIST SP
+  800-30 (Very Low / Low / Moderate / High / Very High) after considering
+  likelihood, impact, and any mitigations in place at assessment time. Each
+  finding must map to an eMASS test result and, if not remediated before SAR
+  delivery, to a POA\&M item.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{2.6in}|p{0.9in}|p{1.1in}|}
+  \hline
+  \textbf{Control} & \textbf{Finding} & \textbf{Risk Level} &
+  \textbf{POA\&M Ref}\\\hline\endhead
+  [AC-2] & [weakness observed and evidence] & [High] & [POA\&M \#]\\\hline
+  [CM-6] & [weakness observed and evidence] & [Moderate] & [POA\&M \#]\\\hline
+  [SI-2] & [weakness observed and evidence] & [Low] & [POA\&M \#]\\\hline
+\end{longtable}
+\subsection{Findings by Risk Level}
+\begin{longtable}{|p{1.6in}|p{1.0in}|p{3.0in}|}
+  \hline
+  \textbf{Risk Level} & \textbf{Count} & \textbf{Themes}\\\hline\endhead
+  Very High & [n] & [systemic causes]\\\hline
+  High & [n] & [systemic causes]\\\hline
+  Moderate & [n] & [themes]\\\hline
+  Low / Very Low & [n] & [themes]\\\hline
+\end{longtable}
+
+\section{Detailed Findings}
+\begin{guidance}
+  For each High or Very High finding: control(s), what was tested, what was
+  observed, threat/likelihood/impact rationale, affected components, and
+  recommended corrective action. Moderate and below may be summarized with
+  pointers to eMASS test results.
+\end{guidance}
+
+\section{Residual Risk Assessment}
+\begin{guidance}
+  Narrative assessment of aggregate residual risk to the system and to the
+  missions it supports, assuming planned mitigations on their POA\&M schedule.
+  Address risk inherited by interconnected systems and any risk accepted from
+  common control providers. State the conditions under which the residual risk
+  characterization would change (e.g., missed milestones, threat change).
+\end{guidance}
+\subsection{Aggregate Residual Risk}
+\subsection{Risk to Supported Missions and Interconnections}
+
+\section{Authorization Recommendation}
+\begin{guidance}
+  The SCA's independent recommendation to the AO: authorize (with term),
+  authorize with conditions, or deny. List recommended terms and conditions
+  (e.g., POA\&M milestones that must hold, operational constraints, reporting
+  requirements) and the recommended reauthorization or review trigger.
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{3.9in}|}
+  \hline
+  \textbf{Element} & \textbf{Recommendation}\\\hline\endhead
+  Recommendation & [ATO / ATO with conditions / IATT / deny]\\\hline
+  Recommended term & [duration or continuous-authorization criteria]\\\hline
+  Conditions & [enumerated conditions]\\\hline
+  Review triggers & [events prompting reassessment]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every finding reconciles with an eMASS test result; counts match eMASS exactly.
+  \item[$\square$] Every unremediated finding has a POA\&M reference.
+  \item[$\square$] Risk levels justified with likelihood and impact rationale (SP 800-30).
+  \item[$\square$] Deviations from the approved SAP documented with completeness impact.
+  \item[$\square$] Recommendation and conditions are the SCA's independent judgment, signed.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 8510.01, \emph{Risk Management Framework for DoW Systems}.
+  \item NIST SP 800-53A Rev.\ 5, \emph{Assessing Security and Privacy Controls}.
+  \item NIST SP 800-30 Rev.\ 1, \emph{Guide for Conducting Risk Assessments}.
+\end{referencelist}
+\end{document}

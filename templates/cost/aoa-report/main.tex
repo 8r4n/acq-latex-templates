@@ -1,0 +1,166 @@
+%% TEMPLATE: Analysis of Alternatives (AoA) Final Report
+%% SOURCE: OSD CAPE AoA Study Guidance and CAPE Analysis of Alternatives Cost Estimating Handbook; DoWI 5000.84, Analysis of Alternatives. Verified 2026-08-14.
+%% DID: n/a (report reviewed by Director, CAPE per DoWI 5000.84)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Analysis of Alternatives Final Report}
+\DocShortName{[ACR]-AoA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone A / supported decision]}
+\PM{[Program Manager or Study Sponsor]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Study Team / Lead Analytic Organization]}
+\POC{[Study Director, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Study Director]}{AoA Study Director}{[Organization]}
+\AddSignature{[Sponsor]}{Study Sponsor}{[Organization]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{LCC}{Life-Cycle Cost}
+  \acro{MOE}{Measure of Effectiveness}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The report must answer, explicitly, every study question in the approved AoA
+  Study Plan and CAPE study guidance. Where the analysis departed from the
+  approved plan, say so and why. CAPE assesses the AoA for sufficiency before
+  the milestone decision; write to that review.
+\end{guidance}
+
+\section{Executive Summary}
+\begin{guidance}
+  One to three pages: study questions, alternatives compared, headline
+  effectiveness and cost results, the cost-effectiveness picture, key
+  sensitivities, and the study team's findings. State clearly whether results
+  discriminate among alternatives.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Tasking and Study Questions}
+\subsection{Scope, Timeframe, and Threat Baseline}
+\begin{guidance}
+  Summarize the tasking (guidance memo, study plan approval), scope, and any
+  approved deviations from the study plan.
+\end{guidance}
+
+\section{Ground Rules, Constraints, and Assumptions}
+\begin{guidance}
+  Restate the final GR\&A as executed, flagging any that changed during the
+  study and the effect of the change on results.
+\end{guidance}
+
+\section{Alternatives Compared}
+\begin{longtable}{|p{0.7in}|p{1.5in}|p{2.4in}|p{1.3in}|}
+  \hline
+  \textbf{Alt} & \textbf{Name} & \textbf{Description as Analyzed} &
+  \textbf{Changes from Plan}\\\hline\endhead
+  [Alt 0] & [Baseline] & [as analyzed] & [none]\\\hline
+  [Alt 1] & [name] & [as analyzed] & [none]\\\hline
+  [Alt 2] & [name] & [as analyzed] & [refined per interim review]\\\hline
+\end{longtable}
+
+\section{Effectiveness Analysis Results}
+\begin{guidance}
+  Present results by MOE and scenario, with the models/data used and their
+  accreditation status. Show absolute results and discriminating deltas between
+  alternatives; note where results are within model uncertainty and therefore
+  do not discriminate.
+\end{guidance}
+\subsection{Results by Measure of Effectiveness}
+\begin{longtable}{|p{0.9in}|p{1.1in}|p{1.1in}|p{1.1in}|p{1.6in}|}
+  \hline
+  \textbf{MOE} & \textbf{Alt 0} & \textbf{Alt 1} & \textbf{Alt 2} &
+  \textbf{Discriminating?}\\\hline\endhead
+  [MOE-1] & [value] & [value] & [value] & [yes/no, why]\\\hline
+  [MOE-2] & [value] & [value] & [value] & [yes/no, why]\\\hline
+\end{longtable}
+\subsection{Scenario-Level Observations}
+
+\section{Life-Cycle Cost Estimates}
+\begin{guidance}
+  Per the CAPE AoA Cost Estimating Handbook: full LCC for each alternative on a
+  common estimating structure, constant base-year dollars (state the base
+  year), with methodology and data sources summarized and cost risk/uncertainty
+  ranges (e.g., confidence interval around the point estimate). Then-year
+  totals may be shown in addition, never instead.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{1.1in}|p{1.1in}|p{1.1in}|}
+  \hline
+  \textbf{Cost Category (BY[YY] \$M)} & \textbf{Alt 0} & \textbf{Alt 1} &
+  \textbf{Alt 2}\\\hline\endhead
+  [Research \& Development] & [value] & [value] & [value]\\\hline
+  [Investment / Procurement] & [value] & [value] & [value]\\\hline
+  [Operating \& Support] & [value] & [value] & [value]\\\hline
+  [Disposal] & [value] & [value] & [value]\\\hline
+  \textbf{Total LCC} & [value] & [value] & [value]\\\hline
+  [80th/20th percentile range] & [range] & [range] & [range]\\\hline
+\end{longtable}
+\subsection{Cost Methodology and Data Sources Summary}
+\subsection{Cost Risk and Uncertainty}
+
+\section{Cost-Effectiveness Comparison}
+\begin{guidance}
+  Bring cost and effectiveness together (e.g., MOE outcomes vs.\ total LCC
+  scatter, or cost per unit of effectiveness where meaningful). Identify
+  dominated alternatives. Avoid single weighted scores unless the weighting is
+  justified and its sensitivity shown.
+\end{guidance}
+
+\section{Sensitivity and Risk Analysis}
+\begin{guidance}
+  Report the excursions run (threat, quantity, schedule, key performance and
+  cost drivers) and whether the cost-effectiveness ranking is stable across
+  them. Call out any single assumption whose change flips the ranking.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{2.4in}|p{2.0in}|}
+  \hline
+  \textbf{Excursion} & \textbf{Variation Applied} & \textbf{Effect on Ranking}\\\hline\endhead
+  [Case S-1] & [parameter, range] & [stable / flips Alt 1--2]\\\hline
+\end{longtable}
+
+\section{Conclusions and Recommendation}
+\begin{guidance}
+  Answer each study question directly, then state the study team's conclusions
+  and (where directed to make one) the recommendation with its rationale and
+  the conditions under which it would change. Note residual analytic gaps for
+  the next phase.
+\end{guidance}
+\subsection{Answers to Study Questions}
+\subsection{Recommendation and Rationale}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every study question from the guidance memo is explicitly answered.
+  \item[$\square$] Deviations from the approved study plan are identified with rationale.
+  \item[$\square$] LCC tables state the base year and cover all phases for all alternatives.
+  \item[$\square$] Cost uncertainty ranges accompany every point estimate.
+  \item[$\square$] Non-discriminating results are labeled as such, not over-interpreted.
+  \item[$\square$] Sensitivity section identifies any assumption that flips the ranking.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.84, \emph{Analysis of Alternatives}.
+  \item OSD CAPE, \emph{Analysis of Alternatives Study Guidance} (program-specific memorandum).
+  \item OSD CAPE, \emph{Analysis of Alternatives Cost Estimating Handbook}.
+  \item {[Approved AoA Study Plan, version/date]}.
+\end{referencelist}
+\end{document}

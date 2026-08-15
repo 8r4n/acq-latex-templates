@@ -1,0 +1,129 @@
+%% TEMPLATE: Manufacturing Readiness Assessment (MRA) Report
+%% SOURCE: Manufacturing Readiness Level (MRL) Deskbook, OSD Manufacturing Technology Program (verify current edition at www.dodmrl.com); DoWI 5000.88. Verified 2026-08-14.
+%% DID: n/a (assessment report; format per MRL Deskbook)
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Manufacturing Readiness Assessment Report}
+\DocShortName{[ACR]-MRA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[MRA Team Lead / Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[MRA Team Lead]}{MRA Team Lead}{[Org]}
+\AddSignature{[Program Manager]}{Program Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MRL}{Manufacturing Readiness Level}
+  \acro{MRA}{Manufacturing Readiness Assessment}
+  \acro{ManTech}{Manufacturing Technology}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, decision supported (e.g., Milestone C target MRL 8; full-rate
+  production target MRL 9), scope (which end items, suppliers, and sites were
+  assessed), and assessment dates. Reviewers check that target MRLs match the
+  MRL Deskbook's phase expectations for the upcoming decision.
+\end{guidance}
+
+\section{Assessment Methodology}
+\begin{guidance}
+  Team composition and independence, criteria version (MRL Deskbook edition and
+  threads matrix used), evidence reviewed (site visits, production data, yield
+  and scrap rates, supplier audits), and how thread ratings roll up. State the
+  MRL definitions used (MRL 1--10).
+\end{guidance}
+
+\section{Manufacturing Readiness Summary}
+\begin{guidance}
+  Overall assessed MRL (lowest constraining thread governs), target MRL for the
+  decision point, and top drivers. State the assessed configuration and
+  production quantities/rates assumed.
+\end{guidance}
+
+\section{MRL Thread Assessment}
+\begin{guidance}
+  One row per Deskbook thread (and sub-thread where the finding differs).
+  Gap describes the specific shortfall against target-level criteria, not a
+  restatement of the level difference. Shade the gap cell:
+  \texttt{\textbackslash riskL} no gap, \texttt{\textbackslash riskM} gap with
+  funded plan, \texttt{\textbackslash riskH} gap without funded plan.
+\end{guidance}
+\begin{longtable}{|p{2in}|p{0.7in}|p{0.7in}|p{2.4in}|}
+  \hline \textbf{Thread} & \textbf{Current MRL} & \textbf{Target} &
+  \textbf{Gap / Finding}\\\hline\endhead
+  A. Technology and Industrial Base & [MRL] & [MRL] & \riskL{[finding]}\\\hline
+  B. Design & [MRL] & [MRL] & \riskM{[finding]}\\\hline
+  C. Cost and Funding & [MRL] & [MRL] & \riskM{[finding]}\\\hline
+  D. Materials & [MRL] & [MRL] & \riskH{[finding]}\\\hline
+  E. Process Capability and Control & [MRL] & [MRL] & \riskM{[finding]}\\\hline
+  F. Quality Management & [MRL] & [MRL] & \riskL{[finding]}\\\hline
+  G. Manufacturing Workforce & [MRL] & [MRL] & \riskL{[finding]}\\\hline
+  H. Facilities & [MRL] & [MRL] & \riskL{[finding]}\\\hline
+  I. Manufacturing Management & [MRL] & [MRL] & \riskM{[finding]}\\\hline
+\end{longtable}
+
+\section{Key Findings by Thread}
+\begin{guidance}
+  Narrative for each thread rated below target: evidence observed, root cause,
+  and production risk if unresolved (cost, rate, yield, quality escapes).
+  Include supplier/sub-tier findings --- the weakest critical supplier
+  constrains the program MRL.
+\end{guidance}
+
+\section{Manufacturing Maturation Plan}
+\begin{guidance}
+  For each gap: maturation actions, responsible organization, funding source
+  (program, ManTech, IBAS), and the event by which the target level must be
+  demonstrated. Reviewers expect every below-target thread to appear here with
+  funded, scheduled actions.
+\end{guidance}
+\begin{longtable}{|p{1in}|p{2in}|p{1in}|p{0.8in}|p{1in}|}
+  \hline \textbf{Thread / Gap} & \textbf{Maturation Action} & \textbf{Owner} &
+  \textbf{Funding} & \textbf{Complete By}\\\hline\endhead
+  [thread] & [action] & [org] & [source, \$] & [event/date]\\\hline
+\end{longtable}
+
+\section{Risk Integration and Recommendations}
+\begin{guidance}
+  Map open manufacturing risks into the program risk register (IDs), state the
+  recommendation to the decision authority (proceed / proceed with actions /
+  do not proceed), and the conditions attached.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] MRL criteria version (Deskbook edition/threads matrix) identified.
+  \item[$\square$] Target MRLs match Deskbook expectations for the decision point.
+  \item[$\square$] Every below-target thread has a funded maturation action with a date.
+  \item[$\square$] Critical suppliers and sub-tiers included in the assessment scope.
+  \item[$\square$] Manufacturing risks entered in the program risk register with IDs.
+  \item[$\square$] Overall MRL consistent with the lowest constraining thread.
+\end{itemize}
+
+\begin{referencelist}
+  \item OSD Manufacturing Technology Program, \emph{Manufacturing Readiness
+    Level (MRL) Deskbook} (current edition).
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item GAO-10-439, \emph{Best Practices: DOD Can Achieve Better Outcomes by
+    Standardizing the Way Manufacturing Risks Are Managed}.
+\end{referencelist}
+\end{document}

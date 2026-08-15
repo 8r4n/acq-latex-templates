@@ -1,0 +1,151 @@
+%% TEMPLATE: Continuous Monitoring (ConMon) Strategy
+%% SOURCE: DoWI 8510.01 (Risk Management Framework for DoW Systems); NIST SP 800-137. Verified 2026-08-14.
+%% DID: n/a (RMF authorization package artifact)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Continuous Monitoring Strategy}
+\DocShortName{[ACR]-CONMON}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / ISSM]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[ISSM]}{Information System Security Manager}{[Office]}
+\AddSignature{[AO]}{Authorizing Official}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ACAS}{Assured Compliance Assessment Solution}
+  \acro{eMASS}{Enterprise Mission Assurance Support Service}
+  \acro{SIEM}{Security Information and Event Management}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The continuous monitoring strategy is approved by the AO with the
+  authorization decision and sustains it afterward. eMASS is the system of
+  record for ongoing control-assessment results, POA\&M status, and the
+  security posture the AO reviews; this template supports drafting the
+  strategy and coordinating tooling, thresholds, and reporting cadence.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose and Scope}
+\begin{guidance}
+  State that this strategy defines how the security posture of [system] is
+  monitored after authorization: what is monitored, how often, with what
+  tools, and how results reach the AO. Scope is the authorization boundary in
+  the SSP.
+\end{guidance}
+\subsection{Roles and Responsibilities}
+\begin{longtable}{|p{1.9in}|p{3.9in}|}
+  \hline
+  \textbf{Role} & \textbf{Continuous Monitoring Responsibility}\\\hline\endhead
+  Authorizing Official & [reviews posture, adjudicates threshold breaches]\\\hline
+  ISSM / ISSO & [executes monitoring, maintains eMASS, reports]\\\hline
+  System administrators & [scanning, patching, log health]\\\hline
+  Cybersecurity Service Provider & [defensive monitoring, incident escalation]\\\hline
+\end{longtable}
+
+\section{Monitoring Frequencies by Control Family}
+\begin{guidance}
+  Assign each control family a reassessment/monitoring frequency driven by
+  volatility and risk (SP 800-137): automated where possible, procedural
+  review otherwise. Frequencies here become the AO-approved commitment ---
+  keep them achievable with the resources in Section~\ref{sec:tools}.
+\end{guidance}
+\begin{longtable}{|p{2.1in}|p{1.1in}|p{2.5in}|}
+  \hline
+  \textbf{Control Family} & \textbf{Frequency} & \textbf{Method / Evidence}\\\hline\endhead
+  AC -- Access Control & [monthly] & [account audit script, review log]\\\hline
+  AU -- Audit and Accountability & [continuous] & [SIEM ingest health, weekly review]\\\hline
+  CM -- Configuration Management & [weekly] & [SCAP/STIG scans, baseline diff]\\\hline
+  CP -- Contingency Planning & [annual] & [tabletop exercise, backup restore test]\\\hline
+  IA -- Identification and Authentication & [quarterly] & [credential audit]\\\hline
+  IR -- Incident Response & [annual + event] & [exercise, after-action reports]\\\hline
+  RA / SI -- Vulnerability Management & [weekly] & [ACAS scans, patch compliance]\\\hline
+  SC -- System and Communications Protection & [quarterly] & [boundary config review]\\\hline
+  [remaining families] & [frequency] & [method]\\\hline
+\end{longtable}
+
+\section{Monitoring Tools and Data Sources}\label{sec:tools}
+\begin{guidance}
+  Identify the tool chain and where each feeds: vulnerability scanning (ACAS),
+  endpoint security (ESS), SIEM/log aggregation, configuration compliance
+  (SCAP), and eMASS for recording results. Note coverage gaps (e.g., disconnected
+  or tactical enclaves) and their compensating procedures.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.9in}|p{2.2in}|}
+  \hline
+  \textbf{Tool / Source} & \textbf{What It Monitors} & \textbf{Output / Destination}\\\hline\endhead
+  [ACAS] & [vulnerabilities, patch state] & [scan results to eMASS/CMRS]\\\hline
+  [ESS endpoint suite] & [endpoint threats, policy] & [alerts to CSSP/SIEM]\\\hline
+  [SIEM] & [audit logs, correlation] & [alerts, weekly review report]\\\hline
+  [SCAP scanner] & [STIG compliance] & [checklist scores to eMASS]\\\hline
+\end{longtable}
+
+\section{Reporting Thresholds and Escalation}
+\begin{guidance}
+  Define the objective thresholds that trigger reporting outside the routine
+  cadence, and to whom. Thresholds should be measurable from the tools above.
+\end{guidance}
+\begin{longtable}{|p{2.5in}|p{1.4in}|p{1.8in}|}
+  \hline
+  \textbf{Condition} & \textbf{Threshold} & \textbf{Action / Notify}\\\hline\endhead
+  New CAT I / critical vulnerability & [any, within 24 h] & [notify AO staff; POA\&M entry]\\\hline
+  Patch compliance below target & [\textless 95\% in 21 days] & [ISSM escalation report]\\\hline
+  POA\&M milestone slip & [\textgreater 30 days] & [AO notification via eMASS]\\\hline
+  Security-relevant configuration change & [any unapproved] & [impact analysis, AO if major]\\\hline
+  Reportable incident & [per CJCSM 6510.01B] & [CSSP and AO per IR plan]\\\hline
+\end{longtable}
+
+\section{AO Reporting Cadence and Posture Reviews}
+\begin{guidance}
+  State the routine reporting rhythm: e.g., monthly posture summary to AO
+  staff, quarterly posture review with the AO, annual control reassessment
+  slice, and event-driven reporting per the thresholds above. Identify the
+  report format and that eMASS dashboards are the authoritative view.
+\end{guidance}
+
+\section{Change and Configuration Impact}
+\begin{guidance}
+  How proposed changes are screened for security impact, when a change forces
+  reassessment of specific controls, and what constitutes a major change
+  requiring AO involvement before implementation.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every control family in the baseline has an assigned monitoring frequency.
+  \item[$\square$] Frequencies are resourced and achievable; gaps have compensating procedures.
+  \item[$\square$] Thresholds are measurable from the named tools.
+  \item[$\square$] Reporting cadence agreed with the AO staff; eMASS identified as system of record.
+  \item[$\square$] Strategy consistent with the CSSP support agreement and IR plan.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 8510.01, \emph{Risk Management Framework for DoW Systems}.
+  \item NIST SP 800-137, \emph{Information Security Continuous Monitoring for
+    Federal Information Systems and Organizations}.
+  \item CJCSM 6510.01B, \emph{Cyber Incident Handling Program}.
+\end{referencelist}
+\end{document}

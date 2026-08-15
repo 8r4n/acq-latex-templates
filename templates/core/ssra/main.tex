@@ -1,0 +1,148 @@
+%% TEMPLATE: Spectrum Supportability Risk Assessment (SSRA)
+%% SOURCE: DoWI 4650.01, Policy and Procedures for Management and Use of the Electromagnetic Spectrum. Verified 2026-08-14.
+%% DID: n/a (regulatory assessment; equipment certification via DD Form 1494 process)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Spectrum Supportability Risk Assessment}
+\DocShortName{[ACR]-SSRA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Spectrum Manager]}{Program Spectrum Manager}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{E3}{Electromagnetic Environmental Effects}
+  \acro{EMC}{Electromagnetic Compatibility}
+  \acro{ESC}{Equipment Spectrum Certification}
+  \acro{HNC}{Host-Nation Coordination}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template supports the SSRA required by DoWI 4650.01 for
+  spectrum-dependent systems, updated at each milestone. The SSRA answers one
+  question with evidence: will this system get the spectrum access it needs,
+  in every location it will operate, at the time it is fielded --- and what is
+  the risk if not. Coordinate with the component spectrum management office and
+  keep the ISP consistent with this assessment.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, milestone supported, and the assessment scope: which
+  spectrum-dependent equipment, which operating locations (CONUS, host nations,
+  international waters/airspace), and the operational concept driving spectrum
+  use.
+\end{guidance}
+\subsection{System and Operational Concept Summary}
+[Spectrum-dependent functions and where the system will train, test, and operate.]
+\subsection{Assessment Methodology}
+[Data sources: DD Form 1494 status, spectrum management office coordination,
+E3 analyses, host-nation feedback.]
+
+\section{Spectrum-Dependent Systems and Equipment}
+\begin{guidance}
+  Inventory every spectrum-dependent item (including GFE radios, datalinks,
+  radars, navigation aids, telemetry, and jammers), its frequency band(s), and
+  its Equipment Spectrum Certification status through the DD Form 1494 process.
+  Certification must be current for the actual design --- a certification for a
+  superseded configuration is a finding.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.1in}|p{1.0in}|p{1.2in}|p{0.9in}|}
+  \hline
+  \textbf{Equipment} & \textbf{Function} & \textbf{Band(s)} &
+  \textbf{ESC (DD 1494) Status} & \textbf{Stage}\\\hline\endhead
+  [radio/datalink] & [C2 comms] & [band] & [approved / in staffing] & [Stage 1--4]\\\hline
+  [radar] & [sensing] & [band] & [status] & [stage]\\\hline
+  [telemetry] & [test support] & [band] & [status] & [stage]\\\hline
+\end{longtable}
+
+\section{Regulatory Status by Operating Location}
+\begin{guidance}
+  For each intended operating location, record the regulatory posture: national
+  allocation table alignment, host-nation coordination status, and any
+  restrictions (power limits, geographic or temporal constraints). Host-nation
+  approval timelines can exceed program schedules --- start dates matter more
+  than status labels.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.0in}|p{1.3in}|p{1.0in}|p{1.0in}|}
+  \hline
+  \textbf{Location / Host Nation} & \textbf{Band(s)} &
+  \textbf{Coordination Status} & \textbf{Restrictions} & \textbf{Need Date}\\\hline\endhead
+  [CONUS] & [band] & [NTIA/allocation status] & [limits] & [Mon YYYY]\\\hline
+  [Host nation A] & [band] & [HNC submitted / approved] & [limits] & [Mon YYYY]\\\hline
+  [Host nation B] & [band] & [not yet submitted] & [unknown] & [Mon YYYY]\\\hline
+\end{longtable}
+
+\section{Electromagnetic Environmental Effects}
+\begin{guidance}
+  Summarize E3 considerations affecting supportability: EMC within the platform
+  and with co-located systems, susceptibility in the intended electromagnetic
+  operating environment, and analyses or tests planned (MIL-STD-461/-464).
+  Reference the SEP/TEMP for the full E3 program.
+\end{guidance}
+[Key E3 risks, analyses completed, and verification events.]
+
+\section{Spectrum Supportability Risks and Mitigations}
+\begin{guidance}
+  State each supportability risk (denied/restricted access, certification not
+  achieved by need date, band repurposing/encroachment, contention with
+  co-located users), its operational consequence, likelihood, and mitigation
+  (alternate bands, waveform flexibility, schedule adjustment, requirement
+  relief). Map high risks into the program risk register and milestone exit
+  criteria.
+\end{guidance}
+\begin{longtable}{|p{0.5in}|p{1.7in}|p{1.4in}|p{0.6in}|p{1.4in}|}
+  \hline
+  \textbf{ID} & \textbf{Risk} & \textbf{Consequence} &
+  \textbf{Rating} & \textbf{Mitigation}\\\hline\endhead
+  [S-01] & [HNC not approved by fielding] & [no emissions in country X] & \riskH{[High]} & [alternate band; early HNC]\\\hline
+  [S-02] & [band encroachment] & [reduced access CONUS] & \riskM{[Med]} & [waveform retune capability]\\\hline
+\end{longtable}
+
+\section{Conclusions and Way Ahead}
+[Overall supportability judgment for the upcoming decision, open actions with
+owners and dates, and the SSRA update plan for the next milestone.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] All spectrum-dependent equipment (including GFE) listed with current DD Form 1494 status.
+  \item[$\square$] Certification stage matches the milestone (advancing stages at successive milestones).
+  \item[$\square$] Every intended operating location has a regulatory-status row with a need date.
+  \item[$\square$] Host-nation coordination submissions started early enough for approval before fielding.
+  \item[$\square$] High supportability risks mirrored in the program risk register.
+  \item[$\square$] ISP spectrum section consistent with this SSRA.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 4650.01, \emph{Policy and Procedures for Management and Use of the
+    Electromagnetic Spectrum}.
+  \item MIL-STD-461 and MIL-STD-464 (E3 requirements).
+  \item DoW, \emph{Spectrum Supportability Risk Assessment Guidebook} (component
+    implementations).
+\end{referencelist}
+\end{document}

@@ -1,0 +1,112 @@
+%% EXAMPLE: filled-in Program Protection Plan for a fictitious program,
+%% demonstrating dodacqdoc with the cui option. All content is invented.
+\documentclass[mca,cui]{dodacqdoc}
+
+\ProgramName{Guided Highspeed Optionally-crewed Surface Testbed}
+\ProgramAcronym{GHOST}
+\DocTitle{Program Protection Plan}
+\DocShortName{GHOST-PPP}
+\DocVersion{1.2}
+\DocDate{14 August 2026}
+\ACAT{ACAT II}
+\Milestone{Milestone B}
+\PM{CAPT Alex Rivera, USN}
+\PEO{PEO Unmanned and Small Combatants}
+\Component{Department of the Navy}
+\PreparedBy{GHOST Program Office (PMS 406X)}
+\POC{L.~Chen, PMS 406X, l.chen@navy.mil, (202) 555-0142}
+\DistributionDetails{Critical Technology}{12 Aug 2026}{PMS 406X}
+\DistributionStatement{D}
+\CUIControlledBy{PMS 406X}
+\CUICategory{CTI}
+\CUIDissem{FEDCON}
+
+\AddSignature{CAPT Alex Rivera, USN}{Program Manager}{PMS 406X}
+\AddSignature{RDML Casey Morgan, USN}{Program Executive Officer}{PEO USC}
+\ChangeRecord{1.0}{10 Jan 2026}{Initial release for Milestone B planning}{L. Chen}
+\ChangeRecord{1.1}{02 May 2026}{Updated criticality analysis after PDR}{L. Chen}
+\ChangeRecord{1.2}{14 Aug 2026}{Incorporated SCRM supplier illumination results}{L. Chen}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AT}{Anti-Tamper}
+  \acro{CPI}{Critical Program Information}
+  \acro{GHOST}{Guided Highspeed Optionally-crewed Surface Testbed}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\pmark{U}{This Program Protection Plan (PPP) establishes how the GHOST program
+identifies and protects Critical Program Information (CPI) and mission-critical
+components across the acquisition lifecycle.} The PPP is reviewed at each
+technical review and updated at least annually.
+
+\subsection{Program Information}
+GHOST is an ACAT II Major Capability Acquisition program developing an
+optionally-crewed surface testbed. The program completed PDR in April 2026 and
+is preparing for Milestone B and CDR.
+
+\section{Critical Program Information and Critical Components}
+\subsection{Identification Methodology}
+CPI was identified via criticality analysis workshops led by the chief engineer
+with participation from the mission engineering, cybersecurity, and
+counterintelligence staffs, following the Systems Engineering Guidebook
+methodology. The analysis is revalidated at each technical review.
+\subsection{CPI and Critical Components Summary}
+\begin{longtable}{|p{1.4in}|p{1.6in}|p{1.3in}|p{1.5in}|}
+  \hline
+  \textbf{CPI / Component} & \textbf{Location / Platform} &
+  \textbf{Inherited / Organic} & \textbf{Protection Approach}\\\hline\endhead
+  Autonomy behavior engine & Mission computer & Organic & AT + software
+  assurance + export control\\\hline
+  Sensor fusion algorithms & Payload processor & Inherited (PEO IWS) &
+  Inherited countermeasures + access control\\\hline
+  Secure datalink waveform & Comms suite & Inherited (NSA-certified) &
+  Cryptographic boundary, keying procedures\\\hline
+\end{longtable}
+
+\section{Threats, Vulnerabilities, and Countermeasures}
+The program uses the current Defense Intelligence Threat Library modules for
+unmanned maritime systems. Principal vectors: supply-chain insertion in the
+mission computer, reverse engineering of recovered craft, and cyber access via
+the shore control segment. Countermeasures are mapped per CPI in
+Table~2 of Section~2 and resourced in the POM.
+
+\section{Anti-Tamper}
+The AT plan (classified annex, custodian: PMS 406X security manager) covers the
+autonomy behavior engine. AT evaluation is scheduled with the DoW AT Executive
+Agent in FY27Q2.
+
+\section{Cybersecurity}
+GHOST pursues an RMF authorization with the Navy Authorizing Official;
+the cyber DT\&E campaign (table-top complete, CVI in FY27Q1, adversarial
+assessment before IOT\&E) is integrated in the TEMP cyber annex.
+
+\section{Supply Chain Risk Management}
+All logic-bearing components in the mission computer are procured through
+vetted suppliers; supplier illumination is refreshed semiannually. Counterfeit
+prevention flows down via SOW task 3.8.
+
+\section{Hardware and Software Assurance}
+Development occurs in the program's IL5 DevSecOps environment; static and
+dynamic analysis gates run in the pipeline, and SBOMs are produced per build.
+
+\section{Foreign Involvement and Exportability}
+No cooperative development. FMS interest exists from two allied navies;
+acquisition exportability features for the autonomy engine are under study.
+
+\section{Program Protection Management}
+The deputy PM chairs the program protection working group (quarterly). Contract
+flow-down is verified at each CDRL delivery review.
+
+\begin{referencelist}
+  \item DoWI 5000.83, \emph{Technology and Program Protection}.
+  \item OUSD(R\&E), \emph{PPP Outline \& Guidance}, Version 2.0.
+\end{referencelist}
+\end{document}

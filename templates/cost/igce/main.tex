@@ -1,0 +1,155 @@
+%% TEMPLATE: Independent Government Cost Estimate (IGCE)
+%% SOURCE: DoW IGCE Handbook for Services Acquisition (ODASD(DPC)); OSD CAPE DoW Cost Estimating Guide; FAR 15.404-1 / FAR 36.203 context. Verified 2026-08-14.
+%% DID: n/a (government pre-award document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program or Requirement Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Independent Government Cost Estimate}
+\DocShortName{[ACR]-IGCE}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{[Solicitation / contract action supported]}
+\PM{[Program or Requiring Activity Manager]}
+\PEO{[PEO or Requiring Activity]}
+\Component{[Component]}
+\PreparedBy{[Preparing office]}
+\POC{[Preparer, office, email, phone]}
+\DistributionDetails{[source-selection sensitive]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% IGCEs are typically source-selection sensitive (FAR 2.101/3.104): protect accordingly.
+
+\AddSignature{[Preparer]}{Cost Estimator / Preparer}{[Office]}
+\AddSignature{[Requiring Official]}{Requiring Activity Approver}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{IGCE}{Independent Government Cost Estimate}
+  \acro{ODC}{Other Direct Cost}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The IGCE is the government's independent projection of the cost of the
+  requirement, built from the PWS/SOW --- not from vendor quotes for the same
+  action. Document every method, rate, and source so a reviewer can reproduce
+  the number. Mark the document source-selection sensitive and control access.
+\end{guidance}
+
+\section{Purpose and Scope}
+\begin{guidance}
+  Identify the contract action supported (new award, option, modification),
+  the requirement document and version the estimate is built from (PWS/SOW/
+  specification), period of performance, place of performance, and contract
+  type assumed. Reviewers verify the estimate scope matches the solicitation
+  scope exactly --- no more, no less.
+\end{guidance}
+\subsection{Requirement and Contract Action}
+\subsection{Period and Place of Performance}
+
+\section{Basis of Estimate}
+\begin{guidance}
+  State the assumptions the estimate rests on: workload drivers and their
+  sources, staffing approach, government-furnished property/facilities,
+  security requirements, surge, and anything the PWS leaves open that you had
+  to assume. Distinguish facts (from documents) from estimating assumptions.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.8in}|p{2.2in}|}
+  \hline
+  \textbf{ID} & \textbf{Assumption} & \textbf{Basis / Source}\\\hline\endhead
+  [A-01] & [e.g., steady-state workload of n units/mo] & [historical data FYxx--FYxx]\\\hline
+  [A-02] & [e.g., contractor provides facilities] & [PWS para ref]\\\hline
+\end{longtable}
+
+\section{Methodology by Cost Element}
+\begin{guidance}
+  For each cost element, record the estimating method (engineering build-up,
+  analogy, parametric, catalog/market price, historical actuals), the data
+  source, and the resulting value. Values in base-year dollars here;
+  escalation is applied in Section~\ref{sec:esc}.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.4in}|p{1.7in}|p{1.1in}|}
+  \hline
+  \textbf{Cost Element} & \textbf{Method} & \textbf{Source} &
+  \textbf{Value (BY\$)}\\\hline\endhead
+  [Direct labor] & [build-up from staffing plan] & [Table in Sec.~5] & [value]\\\hline
+  [Materials] & [catalog price] & [GSA Advantage, date] & [value]\\\hline
+  [Equipment] & [market survey] & [three quotes, dates] & [value]\\\hline
+  [Travel] & [engineering estimate] & [JTR rates, trip plan] & [value]\\\hline
+  [ODCs] & [analogy] & [predecessor contract] & [value]\\\hline
+  [Indirect / overhead] & [factor] & [DCAA-verified rates] & [value]\\\hline
+  [Fee / profit] & [weighted guidelines] & [DFARS 215.404-71] & [value]\\\hline
+  \textbf{Total (BY\$)} & & & [value]\\\hline
+\end{longtable}
+
+\section{Labor Rates}
+\begin{guidance}
+  Show how each labor category's fully burdened rate was constructed and the
+  source (e.g., BLS OES data, CALC/GSA schedules, incumbent contract rates,
+  DCAA forward-pricing rates). Hours must trace to the staffing analysis, not
+  be backed into from a target price.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{0.8in}|p{0.9in}|p{0.9in}|p{1.5in}|}
+  \hline
+  \textbf{Labor Category} & \textbf{Hours} & \textbf{Direct Rate} &
+  \textbf{Loaded Rate} & \textbf{Rate Source}\\\hline\endhead
+  [Program manager] & [hrs] & [\$/hr] & [\$/hr] & [source, date]\\\hline
+  [Senior engineer] & [hrs] & [\$/hr] & [\$/hr] & [source, date]\\\hline
+  [Technician] & [hrs] & [\$/hr] & [\$/hr] & [source, date]\\\hline
+  [Analyst] & [hrs] & [\$/hr] & [\$/hr] & [source, date]\\\hline
+\end{longtable}
+\begin{guidance}
+  Document the burden build: fringe, overhead, G\&A, and the source of each
+  factor. If using loaded published rates, say so and do not double-burden.
+\end{guidance}
+
+\section{Escalation and Inflation Assumptions}\label{sec:esc}
+\begin{guidance}
+  State the base year, the escalation indices applied (OSD inflation guidance
+  / OMB rates and the table version used), and how they were applied per
+  option period. Show base-year and then-year totals separately.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.1in}|p{1.1in}|p{1.1in}|p{1.1in}|}
+  \hline
+  \textbf{Period} & \textbf{BY\$} & \textbf{Index} & \textbf{Rate (\%)} &
+  \textbf{TY\$}\\\hline\endhead
+  [Base period] & [value] & [index name] & [x.x] & [value]\\\hline
+  [Option 1] & [value] & [index name] & [x.x] & [value]\\\hline
+  [Option 2] & [value] & [index name] & [x.x] & [value]\\\hline
+  \textbf{Total} & [value] & & & [value]\\\hline
+\end{longtable}
+
+\section{Estimate Summary and Confidence}
+\begin{guidance}
+  Roll up the estimate by period and element; characterize confidence and the
+  main drivers of uncertainty. Note any cross-check performed (independent
+  method or analogy comparison) and its result.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Estimate scope matches the PWS/SOW version cited, including options.
+  \item[$\square$] Every rate and factor has a documented, dated source.
+  \item[$\square$] Labor hours trace to a staffing analysis, not a target price.
+  \item[$\square$] Escalation uses current OSD/OMB indices; BY and TY totals both shown.
+  \item[$\square$] No vendor quotes for this action used as the estimate basis.
+  \item[$\square$] Document marked and handled as source-selection sensitive.
+\end{itemize}
+
+\begin{referencelist}
+  \item ODASD(DPC), \emph{DoW Independent Government Cost Estimate Handbook for Services Acquisition}.
+  \item OSD CAPE, \emph{DoW Cost Estimating Guide}.
+  \item FAR 15.404-1, \emph{Proposal Analysis Techniques}; FAR 36.203 for construction.
+  \item OUSD(C), current \emph{National Defense Budget Estimates} (Green Book) inflation indices.
+\end{referencelist}
+\end{document}

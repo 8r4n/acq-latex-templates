@@ -1,0 +1,150 @@
+%% TEMPLATE: Failure Mode, Effects, and Criticality Analysis (FMECA) Report
+%% SOURCE: MIL-STD-1629A (Tasks 101/102 conventions; standard cancelled but remains the de facto method reference), MIL-HDBK-338B. Verified 2026-08-14.
+%% DID: legacy DI-R-7085A (FMECA Report) — cite the DID actually invoked on the CDRL.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Failure Mode, Effects, and Criticality Analysis Report}
+\DocShortName{[ACR]-FMECA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Review]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Contractor / Program Office R\&M Engineering]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[R\&M Lead]}{Reliability \& Maintainability Lead}{[Org]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{FMEA}{Failure Mode and Effects Analysis}
+  \acro{CIL}{Critical Items List}
+  \acro{RPN}{Risk Priority Number}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  State the purpose of the analysis, the design baseline analyzed (drawing
+  revision, CDR configuration, etc.), and how results feed design, safety
+  (MIL-STD-882E hazard analyses), maintainability, and logistics products.
+  Reviewers look for a closed loop from failure mode to design or maintenance
+  action.
+\end{guidance}
+
+\section{System Description and Indenture Levels}
+\begin{guidance}
+  Describe the system, its mission phases and operating modes, and the
+  functional block diagrams and reliability block diagrams used. State the
+  lowest indenture level analyzed and why (per MIL-STD-1629A convention,
+  analysis proceeds bottom-up from the chosen level).
+\end{guidance}
+
+\section{Ground Rules and Assumptions}
+\begin{guidance}
+  List analysis ground rules: hardware vs.\ functional approach, mission
+  definition, environmental profile, failure definitions, single-failure
+  assumption, and treatment of software and human-induced failures. State the
+  failure-rate data sources ([handbook / field data / test data]).
+\end{guidance}
+
+\subsection{Severity Classification}
+Severity categories follow MIL-STD-1629A conventions:
+\begin{longtable}{|p{0.9in}|p{1.2in}|p{3.9in}|}
+  \hline \textbf{Category} & \textbf{Name} & \textbf{Definition}\\\hline\endhead
+  I & Catastrophic & Death or system loss\\\hline
+  II & Critical & Severe injury, major damage, or mission loss\\\hline
+  III & Marginal & Minor injury, minor damage, or mission degradation\\\hline
+  IV & Minor & Unscheduled maintenance or repair\\\hline
+\end{longtable}
+
+\subsection{Criticality Approach}
+\begin{guidance}
+  State whether criticality is quantitative (failure mode criticality number
+  $C_m = \beta\,\alpha\,\lambda_p\,t$) or qualitative (probability-of-occurrence
+  levels A--E), and define the levels used.
+\end{guidance}
+
+\section{FMECA Worksheet}
+\begin{guidance}
+  One row per failure mode. Effects are traced at three levels: local, next
+  higher assembly, and end (system/mission). Detection lists the means by which
+  the failure is discovered (BIT, inspection, operator). Criticality is the
+  $C_m$ value or qualitative level. Split the table by subsystem for large
+  systems.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{0.8in}|p{0.8in}|p{0.7in}|p{0.7in}|p{0.7in}|p{0.4in}|p{0.7in}|p{0.6in}|}
+  \hline
+  \textbf{Item / Function} & \textbf{Failure Mode} & \textbf{Cause} &
+  \textbf{Local Effect} & \textbf{Next Higher} & \textbf{End Effect} &
+  \textbf{Sev.} & \textbf{Detection} & \textbf{Crit.}\\\hline\endhead
+  [item id / function] & [mode] & [cause] & [local] & [next higher] &
+  [end effect] & [I--IV] & [BIT/insp.] & [$C_m$ or A--E]\\\hline
+\end{longtable}
+
+\section{Criticality Matrix}
+\begin{guidance}
+  Plot failure-mode counts (or IDs) by severity category and probability level.
+  Items toward the upper left drive corrective action priority. Adjust cell
+  shading to your program's risk-acceptance criteria.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|c|c|c|c|}
+  \hline \textbf{Probability level} & \textbf{IV Minor} & \textbf{III Marginal}
+  & \textbf{II Critical} & \textbf{I Catastrophic}\\\hline\endhead
+  A -- Frequent & \riskM{[ids]} & \riskH{[ids]} & \riskS{[ids]} & \riskS{[ids]}\\\hline
+  B -- Reasonably probable & \riskM{[ids]} & \riskH{[ids]} & \riskH{[ids]} & \riskS{[ids]}\\\hline
+  C -- Occasional & \riskL{[ids]} & \riskM{[ids]} & \riskH{[ids]} & \riskH{[ids]}\\\hline
+  D -- Remote & \riskL{[ids]} & \riskL{[ids]} & \riskM{[ids]} & \riskH{[ids]}\\\hline
+  E -- Extremely unlikely & \riskL{[ids]} & \riskL{[ids]} & \riskM{[ids]} & \riskM{[ids]}\\\hline
+\end{longtable}
+
+\section{Critical Items List and Single Points of Failure}
+\begin{guidance}
+  List Category I/II failure modes, single points of failure, and items whose
+  failure cannot be detected before mission impact. Cross-reference safety
+  hazard tracking records where applicable.
+\end{guidance}
+
+\section{Corrective Action Recommendations}
+\begin{guidance}
+  For each critical item: recommended design change, compensating provision,
+  inspection/maintenance task, or acceptance rationale; owner; and status.
+  Reviewers expect disposition of every Category I/II mode.
+\end{guidance}
+\begin{longtable}{|p{1in}|p{2.2in}|p{1in}|p{1.4in}|}
+  \hline \textbf{Item / Mode} & \textbf{Recommended Action} & \textbf{Owner} &
+  \textbf{Status / ECP ref.}\\\hline\endhead
+  [item] & [action] & [org] & [open/closed, ECP no.]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Design baseline (drawing/model revision) analyzed is identified and current.
+  \item[$\square$] Ground rules, indenture level, and failure-rate sources documented.
+  \item[$\square$] Every Category I/II failure mode has a corrective action or acceptance rationale.
+  \item[$\square$] Criticality matrix consistent with worksheet severity/probability entries.
+  \item[$\square$] Results shared with system safety (hazard tracking) and logistics (LORA, maintenance planning).
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-1629A, \emph{Procedures for Performing a Failure Mode, Effects
+    and Criticality Analysis} (cancelled; method reference).
+  \item MIL-HDBK-338B, \emph{Electronic Reliability Design Handbook}.
+  \item SAE ARP5580, \emph{Recommended Failure Modes and Effects Analysis
+    (FMEA) Practices for Non-Automobile Applications}.
+\end{referencelist}
+\end{document}

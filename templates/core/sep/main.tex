@@ -1,0 +1,172 @@
+%% TEMPLATE: Systems Engineering Plan (SEP)
+%% SOURCE: OUSD(R&E) SEP Outline (current version on AAF guidebooks page); DoW Systems Engineering Guidebook; DoWI 5000.88, Engineering of Defense Systems. Verified 2026-08-14.
+%% DID: n/a (milestone document; some Components levy a SEP DID on contractors)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Systems Engineering Plan}
+\DocShortName{[ACR]-SEP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Chief/Lead Systems Engineer]}{Lead Systems Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[SEP Approval Authority]}{SEP Approval Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ESOH}{Environment, Safety, and Occupational Health}
+  \acro{R\&M}{Reliability and Maintainability}
+  \acro{TPM}{Technical Performance Measure}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the OUSD(R\&E) SEP Outline. Verify the section
+  structure against the current outline version on the AAF guidebooks page
+  before submission; approval authorities expect the outline followed, with
+  inapplicable items marked ``Not applicable'' with rationale.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  State the SEP's purpose, the program's pathway and phase, and how the SEP
+  governs day-to-day technical execution. Reviewers look for a plan the
+  engineering team actually uses, and for consistency with the Acquisition
+  Strategy, TEMP, and LCSP.
+\end{guidance}
+
+\section{Program Technical Requirements}
+\begin{guidance}
+  Summarize the capability requirements (KPPs/KSAs), the system architecture
+  and external interfaces, and statutory/regulatory certifications
+  (airworthiness, safety, spectrum, cybersecurity). Trace how requirements
+  flow to specifications and the technical baselines.
+\end{guidance}
+\subsection{Architecture and Interfaces}
+\subsection{Certifications}
+
+\section{Engineering Approach and Technical Baseline Management}
+\begin{guidance}
+  Describe the technical approach for the current and next phase: development
+  model (incremental, agile, MOSA use), the technical schedule and its link to
+  the IMS, and how the functional, allocated, and product baselines are
+  established and controlled through configuration management.
+\end{guidance}
+\subsection{Technical Schedule and Schedule Risk Assessment}
+\subsection{Configuration and Change Management}
+
+\section{Technical Reviews and Audits}
+\begin{guidance}
+  Plan each technical review and audit with event-driven entry/exit criteria.
+  Point to where the full criteria live (e.g., review checklists, contractor
+  IMP); do not restate them here. Reviewers look for criteria tied to
+  demonstrated maturity, not calendar dates, and an independent chair where
+  required.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{1.0in}|p{1.1in}|p{1.5in}|p{1.2in}|}
+  \hline
+  \textbf{Review} & \textbf{Timing (event)} & \textbf{Chair} &
+  \textbf{Entry/Exit Criteria Pointer} & \textbf{Products}\\\hline\endhead
+  [SRR] & [after spec baseline] & [LSE] & [IMP para / checklist ref] & [system spec]\\\hline
+  [PDR] & [allocated baseline] & [independent chair] & [IMP para / checklist ref] & [PDR package]\\\hline
+  [CDR] & [initial product baseline] & [independent chair] & [IMP para / checklist ref] & [build-to package]\\\hline
+  [FCA/PCA] & [pre-production] & [CM lead] & [audit plan ref] & [audit report]\\\hline
+\end{longtable}
+
+\section{Technical Performance Measures and Metrics}
+\begin{guidance}
+  Define the TPMs and leading indicators used to track maturity toward KPPs
+  and critical technical attributes, with planned profiles, current values,
+  and contract linkage. Reviewers look for measurable, time-phased TPMs with
+  defined intervention thresholds.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{0.9in}|p{0.9in}|p{0.9in}|p{1.5in}|}
+  \hline
+  \textbf{TPM} & \textbf{Threshold} & \textbf{Objective} &
+  \textbf{Current} & \textbf{Measurement Method / Cadence}\\\hline\endhead
+  [weight] & [value] & [value] & [value] & [mass properties report, monthly]\\\hline
+  [reliability (MTBF)] & [value] & [value] & [value] & [growth curve vs.\ plan]\\\hline
+  [software velocity] & [value] & [value] & [value] & [sprint metrics]\\\hline
+\end{longtable}
+
+\section{Digital Engineering}
+\begin{guidance}
+  Describe the digital engineering ecosystem: authoritative source of truth,
+  models used (MBSE language/tool), data and model exchange with contractors,
+  and how digital artifacts support reviews. Cite the Digital Engineering
+  Instruction (DoWI 5000.97) and verify current expectations.
+\end{guidance}
+
+\section{Engineering Organization, Resources, and Tools}
+\begin{guidance}
+  Show the engineering organization and staffing (government and contractor),
+  key positions and qualifications, working groups and boards, and the
+  engineering tool environment. Reviewers look for adequate staffing phased
+  to the technical schedule.
+\end{guidance}
+
+\section{Specialty Engineering Integration}
+\begin{guidance}
+  For each specialty discipline, state how it is integrated into design,
+  reviews, and trade studies --- not run as a stovepipe. Identify the
+  responsible lead and governing plan for each.
+\end{guidance}
+\subsection{Human Systems Integration}
+\subsection{Environment, Safety, and Occupational Health}
+\begin{guidance}
+  Summarize ESOH risk management (hazard tracking, acceptance authorities)
+  per the current DoWI 5000.88 requirements and MIL-STD-882.
+\end{guidance}
+\subsection{Reliability and Maintainability}
+\begin{guidance}
+  Summarize the R\&M engineering program: allocations, growth planning,
+  FMECA, and how R\&M ties to sustainment metrics in the LCSP.
+\end{guidance}
+\subsection{Other Design Considerations}
+
+\section{Risk and Issue Integration}
+\begin{guidance}
+  Describe how technical risks feed the program RIO process
+  (\texttt{templates/core/rio}) and how mitigation is resourced in the IMS.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Structure verified against the current OUSD(R\&E) SEP Outline.
+  \item[$\square$] Every technical review has event-driven entry/exit criteria with a pointer to the full criteria.
+  \item[$\square$] TPMs are time-phased with thresholds and an intervention process.
+  \item[$\square$] Digital engineering approach names the authoritative source of truth.
+  \item[$\square$] Specialty engineering leads and governing plans identified (HSI, ESOH, R\&M).
+  \item[$\square$] SEP consistent with AS, TEMP, LCSP, and the IMS.
+  \item[$\square$] Correct approval authority signatures for ACAT level.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item OUSD(R\&E), \emph{Systems Engineering Plan Outline} (current version).
+  \item DoW, \emph{Systems Engineering Guidebook}.
+  \item DoWI 5000.97, \emph{Digital Engineering}.
+  \item MIL-STD-882E, \emph{System Safety}.
+\end{referencelist}
+\end{document}

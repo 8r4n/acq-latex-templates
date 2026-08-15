@@ -1,0 +1,6 @@
+wire-no,from,to,awg,color,remarks
+W001,J1-A,TB1-1,20,White,Power +28 VDC
+W002,J1-B,TB1-2,20,White/Blue,Power return
+W003,J2-A,A1-P1-3,24,Yellow,Signal TX
+W004,J2-B,A1-P1-4,24,Green,Signal RX
+W005,E1,Chassis GND,16,Green/Yellow,Bond strap

@@ -1,0 +1,148 @@
+%% TEMPLATE: Configuration Management Plan (CMP)
+%% SOURCE: SAE EIA-649 (Configuration Management Standard) and EIA-649-1 (CM Requirements for Defense Contracts); MIL-HDBK-61B. Verified 2026-08-14.
+%% DID: DI-SESS-81875 (Configuration Management Plan) — verify current revision on the CDRL.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Configuration Management Plan}
+\DocShortName{[ACR]-CMP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Phase]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Configuration Management Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[CM Manager]}{Configuration Manager}{[Org]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Org]}
+\AddSignature{[Program Manager]}{Program Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CCB}{Configuration Control Board}
+  \acro{CI}{Configuration Item}
+  \acro{CSA}{Configuration Status Accounting}
+  \acro{ECP}{Engineering Change Proposal}
+  \acro{RFD}{Request for Deviation}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, scope (hardware, software, firmware, data), applicable phase(s), and
+  relationship to the contractor's CM plan and the government CM function.
+  Reviewers look for coverage of the five EIA-649 CM functions: planning and
+  management, identification, change management, status accounting, and
+  verification/audit.
+\end{guidance}
+
+\section{CM Organization and Responsibilities}
+\begin{guidance}
+  Government and contractor CM roles, the CM office structure, CCB chair and
+  membership, and interfaces with engineering, data management, quality, and
+  logistics. Include software configuration control boards or ERBs where used.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{2.4in}|p{1.7in}|}
+  \hline \textbf{Role} & \textbf{Responsibility} & \textbf{Organization}\\\hline\endhead
+  [CCB Chair] & [approve Class I changes to ...] & [org]\\\hline
+  [CM Manager] & [operate CSA, run CCB secretariat] & [org]\\\hline
+\end{longtable}
+
+\section{Configuration Identification}
+\begin{guidance}
+  CI selection criteria, numbering/identification scheme (part numbers, CAGE,
+  IUID as applicable), and document/model identification. State the product
+  structure source of truth (PLM system).
+\end{guidance}
+\subsection{Baselines}
+\begin{longtable}{|p{1.2in}|p{1.6in}|p{1.3in}|p{1.5in}|}
+  \hline \textbf{Baseline} & \textbf{Content} & \textbf{Established At} &
+  \textbf{Change Authority}\\\hline\endhead
+  Functional & [system spec, ICDs] & [SFR/SRR] & [gov't CCB]\\\hline
+  Allocated & [item performance specs] & [PDR] & [gov't CCB]\\\hline
+  Product & [build-to TDP, software product baseline] & [after FCA/PCA] &
+  [gov't CCB]\\\hline
+\end{longtable}
+
+\section{Configuration Change Management}
+\begin{guidance}
+  Define change classification (Class I/major vs.\ Class II/minor per
+  EIA-649-1), ECP/RFD/RFW processing, urgency categories, and software change
+  handling. Reviewers look for unambiguous classification criteria and cycle
+  times.
+\end{guidance}
+\subsection{Change Control Process}
+\begin{enumerate}[leftmargin=*]
+  \item Change identified; originator prepares [change request/ECP] with
+    impact assessment (cost, schedule, interfaces, logistics, safety).
+  \item CM office screens for completeness and classifies ([Class I/II]).
+  \item Engineering review board evaluates technical merit and alternatives.
+  \item CCB adjudicates: approve / disapprove / defer; decisions recorded in
+    the CCB directive.
+  \item Approved changes released, incorporated, and verified; CSA updated;
+    retrofit/effectivity tracked to closure.
+\end{enumerate}
+\subsection{CCB Operation}
+\begin{guidance}
+  CCB charter reference, meeting cadence, quorum, decision authority limits,
+  and escalation path for changes affecting the APB or external interfaces.
+\end{guidance}
+
+\section{Configuration Status Accounting}
+\begin{guidance}
+  The CSA system of record, data elements captured (current approved
+  configuration, change status, as-built vs.\ as-designed, deviations in
+  effect), report types and cadence, and access controls.
+\end{guidance}
+
+\section{Configuration Verification and Audit}
+\begin{guidance}
+  Plans for FCA (verify the item performs per its functional/allocated
+  baseline) and PCA (verify the as-built matches the build-to documentation):
+  entry criteria, audit team, sampling approach, discrepancy disposition, and
+  certification. Include periodic in-service CM audits.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{1.6in}|p{1.3in}|p{1.8in}|}
+  \hline \textbf{Audit} & \textbf{Scope} & \textbf{Planned Event} &
+  \textbf{Entry Criteria}\\\hline\endhead
+  FCA & [CIs audited] & [event/date] & [quals complete, VCRM closed]\\\hline
+  PCA & [CIs audited] & [event/date] & [TDP complete, first article]\\\hline
+\end{longtable}
+
+\section{Data and Interface Management}
+\begin{guidance}
+  Control of technical data and models (TDP, CDRLs, digital artifacts),
+  interface control working group operation, and CM flow-down to
+  subcontractors and suppliers.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] All five EIA-649 CM functions addressed.
+  \item[$\square$] Baseline table names the establishing event and change authority for each baseline.
+  \item[$\square$] Class I/II classification criteria unambiguous and consistent with EIA-649-1.
+  \item[$\square$] CCB charter, membership, and authority limits current.
+  \item[$\square$] CSA system of record named; as-built tracking approach defined.
+  \item[$\square$] FCA/PCA entry criteria and schedule consistent with the IMS.
+\end{itemize}
+
+\begin{referencelist}
+  \item SAE EIA-649, \emph{Configuration Management Standard} (current revision).
+  \item SAE EIA-649-1, \emph{Configuration Management Requirements for Defense
+    Contracts}.
+  \item MIL-HDBK-61B, \emph{Configuration Management Guidance}.
+\end{referencelist}
+\end{document}

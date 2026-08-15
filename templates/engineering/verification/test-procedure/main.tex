@@ -1,0 +1,139 @@
+%% TEMPLATE: Test Procedure
+%% SOURCE: DI-NDTI-80603 (Test Procedure), ASSIST database. Verified 2026-08-14.
+%% DID: DI-NDTI-80603
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Test Procedure}
+\DocShortName{[ACR]-TPR}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Test Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Test Conductor]}{Test Conductor}{[Test Organization]}
+\AddSignature{[Quality Assurance]}{Quality Assurance Representative}{[Organization]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{UUT}{Unit Under Test}
+  \acro{GSE}{Ground Support Equipment}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-NDTI-80603. Verify required content against the
+  DID as tailored in the CDRL. A procedure must be executable as written by a
+  qualified operator with no reference to other documents for the steps
+  themselves --- redlines during execution are configuration-controlled.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the test, the governing test plan paragraph and objective(s), the
+  item under test (with configuration), and the requirements verified (cite
+  VCRM rows). Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Purpose}
+\subsection{Test Item and Configuration}
+\subsection{Requirements Verified}
+
+\section{Referenced Documents}
+\begin{guidance}
+  Governing test plan, drawings, specifications, and safety documents by
+  number, revision, and date. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Test Setup}
+\begin{guidance}
+  Equipment list with calibration status, setup diagram or description,
+  software/firmware versions, environmental conditions, and configuration
+  verification steps completed before the first procedural step. Verify
+  against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Equipment and Instrumentation}
+\begin{longtable}{|p{1.4in}|p{1.6in}|p{1.2in}|p{1.2in}|}
+  \hline
+  \textbf{Item} & \textbf{Model / Part No.} & \textbf{Cal Due Date} &
+  \textbf{Use}\\\hline\endhead
+  [DMM] & [model] & [date] & [voltage measurement]\\\hline
+\end{longtable}
+\subsection{Setup Configuration}
+\subsection{Prerequisites and Safety}
+\begin{guidance}
+  Entry criteria, personnel and PPE requirements, hazard controls, and
+  emergency/abort criteria with the safing procedure. Verify against the DID
+  as tailored in the CDRL.
+\end{guidance}
+
+\section{Test Procedure}
+\begin{guidance}
+  One row per step; each step has exactly one action and one observable
+  expected result with quantitative tolerances. The Actual and Pass/Fail
+  columns are completed in ink (or the electronic equivalent) during
+  execution and initialed per the program's data recording rules. Verify
+  step-level content against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{0.4in}|p{1.6in}|p{1.5in}|p{1.2in}|p{0.6in}|}
+  \hline
+  \textbf{Step} & \textbf{Action} & \textbf{Expected Result} &
+  \textbf{Actual} & \textbf{Pass/ Fail}\\\hline\endhead
+  [1] & [Apply power per setup diagram] & [Power indicator on;
+    28\,V $\pm$ 0.5\,V at TP1] & & \\\hline
+  [2] & [Command BIT via console] & [BIT completes $<$ 60\,s, no faults] & & \\\hline
+  [3] & [Record telemetry for 5 min] & [All parameters within Table X limits] & & \\\hline
+  [4] & [Power down per safing procedure] & [All indicators off] & & \\\hline
+\end{longtable}
+
+\section{Data Recording}
+\begin{guidance}
+  Identify every datum recorded (parameter, units, accuracy, where recorded),
+  who records and witnesses it, and how anomalies and redlines are captured
+  and dispositioned. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{0.9in}|p{1.3in}|p{1.9in}|}
+  \hline
+  \textbf{Parameter} & \textbf{Units} & \textbf{Recorded At (Step)} &
+  \textbf{Recording Medium / Witness}\\\hline\endhead
+  [TP1 voltage] & [V] & [Step 1] & [data sheet; QA witness]\\\hline
+\end{longtable}
+
+\section{Post-Test Activities}
+\begin{guidance}
+  Restoration of the test article and setup, data package assembly, and
+  sign-off requirements. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-NDTI-80603 as tailored in the CDRL.
+  \item[$\square$] Every step has one action and one measurable expected result.
+  \item[$\square$] Expected results carry quantitative tolerances, not ``verify OK''.
+  \item[$\square$] Equipment list complete with in-date calibration.
+  \item[$\square$] Abort/safing criteria stated before the first powered step.
+  \item[$\square$] Requirements verified trace to VCRM rows and the test plan objective.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-NDTI-80603, \emph{Test Procedure}.
+  \item [Governing Test Plan (DI-NDTI-80808 deliverable), version, date].
+  \item [Governing specification and VCRM, version, date].
+\end{referencelist}
+\end{document}

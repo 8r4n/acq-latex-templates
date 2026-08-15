@@ -1,0 +1,160 @@
+%% TEMPLATE: Life Cycle Sustainment Plan (LCSP)
+%% SOURCE: LCSP Outline (current version, ASD(Sustainment)); DoW Product Support Manager Guidebook; DoWI 5000.91, Product Support Management for the Adaptive Acquisition Framework. Verified 2026-08-14.
+%% DID: n/a (milestone document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Life Cycle Sustainment Plan}
+\DocShortName{[ACR]-LCSP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Product Support Manager, Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Product Support Manager]}{Product Support Manager}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Approval Authority]}{LCSP Approval Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{Am}{Materiel Availability}
+  \acro{IPS}{Integrated Product Support}
+  \acro{O\&S}{Operating and Support}
+  \acro{PBL}{Performance Based Logistics}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the LCSP Outline maintained by ASD(Sustainment).
+  Verify structure and annex requirements against the current outline
+  version and DoWI 5000.91 before submission; annexes are tailorable but
+  deviations should be coordinated with the approval authority.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  State the LCSP's purpose, the pathway/phase, and how the plan evolves
+  from strategy (early) to execution detail (post-fielding). Reviewers
+  look for a living document the Product Support Manager actually manages
+  to --- consistent with the AS, SEP, and TEMP.
+\end{guidance}
+
+\section{Product Support Performance}
+\begin{guidance}
+  Define the sustainment metrics --- the Sustainment KPP (Materiel
+  Availability and Operational Availability), Materiel Reliability,
+  O\&S Cost, and Mean Down Time --- with thresholds, current estimates, and
+  how each is measured and reported. Reviewers look for metrics traced to
+  requirements documents and to the O\&S cost estimate.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{1.0in}|p{1.0in}|p{1.9in}|}
+  \hline
+  \textbf{Sustainment Metric} & \textbf{Threshold} & \textbf{Current Est.} &
+  \textbf{Measurement / Reporting Basis}\\\hline\endhead
+  [Materiel Availability (Am)] & [value] & [value] & [fleet status reporting]\\\hline
+  [Operational Availability (Ao)] & [value] & [value] & [unit readiness data]\\\hline
+  [Materiel Reliability] & [value] & [value] & [failure reporting system]\\\hline
+  [O\&S Cost (\$/unit/yr)] & [value] & [value] & [CAPE O\&S element structure]\\\hline
+  [Mean Down Time] & [value] & [value] & [maintenance data system]\\\hline
+\end{longtable}
+
+\section{Product Support Strategy}
+\begin{guidance}
+  Describe the overall sustainment concept: organic/commercial mix,
+  PBL candidates, product support integrator/provider construct, and the
+  business case analysis basis for major decisions. Explain how the
+  strategy evolves across the lifecycle and how IP/data rights enable it.
+\end{guidance}
+\subsection{Sustainment Concept and Maintenance Approach}
+\subsection{Product Support Arrangements}
+\subsection{Sustainment-Driven Design and IP/Data Rights}
+
+\section{Integrated Product Support Elements}
+\begin{guidance}
+  Address planning across all twelve IPS elements. Use the table for
+  status and pointers; put substantial detail in annexes. Reviewers look
+  for every element covered with a responsible owner and a funded plan.
+\end{guidance}
+\begin{longtable}{|p{1.9in}|p{1.3in}|p{2.4in}|}
+  \hline
+  \textbf{IPS Element} & \textbf{Owner / OPR} & \textbf{Approach / Annex Pointer}\\\hline\endhead
+  [Product Support Management] & [PSM] & [this plan]\\\hline
+  [Design Interface] & [LSE] & [R\&M program, SEP linkage]\\\hline
+  [Sustaining Engineering] & [office] & [annex ref]\\\hline
+  [Supply Support] & [office] & [provisioning plan]\\\hline
+  [Maintenance Planning \& Management] & [office] & [LORA, depot plan]\\\hline
+  [Packaging, Handling, Storage \& Transportation] & [office] & [annex ref]\\\hline
+  [Technical Data] & [office] & [data rights / TDP plan]\\\hline
+  [Support Equipment] & [office] & [SE list, annex ref]\\\hline
+  [Training \& Training Support] & [office] & [training system plan]\\\hline
+  [Manpower \& Personnel] & [office] & [manpower estimate]\\\hline
+  [Facilities \& Infrastructure] & [office] & [facilities plan]\\\hline
+  [Computer Resources] & [office] & [software support plan]\\\hline
+\end{longtable}
+
+\section{Core Logistics and Depot Source of Repair}
+\begin{guidance}
+  Address statutory core logistics capability determination, depot source
+  of repair decisions, 50/50 depot workload considerations, and the depot
+  standup schedule. Cite the core determination document; do not restate
+  statute text.
+\end{guidance}
+
+\section{O\&S Cost Management}
+\begin{guidance}
+  Summarize the O\&S cost estimate (source, ground rules), affordability
+  caps, cost drivers, and the plan to manage them (reliability
+  investments, DMSMS management, should-cost).
+\end{guidance}
+
+\section{Sustainment Governance, Reviews, and Schedule}
+\begin{guidance}
+  Describe sustainment reviews, independent logistics assessments, and the
+  integrated sustainment schedule (provisioning, training standup, depot
+  activation, transition to sustainment) keyed to fielding events.
+\end{guidance}
+
+\section{Annexes}
+\begin{guidance}
+  List the annexes required by the current LCSP outline that apply to this
+  program (e.g., product support BCA, core logistics analysis, IUID plan,
+  preservation and storage of tooling, replaced-system sustainment plan).
+  Mark tailored-out annexes with rationale.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Structure and annexes verified against the current LCSP outline and DoWI 5000.91.
+  \item[$\square$] Sustainment metrics traced to the Sustainment KPP and O\&S cost estimate.
+  \item[$\square$] All twelve IPS elements addressed with owner and funding status.
+  \item[$\square$] Core logistics determination and depot source of repair documented.
+  \item[$\square$] Data rights position supports the maintenance and competition strategy.
+  \item[$\square$] Consistent with AS, SEP, TEMP, and the manpower estimate.
+  \item[$\square$] Independent logistics assessment findings dispositioned.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.91, \emph{Product Support Management for the Adaptive Acquisition Framework}.
+  \item ASD(Sustainment), \emph{LCSP Outline} (current version).
+  \item DoW, \emph{Product Support Manager Guidebook}.
+  \item CAPE, \emph{Operating and Support Cost-Estimating Guide}.
+\end{referencelist}
+\end{document}

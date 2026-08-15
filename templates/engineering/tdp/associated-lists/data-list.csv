@@ -1,0 +1,7 @@
+number,title,rev,cage,type
+D-100001,Assembly drawing,B,1ABC2,Drawing
+D-100002,Housing detail drawing,A,1ABC2,Drawing
+PL-100001,Parts list,B,1ABC2,Parts list
+SPEC-2001,Item detail specification,A,1ABC2,Specification
+QAP-3001,Quality assurance provisions,A,1ABC2,QAP
+SCD-5001,Source control document,A,1ABC2,SCD

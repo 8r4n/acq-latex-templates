@@ -1,0 +1,149 @@
+%% TEMPLATE: Statement of Work (SOW)
+%% SOURCE: MIL-HDBK-245E, Preparation of Statement of Work (SOW). Verified 2026-08-14.
+%% DID: n/a (SOW tasks cite DIDs via the CDRL, DD Form 1423)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Statement of Work}
+\DocShortName{[ACR]-SOW}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requiring Activity]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Contracting Officer]}{Contracting Officer}{[Contracting Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{SOW}{Statement of Work}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  MIL-HDBK-245E prescribes the three-section SOW format used below: Section~1
+  Scope, Section~2 Applicable Documents, Section~3 Requirements. Work tasks
+  live \emph{only} in Section~3, each as a numbered 3.x paragraph containing
+  ``shall'' statements. Data deliverables are never ordered in the SOW text
+  --- each data-generating task cites its DID and is put on contract via the
+  CDRL (DD Form 1423), Exhibit~A. Your contracting officer owns the final
+  format and how the SOW is attached to the solicitation.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Briefly state what the SOW covers and does not cover. No ``shall''
+  statements here --- scope text is not tasking.
+\end{guidance}
+\subsection{Background}
+[Concise program background needed to understand the effort.]
+\subsection{Scope of Effort}
+[One paragraph bounding the effort: system, phases, and period covered.]
+
+\section{Applicable Documents}
+\begin{guidance}
+  List only documents actually cited in Section~3 tasks, with exact revision
+  and date, and state the order of precedence. Every document listed here must
+  be invoked by a task; every document invoked by a task must appear here.
+\end{guidance}
+\subsection{Government Documents}
+[Specifications, standards, and handbooks --- e.g., [document ID], [title],
+[revision/date].]
+\subsection{Non-Government Documents}
+[Industry standards cited by tasks.]
+
+\section{Requirements}
+\begin{guidance}
+  Each 3.x paragraph is one work task with active-voice ``shall'' statements.
+  Say \emph{what} is required, not \emph{how}. Each data-generating task ends
+  with a pointer to its CDRL item: ``\ldots{}and shall document the results in
+  the [document] (CDRL~A00X, [DID number]).'' Keep task numbering stable once
+  the SOW is released --- downstream CDRLs, the IMP/IMS, and cost reporting
+  key on it.
+\end{guidance}
+\subsection{Program Management}
+The contractor shall [plan, manage, and report the technical, cost, and
+schedule performance of the effort], and shall deliver [status reports]
+(CDRL~[A001], [DID]).
+\subsection{Systems Engineering}
+The contractor shall [establish and maintain the system requirements baseline]
+and shall document it in the System/Subsystem Specification (CDRL~[A002],
+DI-IPSC-81431A).
+\subsection{Design and Development}
+The contractor shall [develop the design], including interface definition
+documented in Interface Control Documents (CDRL~[A003], DI-SESS-81248).
+\subsection{Software Development}
+The contractor shall [develop software in accordance with its Software
+Development Plan], deliverable as CDRL~[A004] (DI-IPSC-81427).
+\subsection{Test and Evaluation}
+The contractor shall [plan and conduct verification], delivering test plans
+(CDRL~[A005], DI-NDTI-80808) and test/inspection reports (CDRL~[A006],
+DI-NDTI-80809).
+\subsection{[Additional Task Area]}
+The contractor shall [task statement]. [Repeat 3.x paragraphs as needed; one
+task per paragraph.]
+
+\subsection{Task-to-CDRL-to-DID Cross-Reference}
+\begin{guidance}
+  Maintain this matrix as the single crosswalk between SOW tasks, CDRL items,
+  DIDs, and the document templates in this repository
+  (\texttt{templates/engineering/\ldots}). The CDRL, not this table, is the
+  contractual data order --- keep them synchronized.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{0.7in}|p{1.2in}|p{1.5in}|p{1.6in}|}
+  \hline
+  \textbf{SOW Task} & \textbf{CDRL} & \textbf{DID} & \textbf{Deliverable} &
+  \textbf{Repo Template}\\\hline\endhead
+  3.2 & [A002] & DI-IPSC-81431A & System/Subsystem Specification &
+  \texttt{engineering/\allowbreak specs/\allowbreak sss}\\\hline
+  3.3 & [A003] & DI-SESS-81248 & Interface Control Document &
+  \texttt{engineering/\allowbreak interfaces/\allowbreak icd}\\\hline
+  3.4 & [A004] & DI-IPSC-81427 & Software Development Plan &
+  \texttt{engineering/\allowbreak software/\allowbreak sdp}\\\hline
+  3.5 & [A005] & DI-NDTI-80808 & Test Plan &
+  \texttt{engineering/\allowbreak verification/\allowbreak test-plan}\\\hline
+  3.5 & [A006] & DI-NDTI-80809 & Test/Inspection Report &
+  \texttt{engineering/\allowbreak verification/\allowbreak test-report}\\\hline
+  [3.x] & [A00n] & [DID number] & [deliverable] & [template path]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Three-section MIL-HDBK-245E structure preserved; tasks only
+    in Section~3.
+  \item[$\square$] Every ``shall'' statement is a contractor task, active
+    voice, one task per 3.x paragraph.
+  \item[$\square$] Every data-generating task cites a CDRL item and DID; the
+    cross-reference table matches the DD Form 1423 exhibit.
+  \item[$\square$] Section~2 lists exactly the documents invoked by tasks,
+    with revisions and order of precedence.
+  \item[$\square$] No specifications, data orders, or deliverable formats
+    embedded in SOW text.
+  \item[$\square$] Contracting officer review of format and attachment
+    structure complete.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-HDBK-245E, \emph{Department of War Handbook: Preparation of
+    Statement of Work (SOW)}.
+  \item DoWM 5010.12, \emph{Management of Acquisition Data Requirements}
+    (CDRL/DID procedures).
+  \item ASSIST database (\texttt{quicksearch.dla.mil}) for current DIDs.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,149 @@
+%% TEMPLATE: Manpower Estimate Report (MER)
+%% SOURCE: 10 U.S.C. 4328 (Manpower Estimate requirement for MDAPs); DoWI 5000.85 and component manpower estimate guidance (e.g., OUSD(P&R) procedures). Verified 2026-08-14.
+%% DID: n/a (statutory program document for MDAPs)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Manpower Estimate Report}
+\DocShortName{[ACR]-MER}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{ACAT I / MDAP}
+\Milestone{[Milestone supported]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Component manpower authority]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Manpower Authority]}{Component Manpower Authority}{[Office]}
+\AddSignature{[PM]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{FTE}{Full-Time Equivalent}
+  \acro{MER}{Manpower Estimate Report}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The manpower estimate is statutory for MDAPs (10 U.S.C. 4328): it states the
+  military, civilian, and contractor manpower needed to operate, maintain,
+  support, and train for the system over its life, and accompanies milestone
+  decisions. It is prepared by the component manpower authority, not the
+  program office alone, and must be consistent with the O\&S cost estimate's
+  manpower assumptions --- reconcile before submission.
+\end{guidance}
+
+\section{Purpose and Statutory Basis}
+\begin{guidance}
+  Cite the statute and the decision event this estimate supports; identify the
+  preparing manpower authority and the estimate's relationship to the CARD and
+  O\&S estimate. State whether this is an initial estimate or an update, and
+  what changed.
+\end{guidance}
+
+\section{Program and Operating Concept Summary}
+\begin{guidance}
+  Only what drives manpower: fielding schedule and quantities, basing/unit
+  structure, operating tempo, crewing concept, maintenance concept (organic vs
+  contractor by level), and training pipeline concept. Source each driver to
+  the CARD or LCSP.
+\end{guidance}
+\subsection{Fielding and Unit Structure}
+\subsection{Operating, Maintenance, and Training Concepts}
+
+\section{Manpower Estimate by Category and Phase}
+\begin{guidance}
+  Report end-strength/FTE by category (military officer/enlisted, government
+  civilian, contractor) across the program's phases and steady state. Include
+  operate, maintain, support, and train functions; note where contractor
+  figures are workload-based estimates rather than contract counts. Totals
+  must reconcile to the O\&S cost estimate manpower input.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{0.9in}|p{0.9in}|p{0.9in}|p{0.9in}|}
+  \hline
+  \textbf{Phase / FY} & \textbf{Military} & \textbf{Civilian} &
+  \textbf{Contractor} & \textbf{Total}\\\hline\endhead
+  [Development (FYxx--xx)] & [n] & [n] & [n] & [n]\\\hline
+  [Initial fielding (FYxx)] & [n] & [n] & [n] & [n]\\\hline
+  [Ramp-up (FYxx)] & [n] & [n] & [n] & [n]\\\hline
+  [Steady state (FYxx+)] & [n] & [n] & [n] & [n]\\\hline
+  [Drawdown / disposal] & [n] & [n] & [n] & [n]\\\hline
+\end{longtable}
+\subsection{Breakout by Function}
+\begin{longtable}{|p{1.7in}|p{0.9in}|p{0.9in}|p{0.9in}|p{0.9in}|}
+  \hline
+  \textbf{Function (steady state)} & \textbf{Military} & \textbf{Civilian} &
+  \textbf{Contractor} & \textbf{Total}\\\hline\endhead
+  [Operate] & [n] & [n] & [n] & [n]\\\hline
+  [Maintain] & [n] & [n] & [n] & [n]\\\hline
+  [Support] & [n] & [n] & [n] & [n]\\\hline
+  [Train] & [n] & [n] & [n] & [n]\\\hline
+\end{longtable}
+
+\section{Assumptions and Methodology}
+\begin{guidance}
+  Manpower determination methods used (workload analysis, comparison system
+  scaling, manpower standards), the comparison/predecessor system and
+  adjustments, and assumptions on availability rates, maintenance ratios, and
+  training throughput. Flag assumptions that differ from the CARD and why.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{2.8in}|p{2.2in}|}
+  \hline
+  \textbf{ID} & \textbf{Assumption} & \textbf{Source / Method}\\\hline\endhead
+  [M-01] & [maintenance man-hours per operating hour] & [comparison system, adjusted]\\\hline
+  [M-02] & [crew ratio] & [operating concept]\\\hline
+\end{longtable}
+
+\section{Sourcing Risks and Affordability}
+\begin{guidance}
+  Identify where the estimate may not be executable: constrained end strength,
+  low-density skills and their training pipeline lead times, competition with
+  other programs for the same specialties, contractor labor-market risk, and
+  in/out-sourcing decisions still pending. State mitigation or the decision
+  needed, and any delta between required and currently authorized manpower.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{2.4in}|p{1.8in}|}
+  \hline
+  \textbf{Risk} & \textbf{Description} & \textbf{Mitigation / Decision}\\\hline\endhead
+  [Low-density skill] & [specialty, gap size, pipeline time] & [training pipeline action]\\\hline
+  [End-strength offset] & [billets not yet programmed] & [POM action]\\\hline
+\end{longtable}
+
+\section{Consistency with Cost Estimates}
+\begin{guidance}
+  Show that manpower quantities here match those priced in the O\&S estimate
+  and CARD, or explain the difference. A mismatch between the MER and the
+  costed manpower is a standard milestone review finding.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Prepared/endorsed by the component manpower authority, not solely the program office.
+  \item[$\square$] All three categories (military, civilian, contractor) reported for every phase.
+  \item[$\square$] Steady-state totals reconcile to the O\&S cost estimate and CARD.
+  \item[$\square$] Low-density/critical skills identified with pipeline lead times.
+  \item[$\square$] Required-vs-authorized manpower delta stated with programming actions.
+  \item[$\square$] Update history reflects the current milestone and operating concept.
+\end{itemize}
+
+\begin{referencelist}
+  \item 10 U.S.C. 4328, \emph{Manpower estimate: major defense acquisition programs}.
+  \item DoWI 5000.85, \emph{Major Capability Acquisition}.
+  \item OUSD(P\&R) and component manpower estimate preparation guidance.
+\end{referencelist}
+\end{document}

@@ -1,0 +1,151 @@
+%% TEMPLATE: cATO Evidence Package Index and SBOM Summary Report
+%% SOURCE: DoW CIO Memo, "Continuous Authorization To Operate (cATO)" (Feb 2022) and cATO Evaluation Criteria; DoWI 5000.87 (Software Acquisition Pathway); DoWI 8510.01; NTIA/CISA SBOM Minimum Elements. Verified 2026-08-14.
+%% DID: n/a (continuous-authorization evidence artifact)
+\documentclass[swp]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{cATO Evidence Package Index and SBOM Summary}
+\DocShortName{[ACR]-CATO}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office / DevSecOps lead / ISSM]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% Normally CUI: compile with \documentclass[swp,cui]{dodacqdoc}
+
+\AddSignature{[ISSM]}{Information System Security Manager}{[Office]}
+\AddSignature{[DevSecOps Lead]}{Platform / DevSecOps Lead}{[Office]}
+\AddSignature{[AO]}{Authorizing Official}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{cATO}{Continuous Authorization To Operate}
+  \acro{CVE}{Common Vulnerabilities and Exposures}
+  \acro{SBOM}{Software Bill of Materials}
+  \acro{eMASS}{Enterprise Mission Assurance Support Service}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Under cATO, evidence is generated continuously by the pipeline and monitoring
+  stack; the AO relies on live dashboards and eMASS, not documents. This
+  artifact is the human-readable index and snapshot: it tells reviewers where
+  each piece of evidence lives, how fresh it must be, and summarizes the
+  current SBOM. Machine-readable SPDX or CycloneDX is the SBOM delivery
+  format --- this document never substitutes for it.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose}
+\begin{guidance}
+  Identify the system, its Software Acquisition Pathway status, the cATO
+  scope (platform, applications, or both), and the date/pipeline run this
+  snapshot reflects.
+\end{guidance}
+\subsection{cATO Foundation Summary}
+\begin{guidance}
+  Summarize how the program meets the three cATO competencies: continuous
+  monitoring of RMF controls, active cyber defense, and a secure software
+  supply chain via an approved DevSecOps reference design. Cite the AO's cATO
+  approval memo and conditions.
+\end{guidance}
+
+\section{Continuous-Authorization Evidence Inventory}
+\begin{guidance}
+  One row per evidence artifact the AO's criteria require. ``Location'' is the
+  authoritative machine source (pipeline, dashboard, eMASS); ``Freshness''
+  states the maximum acceptable age or the trigger that regenerates it.
+  Reviewers check that freshness commitments match what the pipeline actually
+  produces.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.2in}|p{1.6in}|p{1.2in}|}
+  \hline
+  \textbf{Artifact} & \textbf{Pipeline Stage} & \textbf{Location} &
+  \textbf{Freshness}\\\hline\endhead
+  Static analysis results & [build] & [tool dashboard URL/ID] & [every build]\\\hline
+  Dependency / SCA scan & [build] & [tool, project ID] & [every build]\\\hline
+  Container image scan & [package] & [registry scanner] & [every image push]\\\hline
+  SBOM (SPDX/CycloneDX) & [package] & [artifact repo path] & [every release]\\\hline
+  Dynamic test / DAST results & [test] & [tool, job ID] & [every release candidate]\\\hline
+  Infrastructure-as-code scan & [deploy] & [tool] & [every deploy]\\\hline
+  Control assessment results & [operate] & [eMASS system ID] & [per ConMon strategy]\\\hline
+  POA\&M & [operate] & [eMASS] & [continuously current]\\\hline
+  Runtime/defensive telemetry & [operate] & [SIEM / CSSP dashboard] & [continuous]\\\hline
+  Pipeline attestations / gate logs & [all] & [CI system] & [every run, retained N days]\\\hline
+\end{longtable}
+
+\section{SBOM Summary}
+\begin{guidance}
+  Snapshot of the SBOM for release [version/date], generated from the
+  machine-readable SBOM of record --- state the format (SPDX or CycloneDX),
+  generation tool, and artifact-repository location. The table lists top-level
+  components; full transitive inventory stays in the machine-readable file.
+  ``Known CVE status'' reflects the SCA scan of the same pipeline run.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{0.9in}|p{1.2in}|p{1.8in}|}
+  \hline
+  \textbf{Component} & \textbf{Version} & \textbf{License} &
+  \textbf{Known CVE Status}\\\hline\endhead
+  [component] & [ver] & [SPDX license ID] & [none known / CVE-YYYY-N: dispositioned how]\\\hline
+  [component] & [ver] & [license] & [status]\\\hline
+  [component] & [ver] & [license] & [status]\\\hline
+\end{longtable}
+\subsection{SBOM Generation and Delivery}
+\begin{guidance}
+  State the delivery contract: SPDX or CycloneDX (version), generated at
+  [pipeline stage] for every release, delivered to [repository/recipient],
+  meeting the NTIA/CISA minimum elements including dependency relationships
+  and author/timestamp metadata. Describe how consumers are notified of new
+  vulnerability matches against fielded SBOMs.
+\end{guidance}
+\subsection{Open CVE Disposition Summary}
+\begin{longtable}{|p{1.2in}|p{0.9in}|p{1.6in}|p{1.7in}|}
+  \hline
+  \textbf{CVE} & \textbf{Severity} & \textbf{Affected Component} &
+  \textbf{Disposition / POA\&M Ref}\\\hline\endhead
+  [CVE-YYYY-NNNNN] & [CVSS] & [component, version] & [patched in next release / not exploitable (VEX) / POA\&M \#]\\\hline
+\end{longtable}
+
+\section{Maintaining This Index}
+\begin{guidance}
+  This index is regenerated [per release / monthly]; the pipeline and eMASS
+  remain authoritative between snapshots. Record the responsible owner and the
+  automation (if any) that produces the tables from pipeline output.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every AO-required evidence artifact appears with location and freshness commitment.
+  \item[$\square$] Freshness commitments verified against actual pipeline behavior.
+  \item[$\square$] Machine-readable SBOM (SPDX/CycloneDX) exists in the stated location for the summarized release.
+  \item[$\square$] SBOM meets NTIA/CISA minimum elements; table matches the SBOM of record.
+  \item[$\square$] Every open CVE has a disposition; accepted risk traces to POA\&M/eMASS.
+  \item[$\square$] cATO conditions from the AO approval memo are all evidenced above.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW CIO, \emph{Memorandum: Continuous Authorization To Operate (cATO)},
+    February 2022, and \emph{cATO Evaluation Criteria}.
+  \item DoWI 5000.87, \emph{Operation of the Software Acquisition Pathway}.
+  \item DoWI 8510.01, \emph{Risk Management Framework for DoW Systems}.
+  \item NTIA, \emph{The Minimum Elements for a Software Bill of Materials},
+    2021; CISA SBOM guidance.
+  \item DoW CIO, \emph{DevSecOps Reference Design}.
+\end{referencelist}
+\end{document}

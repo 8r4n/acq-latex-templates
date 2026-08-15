@@ -1,0 +1,141 @@
+%% TEMPLATE: MTA Acquisition Strategy (abbreviated)
+%% SOURCE: DoWI 5000.80, Operation of the Middle Tier of Acquisition, 2019; Sec. 804, FY16 NDAA (P.L. 114-92). Verified 2026-08-14.
+%% DID: n/a (pathway document)
+\documentclass[mta]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Acquisition Strategy (Middle Tier of Acquisition)}
+\DocShortName{[ACR]-AS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{[MTA Rapid Prototyping / MTA Rapid Fielding]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Decision Authority]}{MTA Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{MTA}{Middle Tier of Acquisition}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  MTA strategies are deliberately brief. DoWI 5000.80 directs a streamlined
+  strategy tailored by the decision authority --- do not import the MCA
+  acquisition strategy outline. Keep the whole document short enough to read
+  in one sitting; detail lives in the rapid prototyping/fielding plan.
+\end{guidance}
+
+\section{Program Summary and Pathway Rationale}
+\begin{guidance}
+  Describe the capability need and the approved requirement document. Justify
+  use of the MTA pathway (rapid prototyping or rapid fielding path) under
+  DoWI 5000.80 and Section 804 of the FY 2016 NDAA: why the effort fits the
+  statutory intent and timelines, and why another pathway was not selected.
+\end{guidance}
+[Capability need, requirement reference, selected MTA path, and rationale.]
+
+\section{MTA Schedule Constraints}
+\begin{guidance}
+  Show the program start date and the schedule proving the statutory
+  constraint is met: rapid prototyping must demonstrate a fieldable prototype
+  in an operational environment within five years of MTA program start; rapid
+  fielding must begin production within six months and complete fielding
+  within five years. Include the off-ramp decision points.
+\end{guidance}
+\begin{longtable}{|p{2.6in}|p{1.4in}|p{1.8in}|}
+  \hline
+  \textbf{Event} & \textbf{Date} & \textbf{Constraint / Note}\\\hline\endhead
+  MTA program start (ADM) & [date] & Starts the 5-year clock\\ \hline
+  [Prototype demonstration / production start] & [date] & [within 5 years / within 6 months]\\ \hline
+  [Fielding complete / transition decision] & [date] & [within 5 years]\\ \hline
+\end{longtable}
+
+\section{Prototyping or Fielding Objective}
+\begin{guidance}
+  State the single measurable objective: for rapid prototyping, the fieldable
+  prototype and the residual operational capability it leaves with the user;
+  for rapid fielding, the proven technology being fielded, quantities, and
+  users. Reference the performance parameters agreed with the requirement
+  sponsor.
+\end{guidance}
+[Objective statement, key performance targets, quantities, and user units.]
+
+\section{Business and Contracting Approach}
+\begin{guidance}
+  Summarize contract type(s), vehicles (including OTs where used), competition
+  approach, and intellectual property/data rights strategy in a page or less.
+\end{guidance}
+[Contracting approach summary.]
+
+\section{Cost Estimate Summary}
+\begin{guidance}
+  Summarize the program cost estimate (basis, confidence, funding by year and
+  appropriation) and affordability within the Component portfolio. The full
+  estimate is maintained separately; cite it.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{0.9in}|p{0.9in}|p{0.9in}|p{0.9in}|}
+  \hline
+  \textbf{Appropriation} & \textbf{FY[XX]} & \textbf{FY[XX+1]} &
+  \textbf{FY[XX+2]} & \textbf{Total}\\\hline\endhead
+  [RDT\&E] & [\$] & [\$] & [\$] & [\$]\\ \hline
+  [Procurement] & [\$] & [\$] & [\$] & [\$]\\ \hline
+  [O\&M] & [\$] & [\$] & [\$] & [\$]\\ \hline
+\end{longtable}
+
+\section{Transition Plan Summary}
+\begin{guidance}
+  Summarize the expected disposition at MTA completion: transition to another
+  pathway (identify the likely destination and decision date), fielding and
+  sustainment, or termination. The full transition plan is a separate
+  document; cite it.
+\end{guidance}
+[Transition intent, destination pathway, decision date, and responsible offices.]
+
+\section{Streamlined Documentation Rationale}
+\begin{guidance}
+  List the documents the decision authority has tailored out or combined
+  relative to other pathways, with the rationale and the ADM that approved the
+  tailoring. This is the record that streamlining was deliberate, not omitted.
+\end{guidance}
+\begin{longtable}{|p{2.2in}|p{1.6in}|p{2.0in}|}
+  \hline
+  \textbf{Document} & \textbf{Disposition} & \textbf{Rationale / Authority}\\\hline\endhead
+  [e.g., ISP] & [waived / combined into AS] & [rationale; ADM date]\\ \hline
+  [e.g., full TEMP] & [replaced by test strategy] & [rationale; ADM date]\\ \hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] MTA path (prototyping/fielding) matches the approved requirement and ADM.
+  \item[$\square$] Schedule demonstrates statutory timelines with margin identified.
+  \item[$\square$] Objective is measurable and agreed with the requirement sponsor.
+  \item[$\square$] Cost summary traces to the current program estimate and budget position.
+  \item[$\square$] Every tailored-out document is listed with approving authority.
+  \item[$\square$] Transition plan exists and is referenced.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.80, \emph{Operation of the Middle Tier of Acquisition (MTA)}, 2019.
+  \item Section 804, National Defense Authorization Act for FY 2016 (P.L. 114-92).
+  \item DoWI 5000.02, \emph{Operation of the Adaptive Acquisition Framework}.
+\end{referencelist}
+\end{document}

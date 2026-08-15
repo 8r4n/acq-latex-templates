@@ -1,0 +1,135 @@
+%% TEMPLATE: Level of Repair Analysis (LORA) Report
+%% SOURCE: MIL-STD-1390D conventions (cancelled; method reference); SAE AS1390 lineage; Product Support Analytical Tools Database guidance. Verified 2026-08-14.
+%% DID: cite the CDRL-invoked DID for LORA reporting (legacy MIL-STD-1390D-associated DIDs); verify against the current contract.
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Level of Repair Analysis Report}
+\DocShortName{[ACR]-LORA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Review]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Product Support / Logistics Engineering]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Product Support Manager]}{Product Support Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{LRU}{Line Replaceable Unit}
+  \acro{SRU}{Shop Replaceable Unit}
+  \acro{O/I/D}{Organizational / Intermediate / Depot (maintenance levels)}
+  \acro{NRTS}{Not Repairable This Station}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose, system covered, analysis iteration (design-influencing vs.\
+  fielding-support LORA), and how results feed the maintenance plan, LCSP,
+  provisioning, and the core/DSOR process. Reviewers look for the decision each
+  repair-level recommendation actually informs.
+\end{guidance}
+
+\section{System and Maintenance Concept}
+\begin{guidance}
+  Summarize the maintenance concept (levels available, planned skill sets,
+  support equipment posture, basing/deployment scenario) and any constraints
+  that pre-decide repair levels (e.g., statutory core requirements, warranty
+  provisions, two-level maintenance policy).
+\end{guidance}
+
+\section{Ground Rules and Assumptions}
+\begin{guidance}
+  Economic life, operating tempo, failure-rate sources (link to R\&M
+  predictions/FMECA), cost factors (labor rates, transportation, spares,
+  support equipment, training, facilities), discount rate, and the LORA model
+  used ([model name/version]).
+\end{guidance}
+
+\section{LORA Candidates}
+\begin{guidance}
+  List the LRUs/SRUs analyzed with the data driving the analysis. Candidates
+  excluded from analysis (consumables, pre-decided items) are listed with
+  rationale.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{0.9in}|p{0.8in}|p{0.9in}|p{1.6in}|}
+  \hline \textbf{Candidate (LRU/SRU)} & \textbf{Part No.} &
+  \textbf{Failure Rate} & \textbf{Unit Cost} & \textbf{Notes / Exclusion}\\\hline\endhead
+  [item] & [P/N] & [per $10^6$ hrs] & [\$] & [note]\\\hline
+\end{longtable}
+
+\section{Non-Economic Analysis}
+\begin{guidance}
+  Screen candidates against non-economic criteria that mandate or preclude a
+  repair level regardless of cost: safety, security/classification, statutory
+  core (10 U.S.C. 2464), technical feasibility (special facilities, OEM
+  proprietary data), transportation limits, and readiness drivers. Document
+  each screening decision.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.6in}|p{1.2in}|p{1.4in}|}
+  \hline \textbf{Candidate} & \textbf{Criterion Triggered} &
+  \textbf{Mandated Level} & \textbf{Rationale}\\\hline\endhead
+  [item] & [safety/core/data rights] & [O/I/D/discard] & [why]\\\hline
+\end{longtable}
+
+\section{Economic Analysis}
+\begin{guidance}
+  For candidates passing non-economic screening: life-cycle cost by
+  alternative (repair at O, I, D, contractor; discard), cost element
+  breakdown, and the least-cost alternative. Include sensitivity analysis on
+  the dominant drivers (failure rate, repair cost, transportation, op tempo)
+  and note decisions that flip within plausible ranges.
+\end{guidance}
+
+\section{Repair-Level Decisions}
+\begin{guidance}
+  Consolidated results: one row per candidate with the recommended level, the
+  basis (economic or non-economic), and downstream impacts (support equipment,
+  spares, manpower, training, facilities, technical data).
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{0.9in}|p{0.9in}|p{1.1in}|p{1.6in}|}
+  \hline \textbf{Candidate} & \textbf{Decision} & \textbf{Basis} &
+  \textbf{Annual Cost Delta} & \textbf{Support Impacts}\\\hline\endhead
+  [item] & [O/I/D/discard] & [econ / non-econ] & [\$ vs.\ next best] &
+  [SE, spares, training]\\\hline
+\end{longtable}
+
+\section{Conclusions and Follow-On Actions}
+\begin{guidance}
+  Summarize decisions requiring program action (support equipment buys, data
+  rights, DSOR submissions, provisioning updates), open analyses, and the next
+  LORA update trigger.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Failure rates trace to the current R\&M prediction/FMECA baseline.
+  \item[$\square$] Cost factors and model version documented; inputs archived for reproducibility.
+  \item[$\square$] Non-economic screening documented for every mandated decision (incl.\ core).
+  \item[$\square$] Sensitivity analysis covers the dominant cost drivers; fragile decisions flagged.
+  \item[$\square$] Decisions reconciled with the maintenance plan, LCSP, and DSOR submissions.
+  \item[$\square$] Every candidate has exactly one decision row with basis stated.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-1390D, \emph{Level of Repair Analysis} (cancelled; method
+    reference).
+  \item 10 U.S.C. \S 2464, \emph{Core Logistics Capabilities}.
+  \item DoW, \emph{Product Support Manager Guidebook} (LORA and supportability
+    analysis guidance).
+\end{referencelist}
+\end{document}

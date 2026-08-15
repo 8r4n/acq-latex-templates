@@ -1,0 +1,59 @@
+%% TEMPLATE: Desk card — Program Manager
+%% SOURCE: docs/roles/raci.csv (generated data); PLAN-role-guidance.md. Verified 2026-08-14.
+%% DID: n/a
+\documentclass[aspectratio=169]{beamer}
+\usetheme{dodacq}
+\DeckMarking{}   % set to CUI when applicable
+\author[Role desk card]{DoW Acquisition Template Library}
+\date[2026-08-14]{2026-08-14}
+
+\begin{document}
+
+\begin{frame}{Program Manager --- document quick reference}
+  \quadchart
+    {You own}{%
+      \begin{itemize}\tiny
+        \item Acquisition Strategy: \texttt{templates/core/as}
+        \item Acquisition Program Baseline: \texttt{templates/core/apb}
+        \item Acquisition Decision Memo: \texttt{templates/core/adm}
+        \item CONOPS: \texttt{templates/core/conops}
+        \item IP Strategy: \texttt{templates/core/ip-strategy}
+        \item Risk, Issue \& Opportunity Register: \texttt{templates/core/rio}
+        \item Review Deck: \texttt{templates/briefings/review-deck}
+        \item +15 more, see raci.md
+      \end{itemize}}
+    {Next due when}{%
+      \begin{itemize}\tiny
+        \item Pre-Milestone A: CONOPS
+        \item Milestone A: AS, IP Strategy, RIO (updated each milestone)
+        \item Each decision point: ADM (drafted for MDA)
+        \item Milestone B: APB, LMDP; B/C: Should-Cost
+        \item MTA initiation: MTA strategy, prototyping/fielding plan
+      \end{itemize}}
+    {You contribute to}{%
+      \begin{itemize}\tiny
+        \item Acquisition Plan (KO)
+        \item RFP Sections L\&M (KO)
+        \item TEMP (TE)
+        \item LCSP (PSM)
+        \item AoA Report (BFM)
+      \end{itemize}}
+    {Top quality checks}{%
+      \begin{itemize}\tiny
+        \item ADM states decision, authority, and tasking verbatim
+        \item APB thresholds trace to validated requirements
+        \item AS covers statutory elements for the chosen pathway
+        \item Every red risk in RIO has a funded mitigation
+        \item Dates and dollars match across AS, APB, briefings
+      \end{itemize}}
+\end{frame}
+
+\begin{frame}{Pointers}
+  \begin{itemize}\scriptsize
+    \item Role guide: \texttt{docs/roles/pm.md}
+    \item Master RACI matrix: \texttt{docs/roles/raci.md}
+    \item Build any template: \texttt{make one T=templates/briefings/desk-cards/pm}
+    \item Guidance boxes in document templates disappear with the \texttt{[final]} class option.
+  \end{itemize}
+\end{frame}
+\end{document}

@@ -1,0 +1,129 @@
+%% TEMPLATE: Capability Implementation Plan (CIP) — Defense Business Systems
+%% SOURCE: DoWI 5000.75, Business Systems Requirements and Acquisition, w/ Change 2, 24 Jan 2020. Verified 2026-08-14.
+%% DID: n/a (BCAC artifact; no DID)
+\documentclass[dbs]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Capability Implementation Plan}
+\DocShortName{[ACR]-CIP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Functional Sponsor]}{Functional Sponsor}{[Sponsor Organization]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{BCAC}{Business Capability Acquisition Cycle}
+  \acro{BPR}{Business Process Reengineering}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  In the BCAC, the capability implementation plan is jointly owned by the
+  functional sponsor and program manager: it lays out how the business
+  capability will be fielded and adopted, not just how software will be
+  deployed. Keep it lean and update it at each release.
+\end{guidance}
+
+\section{Implementation Overview}
+\begin{guidance}
+  Summarize the solution selected, the organizations receiving it, and the
+  overall fielding approach (big-bang, phased by organization, by process, or
+  by capability increment) with rationale.
+\end{guidance}
+[Summarize the solution, receiving organizations, and fielding approach.]
+
+\section{Implementation Phases}
+\begin{guidance}
+  One row per phase/increment: scope (processes and organizations), entry and
+  exit criteria, and dates. Exit criteria should be business-outcome based
+  (users operating the new process), not just deployment complete.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{1.8in}|p{1.5in}|p{0.9in}|p{0.8in}|}
+  \hline
+  \textbf{Phase} & \textbf{Scope (process / orgs)} & \textbf{Exit Criteria} &
+  \textbf{Start} & \textbf{End}\\\hline\endhead
+  [1] & [scope] & [criteria] & [date] & [date]\\\hline
+  [2] & [scope] & [criteria] & [date] & [date]\\\hline
+\end{longtable}
+
+\section{Business Process Reengineering Summary}
+\begin{guidance}
+  Summarize completed and remaining BPR: the to-be process design, deviations
+  from commercial best practice and their justification, policy or workforce
+  changes required, and who owns each change.
+\end{guidance}
+\begin{longtable}{|p{1.7in}|p{1.7in}|p{1.3in}|p{1.0in}|}
+  \hline
+  \textbf{Process Change} & \textbf{To-Be Design Basis} & \textbf{Enabler
+  Needed (policy/org)} & \textbf{Owner}\\\hline\endhead
+  [change] & [commercial practice / justified deviation] & [enabler] & [owner]\\\hline
+\end{longtable}
+
+\section{Data Migration}
+\begin{guidance}
+  Describe source systems, data cleansing responsibility and status, mapping
+  and conversion approach, mock-migration/validation events, and data
+  governance for cutover. Reviewers look for named data owners and measurable
+  data-quality exit criteria.
+\end{guidance}
+[Describe source systems, cleansing status, conversion approach, validation
+events, and data-quality exit criteria.]
+
+\section{Cutover Plan}
+\begin{guidance}
+  Describe the cutover approach (parallel operations, freeze window,
+  fallback/rollback triggers), user training and help-desk readiness, legacy
+  system disposition, and the go/no-go decision authority and criteria.
+\end{guidance}
+\begin{itemize}[leftmargin=*]
+  \item {}[Cutover window and freeze period]
+  \item {}[Go/no-go criteria and decision authority]
+  \item {}[Rollback triggers and procedure]
+  \item {}[Training and support readiness]
+  \item {}[Legacy system retirement dates]
+\end{itemize}
+
+\section{Post-Fielding Measurement}
+\begin{guidance}
+  State how achievement of the business outcomes in the CNS will be measured
+  after fielding (capability support phase), including who collects and
+  reports the measures.
+\end{guidance}
+[State outcome measures, collection owner, and reporting cadence.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Phases have outcome-based exit criteria, not deployment-only.
+  \item[$\square$] BPR changes each have an owner and required enabler identified.
+  \item[$\square$] Data migration has named data owners and quality exit criteria.
+  \item[$\square$] Cutover has explicit go/no-go criteria and a rollback procedure.
+  \item[$\square$] Legacy retirement dates consistent with the CNS disposition plan.
+  \item[$\square$] Jointly signed by functional sponsor and program manager.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.75, \emph{Business Systems Requirements and Acquisition},
+    with Change 2, 24 January 2020.
+  \item USD(A\&S), \emph{Defense Business Systems Pathway Guidance} (AAF website).
+\end{referencelist}
+\end{document}

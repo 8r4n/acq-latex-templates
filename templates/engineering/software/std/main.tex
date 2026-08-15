@@ -1,0 +1,149 @@
+%% TEMPLATE: Software Test Description (STD)
+%% SOURCE: DI-IPSC-81439 (Software Test Description), ASSIST database. Verified 2026-08-14.
+%% DID: DI-IPSC-81439
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Software Test Description}
+\DocShortName{[ACR]-STD}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Developer Organization]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Software Test Lead]}{Software Test Lead}{[Developer Organization]}
+\AddSignature{[Quality Assurance]}{Software Quality Assurance}{[Organization]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{STD}{Software Test Description}
+  \acro{CSCI}{Computer Software Configuration Item}
+  \acro{SRS}{Software Requirements Specification}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DI-IPSC-81439. Verify required content against the
+  DID as tailored in the CDRL. The STD makes each test in the STP executable:
+  test cases with prerequisite conditions, exact inputs, expected results,
+  and evaluation criteria. Replicate the Section 4 structure for each test.
+\end{guidance}
+
+\section{Scope}
+\begin{guidance}
+  Identify the CSCI(s) and the STP tests this STD describes; summarize the
+  document. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Identification}
+\subsection{System Overview}
+\subsection{Document Overview}
+
+\section{Referenced Documents}
+
+\section{Test Preparations}
+\begin{guidance}
+  For each test: hardware preparation, software preparation (builds, test
+  drivers, database/data loads with versions), and other preparations
+  (personnel, security). Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\subsection{Test [QT-01]: Preparations}
+\begin{longtable}{|p{1.2in}|p{2.6in}|p{1.9in}|}
+  \hline
+  \textbf{Category} & \textbf{Preparation} & \textbf{Verified By}\\\hline\endhead
+  [Hardware] & [target processor configured per drawing X] & [test conductor]\\\hline
+  [Software] & [CSCI build n.n loaded from CM baseline] & [CM records]\\\hline
+  [Data] & [test database version n loaded] & [checksum]\\\hline
+\end{longtable}
+
+\section{Test Descriptions}
+\begin{guidance}
+  One subsection per test (matching the STP test IDs); one sub-subsection per
+  test case. Each test case states: requirements addressed, prerequisite
+  conditions, test inputs, expected results, evaluation criteria, and
+  procedure/assumptions. Inputs and expected results must be exact values or
+  precisely defined ranges. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+
+\subsection{Test [QT-01]: [Initialization and Modes]}
+\subsubsection{Test Case [QT-01-TC01]: [nominal initialization]}
+\textbf{Requirements addressed:} [SRS-0010, SRS-0020].
+\begin{longtable}{|p{1.4in}|p{4.5in}|}
+  \hline
+  \textbf{Element} & \textbf{Description}\\\hline\endhead
+  [Prerequisites] & [system powered, build n.n loaded, cold start state]\\\hline
+  [Inputs] & [initialization command X with parameters a=1, b=2]\\\hline
+  [Expected results] & [system reaches OPERATE mode within 30\,s; status
+    word = 0x0001; no fault logs]\\\hline
+  [Evaluation criteria] & [pass if all expected results met; timing measured
+    by instrumented log timestamps]\\\hline
+  [Assumptions / constraints] & [simulator provides nominal interface traffic]\\\hline
+\end{longtable}
+
+\subsubsection{Test Case [QT-01-TC02]: [mode transition limits]}
+\textbf{Requirements addressed:} [SRS-0030, SRS-0040].
+\begin{longtable}{|p{1.4in}|p{4.5in}|}
+  \hline
+  \textbf{Element} & \textbf{Description}\\\hline\endhead
+  [Prerequisites] & [QT-01-TC01 passed; system in OPERATE]\\\hline
+  [Inputs] & [mode change commands per input file tc02\_inputs.dat]\\\hline
+  [Expected results] & [illegal transitions rejected with event code E-17;
+    legal transitions complete within 5\,s]\\\hline
+  [Evaluation criteria] & [pass if every commanded transition matches the
+    mode table in SRS \S3.2.3]\\\hline
+  [Assumptions / constraints] & [none]\\\hline
+\end{longtable}
+
+\subsection{Test [QT-02]: [Erroneous Input Handling]}
+\begin{guidance}
+  Replicate the test-case structure above for each remaining test in the STP.
+\end{guidance}
+
+\section{Requirements Traceability}
+\begin{guidance}
+  Trace each test case to the SRS/IRS requirements it addresses and each
+  requirement to its test case(s); reconcile with the STP Section 4 table and
+  the program VCRM. Verify against the DID as tailored in the CDRL.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{2.3in}|p{2.1in}|}
+  \hline
+  \textbf{Test Case} & \textbf{Requirements Addressed} &
+  \textbf{STP Test / VCRM Ref.}\\\hline\endhead
+  [QT-01-TC01] & [SRS-0010, SRS-0020] & [QT-01]\\\hline
+  [QT-01-TC02] & [SRS-0030, SRS-0040] & [QT-01]\\\hline
+\end{longtable}
+
+\section{Notes}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content verified against DI-IPSC-81439 as tailored in the CDRL.
+  \item[$\square$] Every STP test has a description; test IDs match the STP exactly.
+  \item[$\square$] Inputs and expected results are exact values or defined ranges.
+  \item[$\square$] Every test case traces to SRS/IRS requirements and vice versa.
+  \item[$\square$] Preparations identify configuration-managed versions for all items.
+  \item[$\square$] Evaluation criteria are objective (no ``verify proper operation'').
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DI-IPSC-81439, \emph{Software Test Description (STD)}.
+  \item DI-IPSC-81438, \emph{Software Test Plan (STP)}.
+  \item [Software Requirements Specification(s), version, date].
+\end{referencelist}
+\end{document}

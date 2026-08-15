@@ -1,0 +1,161 @@
+%% TEMPLATE: Intellectual Property (IP) Strategy
+%% SOURCE: DoWI 5010.44, Intellectual Property Acquisition and Licensing; Intellectual Property Guidebook for DoW Acquisition (current version). Verified 2026-08-14.
+%% DID: n/a (program strategy document; data deliverables themselves use CDRL/DID citations)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Intellectual Property Strategy}
+\DocShortName{[ACR]-IPS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[Contracting Officer]}{Procuring Contracting Officer}{[Contracting Office]}
+\AddSignature{[Legal Counsel]}{IP/Legal Counsel}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{DFARS}{Defense Federal Acquisition Regulation Supplement}
+  \acro{GPR}{Government Purpose Rights}
+  \acro{SNLR}{Specifically Negotiated License Rights}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows DoWI 5010.44 and the IP Guidebook for DoW
+  Acquisition. Verify expectations against the current issuance and
+  guidebook, and develop this strategy with the contracting officer and
+  IP/legal counsel --- license categories below are governed by DFARS and
+  must not be paraphrased into contract language without counsel review.
+\end{guidance}
+
+\section{Introduction and Purpose}
+\begin{guidance}
+  State the strategy's purpose: identify and manage the technical data,
+  computer software, and associated license rights the government needs
+  over the entire lifecycle. Reviewers look for IP treated as a
+  long-term investment decision tied to the product support and
+  competition strategies, not a checklist of clauses.
+\end{guidance}
+
+\section{Program Context and Core IP Objectives}
+\begin{guidance}
+  Summarize the system, the planned sustainment approach (organic depot,
+  PBL, competitive reprocurement), and the modular open systems approach.
+  Derive from these the core IP objectives: what the government must be
+  able to do (maintain, modify, compete, integrate) and therefore what
+  data and rights it needs.
+\end{guidance}
+
+\section{IP Needs by Lifecycle Phase}
+\begin{guidance}
+  For each phase, identify the data and software needed, its intended use,
+  and the minimum license rights that support that use. Reviewers look for
+  needs justified by use --- not ``unlimited rights to everything.''
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.5in}|p{1.4in}|p{1.5in}|}
+  \hline
+  \textbf{Lifecycle Phase} & \textbf{Data / Software Needed} &
+  \textbf{Intended Use} & \textbf{Minimum Rights Needed}\\\hline\endhead
+  [Development] & [design analyses, ICDs] & [design oversight, integration] & [GPR]\\\hline
+  [Production] & [TDP, acceptance test procedures] & [competitive reprocurement of parts] & [GPR or unlimited]\\\hline
+  [Sustainment] & [maintenance manuals, source code for organic software support] & [organic depot repair, software updates] & [GPR / SNLR]\\\hline
+  [Disposal] & [demilitarization data] & [safe disposal] & [limited acceptable]\\\hline
+\end{longtable}
+
+\section{License Rights Planning}
+\begin{guidance}
+  Map planned deliverables to the standard DFARS license categories for
+  technical data (DFARS 252.227-7013) and noncommercial computer software
+  (DFARS 252.227-7014): unlimited rights, government purpose rights,
+  limited/restricted rights, and specifically negotiated license rights.
+  Record the funding basis (government, mixed, private expense) since it
+  drives the default category, and plan for contractor assertions review.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.1in}|p{1.2in}|p{1.7in}|}
+  \hline
+  \textbf{Deliverable / Item} & \textbf{Funding Basis} &
+  \textbf{Planned Rights Category} & \textbf{Rationale / Negotiation Position}\\\hline\endhead
+  [air vehicle TDP] & [government] & [unlimited] & [developed wholly at government expense]\\\hline
+  [mission software source] & [mixed] & [GPR] & [organic support after 5-year GPR period]\\\hline
+  [vendor proprietary component data] & [private] & [limited / SNLR] & [form-fit-function plus negotiated repair data]\\\hline
+\end{longtable}
+
+\section{Data Deliverables and CDRL Alignment}
+\begin{guidance}
+  Ensure every data need has a contract vehicle: a CDRL citing the
+  correct DID, delivery format (including digital/model-based formats),
+  and inspection/acceptance criteria. Reviewers look for the rights
+  position and the CDRL list telling the same story --- rights without a
+  deliverable, or a deliverable without rights, are both failures.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{1.6in}|p{1.1in}|p{1.7in}|}
+  \hline
+  \textbf{CDRL} & \textbf{Data Item / DID} & \textbf{Planned Rights} &
+  \textbf{Format / Delivery Notes}\\\hline\endhead
+  [A001] & [TDP, DID reference] & [unlimited] & [native CAD + neutral format]\\\hline
+  [A012] & [software product spec, DID reference] & [GPR] & [source + build environment]\\\hline
+  [A020] & [maintenance manuals, DID reference] & [GPR] & [S1000D / IETM]\\\hline
+\end{longtable}
+
+\section{IP Valuation, Pricing, and Negotiation Approach}
+\begin{guidance}
+  Describe how IP deliverables and license rights will be priced
+  (separately priced options where practicable), when rights will be
+  negotiated (competition is leverage --- negotiate early), and the
+  fallback positions if desired rights are unaffordable.
+\end{guidance}
+
+\section{Assertions, Markings, and Enforcement}
+\begin{guidance}
+  Describe the process for reviewing contractor assertions lists,
+  validating restrictive markings, challenging nonconforming markings,
+  and tracking rights determinations through the lifecycle.
+\end{guidance}
+
+\section{Roles, Responsibilities, and Strategy Maintenance}
+\begin{guidance}
+  Identify the IP strategy owner, the supporting team (contracting,
+  legal, engineering, product support), use of Component or DoW IP cadre
+  expertise, and the update cadence (each milestone and major contract
+  action).
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Strategy verified against current DoWI 5010.44 and IP Guidebook.
+  \item[$\square$] Every IP need traces to an intended use and a lifecycle phase.
+  \item[$\square$] Rights categories consistent with DFARS 252.227-7013/-7014 and funding basis.
+  \item[$\square$] Every needed data item appears on a CDRL with the correct DID and format.
+  \item[$\square$] Rights position supports the LCSP sustainment approach and competition strategy.
+  \item[$\square$] Contracting officer and legal counsel coordination documented.
+  \item[$\square$] Assertions review and marking-challenge process defined.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5010.44, \emph{Intellectual Property Acquisition and Licensing}.
+  \item DoW, \emph{Intellectual Property Guidebook for DoW Acquisition} (current version).
+  \item DFARS 252.227-7013, \emph{Rights in Technical Data---Other Than Commercial Products \ldots}.
+  \item DFARS 252.227-7014, \emph{Rights in Other Than Commercial Computer Software \ldots}.
+\end{referencelist}
+\end{document}

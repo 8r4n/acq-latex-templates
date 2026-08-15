@@ -1,0 +1,22 @@
+%% drawing-placeholder.tex — standalone source for placeholder-drawing.pdf.
+%% Rebuild (from this directory):
+%%   latexmk -pdf -jobname=placeholder-drawing drawing-placeholder.tex
+%%   latexmk -c  -jobname=placeholder-drawing drawing-placeholder.tex
+%% Replace placeholder-drawing.pdf with the real CAD-exported drawing PDF;
+%% keep this source only while the placeholder is in use.
+\documentclass{article}
+\usepackage[landscape,margin=0.5in]{geometry}
+\pagestyle{empty}
+\newcommand\sheet[1]{%
+  \vspace*{\fill}
+  \begin{center}
+    \setlength{\fboxsep}{2.5em}\setlength{\fboxrule}{1.5pt}%
+    \fbox{\parbox{0.82\linewidth}{\centering
+      {\Huge [DRAWING SHEET PLACEHOLDER --- replace with CAD-exported PDF]}\\[1.5em]
+      {\large Sheet #1 of 2 \quad [drawing number] rev [X] \quad CAGE [XXXXX]}}}
+  \end{center}
+  \vspace*{\fill}}
+\begin{document}
+\sheet{1}\newpage
+\sheet{2}
+\end{document}

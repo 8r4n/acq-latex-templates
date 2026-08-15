@@ -1,0 +1,148 @@
+%% TEMPLATE: Concept of Operations (CONOPS) with OMS/MP support shell
+%% SOURCE: JCIDS Manual (CONOPS/OMS/MP expectations); component CONOPS guidance. Verified 2026-08-14.
+%% DID: n/a (requirements-sponsor document; see guidance on ownership)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Concept of Operations and OMS/MP}
+\DocShortName{[ACR]-CONOPS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Requirements Sponsor / supporting Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Sponsor Lead]}{Requirements Sponsor Representative}{[Sponsor Org]}
+\AddSignature{[User Rep]}{Operational User Representative}{[Command]}
+\AddSignature{[Program Manager]}{Program Manager (supporting)}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{OMS/MP}{Operational Mode Summary / Mission Profile}
+  \acro{TTP}{Tactics, Techniques, and Procedures}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Ownership --- read first]
+  The CONOPS and OMS/MP are owned by the requirements sponsor / operational
+  user community, not the program office. This shell supports PMO drafting
+  assistance and configuration control of sponsor-provided content: the PMO
+  may scaffold and edit, but the sponsor validates and signs. Do not let this
+  document drift from the validated capability documents --- the OMS/MP drives
+  reliability, availability, and sustainment analyses downstream (CARD, LCSP,
+  TEMP).
+\end{guidance}
+
+\section{Purpose and Overview}
+\begin{guidance}
+  State what capability the system provides, the operational problem it solves,
+  and the documents this CONOPS supports (ICD/CDD/CPD, AoA, TEMP). Identify the
+  sponsor and the user commands consulted.
+\end{guidance}
+[Capability overview and document relationships.]
+
+\section{Operational Context}
+\begin{guidance}
+  Describe the operating environment: theaters/climates, threat environment
+  (reference validated threat documents by name), operating forces and
+  echelons, and the systems this capability operates alongside or depends on.
+  Reviewers look for the environment that stresses the design --- not only the
+  benign case.
+\end{guidance}
+\subsection{Operational Environment}
+[Physical, threat, and electromagnetic/cyber environment.]
+\subsection{Organizational Placement and Interoperating Systems}
+[Who employs the system, at what echelon, with which adjacent systems.]
+
+\section{Mission Threads}
+\begin{guidance}
+  Narrate the principal mission threads end-to-end: trigger, tasking, employment
+  sequence, interactions with other systems and units, and desired effects.
+  Each thread should be traceable to tasks in the capability document and
+  usable by testers to build operational test vignettes.
+\end{guidance}
+\subsection{Mission Thread 1: [Name]}
+[Narrative: initiation through effects and recovery.]
+\subsection{Mission Thread 2: [Name]}
+[Narrative.]
+\subsection{Mission Thread 3: [Name]}
+[Narrative.]
+
+\section{Operational Mode Summary}
+\begin{guidance}
+  The OMS allocates the system's life among operational modes for wartime and
+  peacetime usage: percentage of time in each mode and the annual usage rates.
+  These numbers size reliability requirements and sustainment analyses ---
+  they must be sponsor-validated, and every mode must sum coherently.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.3in}|p{1.3in}|p{1.4in}|}
+  \hline
+  \textbf{Operational Mode} & \textbf{Wartime \% Time} &
+  \textbf{Peacetime \% Time} & \textbf{Annual Usage Basis}\\\hline\endhead
+  [Combat operations] & [\%] & [\%] & [hours/miles/rounds per year]\\\hline
+  [Training] & [\%] & [\%] & [basis]\\\hline
+  [Transit / standby] & [\%] & [\%] & [basis]\\\hline
+  [Maintenance] & [\%] & [\%] & [basis]\\\hline
+\end{longtable}
+
+\section{Mission Profiles}
+\begin{guidance}
+  For each mission type, quantify a representative profile: duration, phases,
+  environment, and equipment usage within the mission (operating tempo, duty
+  cycles). Profiles must cover the OMS modes and give engineers the load cases
+  that drive design and the usage rates that drive the CARD and LCSP.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.0in}|p{1.3in}|p{1.2in}|p{0.9in}|}
+  \hline
+  \textbf{Mission Type} & \textbf{Duration} & \textbf{Phases} &
+  \textbf{Environment} & \textbf{Duty Cycle}\\\hline\endhead
+  [mission A] & [hours] & [ingress/on-station/egress] & [conditions] & [\% by subsystem]\\\hline
+  [mission B] & [hours] & [phases] & [conditions] & [\%]\\\hline
+\end{longtable}
+
+\section{Employment, Support, and Sustainment Concept}
+\begin{guidance}
+  Summarize how the system is deployed, crewed, maintained, and resupplied in
+  the field: basing, maintenance echelons, and expected operational
+  availability. Keep consistent with the LCSP; flag conflicts to the sponsor.
+\end{guidance}
+[Deployment, crewing, maintenance, and resupply concept.]
+
+\section{Assumptions and Constraints}
+[Operational assumptions, dependencies on other programs, and constraints
+(policy, basing, rules of engagement) that bound the concept.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Sponsor and user-representative validation obtained; PMO role limited to drafting support.
+  \item[$\square$] Mission threads trace to tasks in the validated capability document.
+  \item[$\square$] OMS mode percentages sum coherently for wartime and peacetime cases.
+  \item[$\square$] Mission profiles cover all OMS modes with quantified durations and duty cycles.
+  \item[$\square$] Threat environment cites current validated threat documents by name.
+  \item[$\square$] Consistency check against CDD/CPD, CARD, LCSP, and TEMP usage assumptions.
+\end{itemize}
+
+\begin{referencelist}
+  \item CJCSI 5123.01 series and the \emph{JCIDS Manual} (CONOPS and OMS/MP
+    expectations).
+  \item Component requirements-development guidance for CONOPS and OMS/MP.
+  \item Validated capability documents for this program (ICD/CDD/CPD).
+\end{referencelist}
+\end{document}

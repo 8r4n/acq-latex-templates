@@ -1,0 +1,158 @@
+%% TEMPLATE: Item Performance / Item Detail Specification
+%% SOURCE: MIL-STD-961E w/Change 4 (Defense and Program-Unique Specifications
+%%         Format and Content). Verified 2026-08-14.
+%% DID: DI-SESS-81879 (Item Performance); DI-SESS-81880 (Item Detail)
+\documentclass[mca]{dodacqspec}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Item Performance Specification: [Item Name]}
+\DocShortName{[ACR]-ITM-SPEC}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+\ReqPrefix{ITM}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  MIL-STD-961E fixes the six top-level sections below. Choose the flavor:
+  an \emph{Item Performance Specification} states requirements in performance
+  terms; an \emph{Item Detail Specification} adds design, material, and
+  process detail. Retitle accordingly and verify content against the DID as
+  tailored in the CDRL. Requirements use \texttt{\textbackslash req}
+  (auto-numbered ITM-0010, 0020, \dots); every Section~3 requirement must map
+  to a Section~4 method in the VCRM.
+\end{guidance}
+
+\section{Scope}
+\subsection{Identification}
+This specification establishes the performance [and detail design]
+requirements for the [item name], part of the [next-higher assembly/system].
+\subsection{Item Overview}
+\subsection{Document Overview}
+
+\section{Applicable Documents}
+\begin{guidance}
+  List only documents cited in Sections 3--5; state the order of precedence.
+\end{guidance}
+\subsection{Government Documents}
+\subsection{Non-Government Documents}
+
+\section{Requirements}
+\begin{guidance}
+  State what the item must do, not how. Every requirement carries a threshold
+  value with units and a verification method in Section~4. Mark inapplicable
+  paragraphs ``Not applicable'' rather than deleting them; verify the
+  paragraph set against MIL-STD-961E para.~5.9 as tailored in the CDRL.
+\end{guidance}
+\subsection{Item Definition}
+\subsubsection{Interface Definition}
+\req[if-mech]{The item shall mechanically interface with [next-higher
+assembly] in accordance with [ICD/drawing number].}
+\req[if-elec]{The item shall accept input power of [voltage, tolerance,
+frequency] in accordance with [MIL-STD-704 / MIL-STD-1275 / interface spec].}
+\subsubsection{Major Component List}
+\subsubsection{Government-Furnished Property}
+\subsection{Characteristics}
+\subsubsection{Performance Characteristics}
+\req[perf-primary]{The item shall [primary performance function] with
+[threshold value and units] under [specified conditions].}
+\req[perf-secondary]{The item shall [secondary performance function] within
+[value and units] of [reference condition].}
+\subsubsection{Physical Characteristics}
+\req[phys-mass]{The item mass shall not exceed [value] kg.}
+\req[phys-envelope]{The item shall fit within the envelope defined by
+[drawing number].}
+\subsubsection{Reliability}
+\req[rel-mtbf]{The item shall exhibit a mean time between failures of not
+less than [value] hours under the conditions of [reference].}
+\subsubsection{Maintainability}
+\subsubsection{Environmental Conditions}
+\req[env-ops]{The item shall meet the requirements of this specification
+during and after exposure to the environments of [MIL-STD-810 methods /
+program environmental spec].}
+\subsection{Design and Construction}
+\begin{guidance}
+  For an Item Performance Specification, constrain design only where
+  necessary (materials, parts, processes, workmanship, safety margins,
+  electromagnetic compatibility). An Item Detail Specification expands this
+  subsection with drawings, materials, and process callouts.
+\end{guidance}
+\subsubsection{Materials, Parts, and Processes}
+\subsubsection{Electromagnetic Interference/Compatibility}
+\subsubsection{Nameplates and Product Marking}
+\subsubsection{Workmanship}
+\subsubsection{Interchangeability}
+\subsubsection{Safety}
+\req[saf-design]{The item shall incorporate [safety feature] such that
+[hazard] cannot occur under [conditions].}
+\subsection{Precedence and Criticality of Requirements}
+
+\section{Verification}
+\begin{guidance}
+  Methods: I = Inspection, A = Analysis, D = Demonstration, T = Test. Describe
+  verification classes (qualification, acceptance/conformance) and conditions,
+  then map every Section~3 requirement in the VCRM. Verify against the DID as
+  tailored in the CDRL.
+\end{guidance}
+\subsection{Classes of Verification}
+\subsection{Verification Methods}
+\subsection{Verification Cross-Reference Matrix}
+\begin{longtable}{|p{1.0in}|p{2.5in}|c|c|c|c|p{0.9in}|}
+  \hline
+  \textbf{Req ID} & \textbf{Requirement Summary} &
+  \textbf{\vmI} & \textbf{\vmA} & \textbf{\vmD} & \textbf{\vmT} &
+  \textbf{Class}\\\hline\endhead
+  \reqref{if-mech}        & [summary] & X &   &   &   & [Qual]\\\hline
+  \reqref{if-elec}        & [summary] &   &   &   & X & [Qual/Accept]\\\hline
+  \reqref{perf-primary}   & [summary] &   &   &   & X & [Qual]\\\hline
+  \reqref{perf-secondary} & [summary] &   & X &   &   & [Qual]\\\hline
+  \reqref{phys-mass}      & [summary] & X &   &   &   & [Accept]\\\hline
+  \reqref{phys-envelope}  & [summary] & X &   &   &   & [Accept]\\\hline
+  \reqref{rel-mtbf}       & [summary] &   & X &   &   & [Qual]\\\hline
+  \reqref{env-ops}        & [summary] &   &   &   & X & [Qual]\\\hline
+  \reqref{saf-design}     & [summary] & X & X &   &   & [Qual]\\\hline
+\end{longtable}
+
+\section{Packaging}
+For acquisition purposes, packaging requirements are as specified in the
+contract or order ([reference MIL-STD-2073-1 tailoring if applicable]).
+
+\section{Notes}
+\begin{guidance}
+  Non-contractual information only: intended use, acquisition notes,
+  definitions, acronyms.
+\end{guidance}
+\subsection{Intended Use}
+\subsection{Definitions}
+\subsection{Acronyms}
+\begin{acronymtable}\input{dodacronyms}\end{acronymtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Six-section MIL-STD-961E structure intact; inapplicable
+    paragraphs marked ``Not applicable,'' not deleted.
+  \item[$\square$] Every requirement has a threshold value with units and one
+    ``shall.''
+  \item[$\square$] Every Section~3 requirement appears in the VCRM with at
+    least one method and verification class.
+  \item[$\square$] Section~2 lists only documents actually cited.
+  \item[$\square$] Performance vs.\ detail flavor matches the CDRL-cited DID
+    (DI-SESS-81879 vs.\ DI-SESS-81880) as tailored.
+  \item[$\square$] Distribution statement and markings verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item MIL-STD-961E w/Change 4, \emph{Defense and Program-Unique
+    Specifications Format and Content}.
+  \item DI-SESS-81879, \emph{Item Performance Specification}.
+  \item DI-SESS-81880, \emph{Item Detail Specification}.
+\end{referencelist}
+\end{document}

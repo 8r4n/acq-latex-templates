@@ -1,0 +1,119 @@
+%% TEMPLATE: Course of Action (COA) Analysis (Urgent Capability Acquisition)
+%% SOURCE: DoWI 5000.81, Urgent Capability Acquisition, 2019 (pre-development phase COA analysis). Verified 2026-08-14.
+%% DID: n/a (pathway document)
+\documentclass[uca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Urgent Need / Effort Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Course of Action Analysis}
+\DocShortName{[ACR]-COA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\Milestone{[Development Decision]}
+\PM{[Program Manager / Action Officer]}
+\PEO{[PEO / Sponsoring Office]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{COA}{Course of Action}
+  \acro{JUON}{Joint Urgent Operational Need}
+  \acro{JEON}{Joint Emergent Operational Need}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Urgency drives this analysis: DoWI 5000.81 aims to field a capability within
+  days to two years. Keep the COA analysis to what the decision authority
+  needs to pick a course and issue the development ADM --- days of effort, not
+  months.
+\end{guidance}
+
+\section{Urgent Need Summary}
+\begin{guidance}
+  Cite the validated urgent need (JUON, JEON, or Component UON), the
+  validating authority and date, the operational problem, the required
+  capability, and the time by which the capability must be in the users'
+  hands. State the quantity and theater.
+\end{guidance}
+[Validated need reference, operational problem, required capability,
+need-by date, quantity, theater.]
+
+\section{Constraints and Assumptions}
+\begin{guidance}
+  Fielding deadline, funding available (source and color), safety and
+  interoperability floors that cannot be waived, and any releasability or
+  host-nation constraints. These bound the COAs.
+\end{guidance}
+[Constraints and assumptions.]
+
+\section{Courses of Action}
+\begin{guidance}
+  Describe each viable COA in a short paragraph: what is procured or adapted
+  (existing program, GOTS/COTS, ally/FMS source, new development), the
+  fielding concept, and the support concept. Include a ``no
+  materiel/procedural'' COA where relevant. Two to four COAs is typical.
+\end{guidance}
+\subsection{COA 1 --- [name]}
+[Description.]
+\subsection{COA 2 --- [name]}
+[Description.]
+\subsection{COA 3 --- [name]}
+[Description.]
+
+\section{COA Comparison}
+\begin{guidance}
+  Compare the COAs against the urgent need. Use best-available data and say
+  so --- precision is not expected, but the basis of each entry is. Use the
+  risk-cell macros (\emph{riskL/M/H/S}) for the risk column if desired.
+\end{guidance}
+\begin{longtable}{|p{0.8in}|p{1.5in}|p{1.1in}|p{1.1in}|p{1.4in}|}
+  \hline
+  \textbf{COA} & \textbf{Capability Delivered} & \textbf{Schedule to Field} &
+  \textbf{Cost} & \textbf{Risk}\\\hline\endhead
+  COA 1 & [\% of need met; shortfalls] & [months to first unit] & [\$; funding source] & [\riskM{Moderate}: driver]\\ \hline
+  COA 2 & [capability] & [schedule] & [cost] & [\riskH{High}: driver]\\ \hline
+  COA 3 & [capability] & [schedule] & [cost] & [\riskL{Low}: driver]\\ \hline
+\end{longtable}
+
+\section{Recommendation}
+\begin{guidance}
+  State the recommended COA and why it best balances speed, capability, and
+  risk against the need-by date. Identify the decisions requested of the
+  decision authority (COA approval, funding, tailoring) and the immediate next
+  actions with owners.
+\end{guidance}
+[Recommended COA, rationale, decisions requested, next actions.]
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Urgent need citation (JUON/JEON/UON), validator, and date included.
+  \item[$\square$] Every COA is executable within the required fielding timeline or flagged.
+  \item[$\square$] Comparison table entries state their data basis.
+  \item[$\square$] Safety and interoperability floors addressed for each COA.
+  \item[$\square$] Recommendation names the decisions requested and funding source.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.81, \emph{Urgent Capability Acquisition}, 2019.
+  \item DoWD 5000.71, \emph{Rapid Fulfillment of Combatant Commander Urgent
+    Operational Needs and Other Quick Action Requirements}.
+  \item CJCSI 5123.01 (series), urgent/emergent operational need validation procedures.
+\end{referencelist}
+\end{document}

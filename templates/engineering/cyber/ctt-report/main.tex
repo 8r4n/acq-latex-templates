@@ -1,0 +1,145 @@
+%% TEMPLATE: Cyber Table Top (CTT) Exercise Report
+%% SOURCE: Cyber Table Top Guide v3.1; DoWM 5000.103. Verified 2026-08-14.
+%% DID: n/a (cyber T&E working product)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Cyber Table Top Exercise Report}
+\DocShortName{[ACR]-CTT}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[CTT facilitation team / Chief Developmental Tester]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% CTT results are normally CUI: compile with \documentclass[mca,cui]{dodacqdoc}
+
+\AddSignature{[CTT Lead]}{CTT Facilitator / Lead}{[Office]}
+\AddSignature{[CDT]}{Chief Developmental Tester}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CTT}{Cyber Table Top}
+  \acro{CVI}{Cooperative Vulnerability Identification}
+  \acro{OPFOR}{Opposing Force}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The CTT is an intellectual wargame, not a test: likelihood and effect entries
+  are structured expert judgments, and the report's chief product is the
+  prioritized list of items to carry into engineering analysis and CVI/ACD
+  events. Follow the Cyber Table Top Guide v3.1 execution process; report
+  within [30] days of the exercise while participant context is fresh.
+\end{guidance}
+
+\section{Executive Summary}
+\begin{guidance}
+  One page: exercise dates and venue, system and configuration examined, top
+  mission-impacting attack paths found, and the highest-priority follow-on
+  actions. Written for the PM and Chief Engineer.
+\end{guidance}
+
+\section{Exercise Overview}
+\subsection{Purpose and Objectives}
+\subsection{Scope and System Representation}
+\begin{guidance}
+  What was in play: system baseline/design maturity examined, operational
+  scenario and timeframe, enclaves and interfaces included, and explicit
+  exclusions. State the design artifacts the OPFOR cell worked from.
+\end{guidance}
+\subsection{Participants and Cells}
+\begin{longtable}{|p{1.5in}|p{1.9in}|p{2.2in}|}
+  \hline
+  \textbf{Cell} & \textbf{Composition} & \textbf{Role}\\\hline\endhead
+  Blue (operators/engineers) & [orgs, expertise] & [defend, describe operations]\\\hline
+  Red (OPFOR) & [orgs, cyber expertise] & [propose attacks vs.\ threads]\\\hline
+  White (facilitation) & [orgs] & [adjudicate, capture data]\\\hline
+\end{longtable}
+\subsection{Methodology}
+\begin{guidance}
+  Summarize the CTT Guide v3.1 process as executed: mission-thread walkthrough,
+  Red attack proposals, Blue response, White-cell adjudication of plausibility
+  and mission effect, and the scoring scales used for likelihood judgment and
+  mission effect. Note deviations from the Guide.
+\end{guidance}
+
+\section{Mission Threads Examined}
+\begin{longtable}{|p{0.7in}|p{2.4in}|p{2.4in}|}
+  \hline
+  \textbf{Thread} & \textbf{Description} & \textbf{Critical Dependencies Surfaced}\\\hline\endhead
+  MT-1 & [mission thread, phase, conditions] & [systems/data the thread cannot lose]\\\hline
+  MT-2 & [mission thread] & [dependencies]\\\hline
+\end{longtable}
+
+\section{Findings}
+\begin{guidance}
+  One row per adjudicated attack path. Likelihood judgment is the White cell's
+  structured expert assessment (e.g., Low/Medium/High with rationale captured
+  in the data set), not a tested probability --- say so wherever this table is
+  excerpted. Mission effect states what the operators lose, in mission terms.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{1.6in}|p{0.9in}|p{1.5in}|}
+  \hline
+  \textbf{Attack Vector} & \textbf{Mission Effect} &
+  \textbf{Likelihood Judgment} & \textbf{Recommended Action}\\\hline\endhead
+  [vector: access path and technique] & [effect on thread MT-n] & [H/M/L + basis] & [design change / analysis / CVI item]\\\hline
+  [vector] & [effect] & [judgment] & [action]\\\hline
+\end{longtable}
+\subsection{Cross-Cutting Observations}
+\begin{guidance}
+  Systemic issues spanning multiple attack paths: architecture assumptions,
+  undefended interfaces, operator workarounds, detection gaps.
+\end{guidance}
+
+\section{Prioritized Follow-On Test and Analysis Items}
+\begin{guidance}
+  The CTT's actionable output. Rank items by mission impact and tractability;
+  assign each to a destination (engineering analysis, requirement/design
+  change, CVI event, ACD objective) and an owner. These items should appear in
+  the TEMP cyber annex event scopes and the program risk register.
+\end{guidance}
+\begin{longtable}{|p{0.6in}|p{2.1in}|p{1.4in}|p{1.4in}|}
+  \hline
+  \textbf{Rank} & \textbf{Item} & \textbf{Destination} & \textbf{Owner / Due}\\\hline\endhead
+  1 & [item from finding \#] & [CVI-1 objective] & [owner, date]\\\hline
+  2 & [item] & [engineering analysis] & [owner, date]\\\hline
+  3 & [item] & [design change request] & [owner, date]\\\hline
+\end{longtable}
+
+\section{Limitations}
+\begin{guidance}
+  Fidelity limits of the exercise: design maturity, threat knowledge of the Red
+  cell, threads not examined, and how these bound the conclusions.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every finding traces to a mission thread and an adjudicated Red proposal.
+  \item[$\square$] Likelihood entries are labeled as expert judgment with recorded rationale.
+  \item[$\square$] Every high-priority finding has a follow-on item with owner and destination.
+  \item[$\square$] Follow-on items handed to the CWG for TEMP annex and risk register entry.
+  \item[$\square$] Report delivered within the post-exercise timeline in the CTT plan.
+  \item[$\square$] Markings and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item \emph{Cyber Table Top Guide}, Version 3.1.
+  \item DoWM 5000.103, \emph{Cyberspace Test and Evaluation}.
+  \item DoW, \emph{Cyber DT\&E Guidebook}, Version 3.1.
+\end{referencelist}
+\end{document}

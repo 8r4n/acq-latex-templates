@@ -1,0 +1,168 @@
+%% TEMPLATE: Data Rights Assertions and Markings Matrix
+%% SOURCE: MIL-STD-31000B, Technical Data Packages; DFARS 252.227-7013/-7014/-7017. Verified 2026-08-14.
+%% DID: n/a (DFARS 252.227-7017 assertion attachment; markings per -7013/-7014)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Data Rights Assertions and Markings Matrix}
+\DocShortName{[ACR]-RIGHTS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Contractor / Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Name]}{Authorized Official (asserting party)}{[Contractor]}
+\AddSignature{[Name]}{Contracting Officer}{[Contracting Activity]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+% ---- restrictive-legend macro: framed legend block for in-document examples --
+\newcommand\restrictivelegend[2]{\par\medskip\noindent
+  \fbox{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+    \small\centering\textbf{#1}\par\smallskip
+    \begin{flushleft}#2\end{flushleft}
+  \end{minipage}}\par\medskip}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{GPR}{Government Purpose Rights}
+  \acro{SBIR}{Small Business Innovation Research}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Two artifacts live here: (1) the DFARS 252.227-7017 assertions list ---
+  identifying technical data and computer software the contractor will deliver
+  with less than unlimited rights --- and (2) the exact restrictive legends
+  from DFARS 252.227-7013(f) and -7014(f) that must appear on those
+  deliverables. Assertions are made pre-award and updated only as the clause
+  permits; unmarked data delivered to the Government is presumed unlimited
+  rights, and nonconforming markings may be corrected or removed.
+\end{guidance}
+
+\section{Identification}
+\begin{guidance}
+  Contract/solicitation number, asserting party, and the certification
+  language of 252.227-7017(d) with the signature of a person authorized to
+  contractually obligate the asserting party.
+\end{guidance}
+Assertions submitted for [solicitation/contract number] by [asserting party],
+signed by [name, title], dated [date].
+
+\section{Assertions List (DFARS 252.227-7017)}
+\begin{guidance}
+  Column headings follow the clause verbatim. Identify data/software
+  specifically (deliverable item, document, or module --- blanket assertions
+  are rejectable). Basis examples: ``developed exclusively at private
+  expense''; ``mixed funding''; ``SBIR data''. Categories: limited rights,
+  restricted rights, government purpose rights, SBIR data rights, or
+  specifically negotiated license rights.
+\end{guidance}
+{\small
+\begin{longtable}{|p{1.7in}|p{1.3in}|p{1.2in}|p{1.5in}|}
+  \hline
+  \textbf{Technical Data / Computer Software to be Furnished with Restrictions} &
+  \textbf{Basis for Assertion} & \textbf{Asserted Rights Category} &
+  \textbf{Name of Person Asserting Restrictions}\\\hline\endhead
+  [Housing detail drawing D-100002] & [developed exclusively at private
+    expense] & [Limited rights] & [Contractor name]\\\hline
+  [Control software CSCI [name], v[X]] & [developed exclusively at private
+    expense] & [Restricted rights] & [Contractor name]\\\hline
+  [Thermal model and analysis report] & [mixed funding] & [Government purpose
+    rights, expiring [date]] & [Contractor name]\\\hline
+  [Signal processing module [name]] & [SBIR contract [number]] & [SBIR data
+    rights, protection ending [date]] & [Contractor name]\\\hline
+\end{longtable}
+}
+
+\section{Restrictive Legend Examples}
+\begin{guidance}
+  Apply the legend matching each asserted category to every deliverable
+  document, drawing, and software medium listed above; mark only the
+  restricted portions where practicable. The blocks below use the
+  \texttt{\textbackslash restrictivelegend} macro --- copy them into deliverables and fill the
+  bracketed fields. Legend text paraphrases DFARS -7013(f)/-7014(f); verify
+  wording against the clause in your contract before release.
+\end{guidance}
+
+\restrictivelegend{GOVERNMENT PURPOSE RIGHTS}{%
+  Contract No.\ [number]\\
+  Contractor Name: [name]\\
+  Contractor Address: [address]\\
+  Expiration Date: [date]\par\smallskip
+  The Government's rights to use, modify, reproduce, release, perform,
+  display, or disclose these technical data are restricted by paragraph (b)(2)
+  of the Rights in Technical Data---Noncommercial Items clause contained in
+  the above identified contract. No restrictions apply after the expiration
+  date shown above. Any reproduction of technical data or portions thereof
+  marked with this legend must also reproduce the markings.}
+
+\restrictivelegend{LIMITED RIGHTS}{%
+  Contract No.\ [number]\\
+  Contractor Name: [name]\\
+  Contractor Address: [address]\par\smallskip
+  The Government's rights to use, modify, reproduce, release, perform,
+  display, or disclose these technical data are restricted by paragraph (b)(3)
+  of the Rights in Technical Data---Noncommercial Items clause contained in
+  the above identified contract. Any reproduction of technical data or
+  portions thereof marked with this legend must also reproduce the markings.
+  Any person, other than the Government, who has been provided access to such
+  data must promptly notify the above named Contractor.}
+
+\restrictivelegend{RESTRICTED RIGHTS}{%
+  Contract No.\ [number]\\
+  Contractor Name: [name]\\
+  Contractor Address: [address]\par\smallskip
+  The Government's rights to use, modify, reproduce, release, perform,
+  display, or disclose this software are restricted by paragraph (b)(3) of the
+  Rights in Noncommercial Computer Software and Noncommercial Computer
+  Software Documentation clause contained in the above identified contract.
+  Any reproduction of computer software or portions thereof marked with this
+  legend must also reproduce the markings.}
+
+\section{Markings Application Matrix}
+\begin{guidance}
+  Map each asserted item to the legend applied and where it is placed (title
+  block, cover page, source file headers, media label). TDP drawings carry
+  legends in or adjacent to the title block per ASME Y14.100 practices.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{1.5in}|p{2.5in}|}
+  \hline
+  \textbf{Deliverable} & \textbf{Legend} & \textbf{Placement}\\\hline\endhead
+  [D-100002] & [Limited rights] & [adjacent to title block, each sheet]\\\hline
+  [CSCI [name] source] & [Restricted rights] & [file headers and media label]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Every assertion identifies data/software at deliverable-item granularity, not blanket claims.
+  \item[$\square$] Basis and category are internally consistent (e.g., mixed funding cannot yield limited rights).
+  \item[$\square$] Assertions list signed by a person authorized to obligate the asserting party.
+  \item[$\square$] Every asserted deliverable carries the matching legend, exactly as worded in the contract clause.
+  \item[$\square$] GPR expiration dates computed (default five years from contract execution unless negotiated).
+  \item[$\square$] No restrictive legends on data the Government holds with unlimited rights.
+\end{itemize}
+
+\begin{referencelist}
+  \item DFARS 252.227-7017, \emph{Identification and Assertion of Use, Release,
+    or Disclosure Restrictions}.
+  \item DFARS 252.227-7013, \emph{Rights in Technical Data---Noncommercial Items}.
+  \item DFARS 252.227-7014, \emph{Rights in Noncommercial Computer Software and
+    Noncommercial Computer Software Documentation}.
+  \item MIL-STD-31000B, \emph{Technical Data Packages}.
+\end{referencelist}
+\end{document}

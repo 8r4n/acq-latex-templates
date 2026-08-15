@@ -1,0 +1,129 @@
+%% TEMPLATE: Technical Performance Measures (TPM) Status Report
+%% SOURCE: DoW Systems Engineering Guidebook (Feb 2022), measures/TPM guidance; DoWI 5000.88. Verified 2026-08-14.
+%% DID: n/a (program status report; format per SEP measurement section)
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Technical Performance Measures Status Report}
+\DocShortName{[ACR]-TPM}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Reporting Period]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Chief Engineer / Lead Systems Engineer]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Lead Systems Engineer]}{Lead Systems Engineer}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{TPM}{Technical Performance Measure}
+  \acro{CTP}{Critical Technical Parameter}
+  \acro{MOE}{Measure of Effectiveness}
+  \acro{MOP}{Measure of Performance}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Reporting period, design baseline, and purpose: give decision-makers early
+  warning of technical requirements at risk. State where the TPM set is
+  defined (SEP measurement section) and the reporting cadence. Reviewers look
+  for consistency between this report, the SEP TPM set, and TEMP CTPs.
+\end{guidance}
+
+\section{TPM Set and Traceability}
+\begin{guidance}
+  Describe how each TPM traces to a KPP, KSA, or other critical requirement,
+  and why the set is sufficient to reveal technical risk (coverage of
+  performance, weight/power/margin budgets, software, reliability). Note TPMs
+  added or retired this period, with rationale.
+\end{guidance}
+
+\section{Measurement Methodology}
+\begin{guidance}
+  For each TPM: the planned-value profile over time, current basis of
+  measurement (estimate, analysis, model, prototype test, qualification test),
+  tolerance band, and margin definition (typically current value vs.\ threshold
+  as a percentage). Basis maturity should increase as the design matures.
+\end{guidance}
+
+\section{TPM Status Summary}
+\begin{guidance}
+  One row per TPM. Trend is against the planned profile over the last
+  [n] periods. Any TPM outside its tolerance band or with negative margin gets
+  a narrative in Section~\ref{sec:offtrack}. Shade the status cell with the
+  risk macros (\texttt{\textbackslash riskL} on track, \texttt{\textbackslash
+  riskM} watch, \texttt{\textbackslash riskH} off track, \texttt{\textbackslash
+  riskS} threshold breach).
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{0.7in}|p{0.6in}|p{0.7in}|p{0.6in}|p{0.6in}|p{0.8in}|}
+  \hline \textbf{Measure} & \textbf{Threshold} & \textbf{Goal} &
+  \textbf{Current} & \textbf{Trend} & \textbf{Margin} & \textbf{Status}\\\hline\endhead
+  [TPM name, units] & [value] & [value] & [value, basis] & [up/flat/down] &
+  [\%] & \riskL{[on track]}\\\hline
+  [TPM name, units] & [value] & [value] & [value, basis] & [down] &
+  [$-$\%] & \riskH{[off track]}\\\hline
+\end{longtable}
+
+\section{Off-Track TPM Narratives}\label{sec:offtrack}
+\begin{guidance}
+  Repeat the subsection below for every TPM shaded watch or worse. Reviewers
+  expect a cause, a recovery plan with dates, and the decision point at which
+  descoping or requirement relief must be requested if recovery fails.
+\end{guidance}
+\subsection{[TPM Name]}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Current vs.\ plan:} [value vs.\ planned profile point]
+  \item \textbf{Root cause:} [driver]
+  \item \textbf{Recovery plan:} [actions, owners, dates]
+  \item \textbf{Margin burn-down:} [remaining margin and projected trajectory]
+  \item \textbf{Decision point:} [event/date at which alternatives must be invoked]
+\end{itemize}
+
+\section{Margin Management}
+\begin{guidance}
+  Summarize allocation and consumption of key budgets (mass, power, thermal,
+  throughput, latency, reserve). Show who owns each margin and the release
+  criteria for contingency.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{1in}|p{1in}|p{1in}|p{1.2in}|}
+  \hline \textbf{Budget} & \textbf{Allocation} & \textbf{Current Estimate} &
+  \textbf{Margin Held} & \textbf{Owner}\\\hline\endhead
+  [mass/power/etc.] & [value] & [value] & [value, \%] & [org]\\\hline
+\end{longtable}
+
+\section{Actions and Outlook}
+\begin{guidance}
+  Consolidated action list from the off-track narratives and the projected TPM
+  posture at the next major event (review, test, milestone).
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] TPM set matches the current SEP; additions/retirements documented.
+  \item[$\square$] Every TPM shows its measurement basis (estimate/analysis/test) and date.
+  \item[$\square$] Every watch/off-track TPM has a narrative with recovery plan and decision point.
+  \item[$\square$] Margins reconcile with the current mass/power/performance budgets.
+  \item[$\square$] Status colors consistent with the stated tolerance-band criteria.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW, \emph{Systems Engineering Guidebook}, February 2022.
+  \item DoWI 5000.88, \emph{Engineering of Defense Systems}.
+  \item ISO/IEC/IEEE 15288 and INCOSE \emph{Systems Engineering Handbook}
+    (measurement process references).
+\end{referencelist}
+\end{document}

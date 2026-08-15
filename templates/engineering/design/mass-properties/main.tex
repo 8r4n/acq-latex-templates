@@ -1,0 +1,161 @@
+%% TEMPLATE: Mass Properties Report
+%% SOURCE: SAWE RP A-3 (Mass Properties Reporting recommended practice);
+%%         SAWE-STD-C23 mass properties control practice. Verified 2026-08-14.
+%% DID: n/a (program-unique CDRL; insert the mass-properties DID cited in
+%%      your CDRL)
+\documentclass[mca]{dodacqdoc}
+\ProgramName{[Program Name]}\ProgramAcronym{[ACR]}
+\DocTitle{Mass Properties Report: [Vehicle/System Name]}
+\DocShortName{[ACR]-MPR}
+\DocVersion{0.1 (Draft)}\DocDate{\today}
+\PM{[PM]}\PEO{[PEO]}\Component{[Component]}\PreparedBy{[Org]}\POC{[POC]}
+\DistributionStatement{A}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CG}{Center of Gravity}
+  \acro{MGA}{Mass Growth Allowance}
+  \acro{SAWE}{Society of Allied Weight Engineers}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  Periodic status report of mass, CG, and inertia against allocations, in the
+  style of SAWE RP A-3. State the reporting basis up front: coordinate
+  system, mass maturity codes (estimated/calculated/actual), and the MGA and
+  margin policy per the program mass properties control plan. Verify content
+  against the DID as tailored in the CDRL.
+\end{guidance}
+
+\section{Introduction}
+\subsection{Purpose and Reporting Period}
+\subsection{Configuration Reported}
+State the design baseline (drawing/model release, change cutoff date) this
+report reflects.
+\subsection{Conventions}
+\begin{guidance}
+  Coordinate system origin and axes, units, maturity/basis codes
+  (E = estimated, C = calculated, A = actual/weighed), and the definitions of
+  MGA and margin used below.
+\end{guidance}
+
+\section{Referenced Documents}
+
+\section{Mass Properties Status Summary}
+\begin{guidance}
+  The one-table answer: current predicted mass versus allocation/not-to-exceed
+  value, with remaining margin. Flag any breach immediately with the recovery
+  plan reference.
+\end{guidance}
+\begin{longtable}{|p{1.6in}|p{1.1in}|p{1.1in}|p{1.0in}|p{0.9in}|}
+  \hline
+  \textbf{Quantity} & \textbf{Current Basic} & \textbf{Predicted
+  (incl.\ MGA)} & \textbf{Allocation / NTE} & \textbf{Margin}\\\hline\endhead
+  [Total mass, kg] & [value] & [value] & [value] & [value / \%]\\\hline
+  [CG X, mm] & [value] & [value] & [limit range] & [value]\\\hline
+  [CG Y, mm] & [value] & [value] & [limit range] & [value]\\\hline
+  [CG Z, mm] & [value] & [value] & [limit range] & [value]\\\hline
+\end{longtable}
+
+\section{Mass Summary by WBS Element}
+\begin{guidance}
+  Roll-up to the WBS level required by the CDRL (typically level 3--4).
+  Basis column shows percent of the element's mass that is estimated,
+  calculated, or actual --- the maturity signal reviewers track over time.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{1.5in}|p{0.8in}|p{1.0in}|p{0.7in}|p{0.9in}|}
+  \hline
+  \textbf{WBS} & \textbf{Element} & \textbf{Basic Mass} &
+  \textbf{Basis (E/C/A \%)} & \textbf{MGA \%} &
+  \textbf{Predicted Mass}\\\hline\endhead
+  [1.1] & [structure] & [kg] & [10/60/30] & [\%] & [kg]\\\hline
+  [1.2] & [propulsion] & [kg] & [E/C/A] & [\%] & [kg]\\\hline
+  [1.3] & [electrical power] & [kg] & [E/C/A] & [\%] & [kg]\\\hline
+  [1.4] & [avionics] & [kg] & [E/C/A] & [\%] & [kg]\\\hline
+  [1.5] & [payload] & [kg] & [E/C/A] & [\%] & [kg]\\\hline
+  \multicolumn{2}{|l|}{\textbf{Total}} & \textbf{[kg]} & &
+    & \textbf{[kg]}\\\hline
+\end{longtable}
+
+\section{Center of Gravity and Inertia}
+\begin{guidance}
+  Report per required mass condition (e.g., empty, operating, fully loaded).
+  State whether products of inertia are about the CG and the sign
+  convention.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{1.5in}|p{1.5in}|p{1.5in}|}
+  \hline
+  \textbf{Quantity} & \textbf{[Condition 1: empty]} &
+  \textbf{[Condition 2: operating]} & \textbf{[Condition 3: full]}\\\hline\endhead
+  [Mass, kg] & [value] & [value] & [value]\\\hline
+  [CG X/Y/Z, mm] & [x, y, z] & [x, y, z] & [x, y, z]\\\hline
+  [$I_{xx}$, kg\,m$^2$] & [value] & [value] & [value]\\\hline
+  [$I_{yy}$, kg\,m$^2$] & [value] & [value] & [value]\\\hline
+  [$I_{zz}$, kg\,m$^2$] & [value] & [value] & [value]\\\hline
+  [$I_{xy}/I_{xz}/I_{yz}$] & [values] & [values] & [values]\\\hline
+\end{longtable}
+
+\section{Margin and Growth Tracking History}
+\begin{guidance}
+  Trend of predicted mass and remaining margin at each reporting event ---
+  the early-warning chart for mass breaches. Explain step changes (scope
+  adds, maturation, weight-reduction actions).
+\end{guidance}
+\begin{longtable}{|p{1.0in}|p{1.3in}|p{1.0in}|p{0.9in}|p{1.8in}|}
+  \hline
+  \textbf{Date / Event} & \textbf{Predicted Mass} & \textbf{Allocation} &
+  \textbf{Margin \%} & \textbf{Change Driver}\\\hline\endhead
+  [SRR] & [kg] & [kg] & [\%] & [initial allocation]\\\hline
+  [PDR] & [kg] & [kg] & [\%] & [maturation of structure estimate]\\\hline
+  [CDR] & [kg] & [kg] & [\%] & [ECP-xxx scope add]\\\hline
+  [this report] & [kg] & [kg] & [\%] & [driver]\\\hline
+\end{longtable}
+
+\section{Changes Since Last Report}
+\begin{longtable}{|p{1.0in}|p{2.2in}|p{1.0in}|p{1.4in}|}
+  \hline
+  \textbf{WBS} & \textbf{Change Description} & \textbf{Delta Mass} &
+  \textbf{Authority}\\\hline\endhead
+  [1.4] & [change] & [+/$-$ kg] & [ECP/drawing change]\\\hline
+\end{longtable}
+
+\section{Uncertainty and Risk}
+\begin{guidance}
+  Mass items at risk, potential growth not yet in the estimate, and planned
+  weight-reduction actions with expected savings and decision dates.
+\end{guidance}
+
+\section{Conclusions}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Detailed Mass Properties Listing}
+\begin{guidance}
+  Part-level or next-level-down listing as required by the CDRL (often
+  delivered as an electronic attachment in the SAWE-standard format).
+\end{guidance}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Content and WBS reporting level verified against the DID
+    as tailored in the CDRL.
+  \item[$\square$] Configuration cutoff date stated; report reflects all
+    approved changes to that date.
+  \item[$\square$] WBS roll-up sums to the totals in the status summary.
+  \item[$\square$] Basis (E/C/A) percentages and MGA applied per the mass
+    properties control plan.
+  \item[$\square$] History table updated; step changes explained.
+  \item[$\square$] Any negative margin carries a recovery plan reference.
+\end{itemize}
+
+\begin{referencelist}
+  \item SAWE RP A-3, \emph{Mass Properties Reporting} (current issue).
+  \item SAWE-STD-C23, \emph{Standard for Mass Properties Control}.
+  \item [Program Mass Properties Control Plan].
+\end{referencelist}
+\end{document}

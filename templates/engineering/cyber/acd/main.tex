@@ -1,0 +1,166 @@
+%% TEMPLATE: Adversarial Cybersecurity DT&E (ACD) Plan and Report Shell
+%% SOURCE: DoW Cyber DT&E Guidebook v3.1; DoWM 5000.103. Verified 2026-08-14.
+%% DID: n/a (cyber T&E working product)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Adversarial Cybersecurity DT\&E Plan and Report}
+\DocShortName{[ACR]-ACD}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Cyber DT\&E team / Chief Developmental Tester]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% ACD results are normally CUI or higher: compile with \documentclass[mca,cui]{dodacqdoc}
+% and confirm the classification of threat-portrayal detail before drafting.
+
+\AddSignature{[ACD Team Lead]}{Adversarial Assessment Team Lead}{[Office]}
+\AddSignature{[CDT]}{Chief Developmental Tester}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{ACD}{Adversarial Cybersecurity DT\&E}
+  \acro{CVI}{Cooperative Vulnerability Identification}
+  \acro{VOLT}{Validated Online Lifecycle Threat}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  ACD portrays a validated threat against a production-representative system
+  to assess mission effect before operational test. It follows CVI: known
+  vulnerabilities should be fixed or consciously carried. Part~I is the plan;
+  Part~II the report shell. Trusted agents, white-cell control, and halt
+  criteria must be settled in writing before execution.
+\end{guidance}
+
+\part{Test Plan}
+
+\section{Purpose and Objectives}
+\begin{guidance}
+  State the decision supported (e.g., OT readiness, fielding) and the
+  evaluation questions: can the portrayed adversary gain access, create
+  mission effects, and evade detection/response? Objectives should trace to
+  the TEMP cyber annex evaluation framework and CVI residuals.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{2.9in}|p{2.1in}|}
+  \hline
+  \textbf{Obj.} & \textbf{Evaluation Question} & \textbf{Data / Measure}\\\hline\endhead
+  ACD-O1 & [access via surface element X?] & [measure]\\\hline
+  ACD-O2 & [mission effect on thread MT-n?] & [measure]\\\hline
+  ACD-O3 & [detect/respond performance?] & [time to detect, response actions]\\\hline
+\end{longtable}
+
+\section{Threat Portrayal}
+\begin{guidance}
+  Reference the validated threat baseline (VOLT report, DIA modules) by
+  version and date --- do not invent adversary capability. Specify the
+  adversary tier portrayed, permitted tradecraft and tools, initial access
+  assumptions (and their justification from the threat product), and explicit
+  limits of the portrayal. Where the team cannot represent the validated
+  threat, record the shortfall as a test limitation up front.
+\end{guidance}
+\begin{longtable}{|p{1.8in}|p{3.9in}|}
+  \hline
+  \textbf{Element} & \textbf{Portrayal}\\\hline\endhead
+  Validated threat reference & [VOLT ver/date; module]\\\hline
+  Adversary tier portrayed & [tier; rationale]\\\hline
+  Initial access assumption & [assumed foothold; threat-product basis]\\\hline
+  Permitted tradecraft & [categories permitted / prohibited]\\\hline
+  Portrayal shortfalls & [capability not represented; impact on conclusions]\\\hline
+\end{longtable}
+
+\section{Scope, Environment, and Rules of Engagement}
+\begin{guidance}
+  System configuration under test and its production representativeness; test
+  environment (range/testbed) and instrumentation; trusted-agent list; halt
+  criteria; deconfliction with real-world defenders; and data handling for
+  adversarial findings. Written ROE approval is required before execution.
+\end{guidance}
+\subsection{Configuration Under Test}
+\subsection{Rules of Engagement and Trusted Agents}
+\subsection{Halt Criteria and Safety}
+
+\section{Events and Schedule}
+\begin{longtable}{|p{1.0in}|p{1.1in}|p{2.0in}|p{1.5in}|}
+  \hline
+  \textbf{Event / Phase} & \textbf{Dates} & \textbf{Activity} & \textbf{Objectives}\\\hline\endhead
+  Setup / pilot & [dates] & [instrumentation checkout] & [---]\\\hline
+  Execution & [dates] & [adversarial operations] & [ACD-O1..O3]\\\hline
+  Hot wash / out-brief & [dates] & [preliminary results to PM] & [---]\\\hline
+\end{longtable}
+
+\part{Test Report}
+
+\section{Execution Summary}
+\begin{guidance}
+  Portrayal actually achieved vs.\ planned, environment and ROE deviations,
+  and coverage of objectives. State plainly where the portrayal fell short of
+  the validated threat.
+\end{guidance}
+
+\section{Findings}
+\begin{guidance}
+  Chronicle what the adversarial team achieved: access obtained, persistence,
+  lateral movement, and the defensive response observed. Tie each finding to
+  the objective and the attack surface element exercised.
+\end{guidance}
+\begin{longtable}{|p{0.6in}|p{1.9in}|p{1.4in}|p{1.6in}|}
+  \hline
+  \textbf{ID} & \textbf{Activity and Result} & \textbf{Objective / Surface} &
+  \textbf{Detection / Response Observed}\\\hline\endhead
+  ACD-001 & [what was attempted and achieved] & [ACD-O1; element] & [detected? response?]\\\hline
+  ACD-002 & [activity] & [objective] & [observed response]\\\hline
+\end{longtable}
+
+\section{Mission-Effect Assessment}
+\begin{guidance}
+  The core of the report: for each mission thread, what the demonstrated
+  adversary activity does to the mission --- degraded, denied, manipulated, or
+  no effect --- with the operational conditions under which the effect holds.
+  Distinguish demonstrated effects from extrapolated ones, and state residual
+  risk to the decision supported.
+\end{guidance}
+\begin{longtable}{|p{0.9in}|p{1.7in}|p{1.4in}|p{1.5in}|}
+  \hline
+  \textbf{Thread} & \textbf{Effect (Demonstrated / Extrapolated)} &
+  \textbf{Conditions} & \textbf{Operational Impact}\\\hline\endhead
+  MT-1 & [effect; basis] & [conditions] & [impact statement]\\\hline
+\end{longtable}
+
+\section{Conclusions and Recommendations}
+\begin{guidance}
+  Answers to the evaluation questions, corrective actions with owners,
+  recommendations to the OT agency, and items for the POA\&M or risk register.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Threat portrayal traces to a validated threat product by version and date.
+  \item[$\square$] Portrayal shortfalls documented as limitations in both plan and report.
+  \item[$\square$] ROE, trusted agents, and halt criteria approved in writing before execution.
+  \item[$\square$] Every finding maps to an objective; every objective is dispositioned.
+  \item[$\square$] Mission effects labeled demonstrated vs.\ extrapolated.
+  \item[$\square$] Markings verified --- adversarial detail often classifies higher than CUI.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoW, \emph{Cyber DT\&E Guidebook}, Version 3.1.
+  \item DoWM 5000.103, \emph{Cyberspace Test and Evaluation}.
+  \item DoWI 5000.89, \emph{Test and Evaluation}.
+\end{referencelist}
+\end{document}

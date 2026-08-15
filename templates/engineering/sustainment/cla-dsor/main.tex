@@ -1,0 +1,140 @@
+%% TEMPLATE: Core Logistics Analysis / Depot Source of Repair (CLA/DSOR) Determination
+%% SOURCE: 10 U.S.C. 2464 (core logistics capabilities); DoWI 4151.20 (Depot Maintenance Core Capabilities Determination Process); DoWI 4151.24. Verified 2026-08-14.
+%% DID: n/a (statutory analysis; format per Component DSOR process)
+\documentclass[mca]{dodacqdoc}
+
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Core Logistics Analysis and Depot Source of Repair Determination}
+\DocShortName{[ACR]-CLA}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]} \PEO{[PEO]} \Component{[Component]}
+\PreparedBy{[Product Support Manager / Depot Maintenance Activity]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+
+\AddSignature{[Product Support Manager]}{Product Support Manager}{[Org]}
+\AddSignature{[Program Manager]}{Program Manager}{[Org]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{CLA}{Core Logistics Analysis}
+  \acro{DSOR}{Depot Source of Repair}
+  \acro{DLH}{Direct Labor Hours}
+  \acro{CITE}{Center of Industrial and Technical Excellence}
+\end{acronymtable}
+\startmainmatter
+
+\section{Introduction}
+\begin{guidance}
+  Purpose and the decisions supported: the statutory core determination
+  (10 U.S.C. 2464) and the DSOR assignment for depot-level workload. State the
+  program phase and the requirement (per DoWI 4151.20 and Component policy) to
+  complete the core analysis in time to establish capability within four years
+  of IOC. Reviewers check that this analysis is coordinated with the LCSP and
+  the LORA.
+\end{guidance}
+
+\section{Statutory and Policy Framework}
+\begin{guidance}
+  Summarize applicability: 10 U.S.C. 2464 (core capability and workload
+  sustainment), 2466 (50/50 limitation on contract depot maintenance), 2469
+  (public-private competition thresholds), and DoWI 4151.20 methodology. Note
+  any approved waivers.
+\end{guidance}
+
+\section{Core Determination Methodology}
+\begin{guidance}
+  Describe how core requirements were computed: mapping of the system to Joint
+  Chiefs of Staff contingency scenarios, identification of core-designated
+  weapon systems/equipment, and translation of sustaining workload into DLH by
+  work breakdown category, per the DoWI 4151.20 biennial core process.
+\end{guidance}
+
+\section{Core Determination}
+\begin{longtable}{|p{1.5in}|p{0.8in}|p{1.5in}|p{1.7in}|}
+  \hline \textbf{System / Subsystem} & \textbf{Core? (Y/N)} &
+  \textbf{Basis} & \textbf{Capability Site / Status}\\\hline\endhead
+  [system or commodity group] & [Y/N] & [JCS scenario mapping / not
+  contingency-tasked] & [depot, in place by (date)]\\\hline
+\end{longtable}
+\begin{guidance}
+  Every "Y" row must show where and by when organic capability will exist;
+  every "N" row needs the rationale (e.g., commercial item exemption, special
+  access, no JCS scenario tasking).
+\end{guidance}
+
+\section{Depot Workload Estimates}
+\begin{guidance}
+  Projected depot-level workload in DLH by fiscal year and workload type
+  (overhaul, repair, software maintenance), with the fleet size and op tempo
+  assumptions. These figures feed the biennial core report and 50/50
+  projections.
+\end{guidance}
+\begin{longtable}{|p{1.5in}|p{0.9in}|p{0.9in}|p{0.9in}|p{1.2in}|}
+  \hline \textbf{Workload} & \textbf{FY[+2] DLH} & \textbf{FY[+4] DLH} &
+  \textbf{FY[+6] DLH} & \textbf{Assumptions}\\\hline\endhead
+  [commodity/system] & [hours] & [hours] & [hours] & [fleet, op tempo]\\\hline
+\end{longtable}
+
+\section{DSOR Decision Summary}
+\begin{guidance}
+  For each depot-level workload: candidate sources considered (organic depots
+  including CITE designations, interservice, commercial), evaluation results,
+  and the approved/proposed assignment with the approval authority and date.
+  Interservice review must be documented where applicable.
+\end{guidance}
+\begin{longtable}{|p{1.3in}|p{1.3in}|p{1.1in}|p{1.1in}|p{1in}|}
+  \hline \textbf{Workload} & \textbf{Sources Considered} &
+  \textbf{Assignment} & \textbf{Approval / Date} & \textbf{Stand-up Date}\\\hline\endhead
+  [item/commodity] & [depot(s), commercial] & [organic depot X / contract] &
+  [authority, date] & [date]\\\hline
+\end{longtable}
+
+\section{Organic/Commercial Mix and 50/50 Impact}
+\begin{guidance}
+  Show the projected split of depot maintenance funding between public and
+  private sources for this program and the impact on the Component's 50/50
+  posture. Identify partnering arrangements (public-private partnerships,
+  workshare).
+\end{guidance}
+
+\section{Implementation and Risks}
+\begin{guidance}
+  Actions required to establish capability by the statutory timeline: technical
+  data and rights, support equipment, facilities, workforce training, and
+  funding by year. Identify risks to the four-years-after-IOC capability date
+  and mitigation.
+\end{guidance}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Core determinations trace to JCS scenario tasking; exemptions documented.
+  \item[$\square$] Organic capability dates satisfy the four-years-after-IOC requirement.
+  \item[$\square$] Workload estimates consistent with LORA results and fleet plans.
+  \item[$\square$] DSOR assignments show approval authority and interservice review where required.
+  \item[$\square$] 50/50 impact coordinated with the Component depot maintenance office.
+  \item[$\square$] Technical data rights needed for organic repair are on contract.
+\end{itemize}
+
+\begin{referencelist}
+  \item 10 U.S.C. \S\S 2464, 2466, 2469 (depot maintenance statutes).
+  \item DoWI 4151.20, \emph{Depot Maintenance Core Capabilities Determination
+    Process}.
+  \item DoWI 4151.24, \emph{Depot Source of Repair (DSOR) Determination
+    Process}.
+\end{referencelist}
+\end{document}

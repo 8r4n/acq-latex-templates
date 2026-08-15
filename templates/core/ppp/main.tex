@@ -1,0 +1,164 @@
+%% TEMPLATE: Program Protection Plan (PPP)
+%% SOURCE: PPP Outline & Guidance v2.0, OUSD(R&E) (https://aaf.dau.edu/storage/2025/11/PPP-OG-v2.0.pdf); DoWI 5000.83. Verified 2026-08-14.
+%% DID: n/a (milestone/statutory document)
+\documentclass[mca]{dodacqdoc}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Program Protection Plan}
+\DocShortName{[ACR]-PPP}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Milestone/Decision Point]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{D}
+% PPPs are normally CUI at minimum: compile with \documentclass[mca,cui]{dodacqdoc}
+% and set: \CUIControlledBy{...} \CUICategory{CTI} \CUIDissem{FEDCON}
+
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\AddSignature{[PEO]}{Program Executive Officer}{[PEO]}
+\AddSignature{[MDA]}{Milestone Decision Authority}{[Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{AT}{Anti-Tamper}
+  \acro{CA}{Criticality Analysis}
+  \acro{CPI}{Critical Program Information}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  This template follows the PPP Outline \& Guidance v2.0. Verify the outline
+  against the current version on the AAF guidebooks page before submission;
+  headings below must not be renumbered or removed --- mark inapplicable
+  sections ``Not applicable'' with rationale.
+\end{guidance}
+
+\section{Introduction}
+\begin{guidance}
+  State the document's purpose, the program protection goal (what technology,
+  components, and information must be protected and why), and how this PPP will
+  be used day-to-day, not just at milestones. Reviewers look for evidence the
+  PPP is an active management tool.
+\end{guidance}
+
+\subsection{Technology and Program Protection Summary}
+\subsection{Program Information}
+\begin{guidance}
+  Program description, pathway, phase, key schedule events, and contracting
+  approach relevant to protection (e.g., which CDRLs flow protection
+  requirements to contractors).
+\end{guidance}
+
+\section{Critical Program Information and Critical Components}
+\subsection{Identification Methodology}
+\begin{guidance}
+  Describe how CPI and mission-critical functions/components were identified
+  (criticality analysis process, participants, tools) and the update cadence.
+  The full Criticality Analysis is Appendix~\ref{app:ca}.
+\end{guidance}
+\subsection{CPI and Critical Components Summary}
+\begin{longtable}{|p{1.4in}|p{1.6in}|p{1.3in}|p{1.5in}|}
+  \hline
+  \textbf{CPI / Component} & \textbf{Location / Platform} &
+  \textbf{Inherited / Organic} & \textbf{Protection Approach}\\\hline\endhead
+  [item] & [where] & [origin] & [countermeasure set]\\\hline
+\end{longtable}
+
+\section{Threats, Vulnerabilities, and Countermeasures}
+\subsection{Threat Assessment}
+\begin{guidance}
+  Summarize the threat products used (e.g., Validated Online Lifecycle Threat)
+  and the specific threat vectors to CPI and critical components.
+\end{guidance}
+\subsection{Vulnerability Assessment}
+\subsection{Countermeasure Selection and Implementation}
+\begin{guidance}
+  Map each CPI/critical component to selected countermeasures (AT, exportability
+  features, cybersecurity controls, SCRM mitigations, secure design). Include
+  cost/schedule impacts and residual risk.
+\end{guidance}
+
+\section{Anti-Tamper}
+\begin{guidance}
+  Summarize the AT concept and evaluation status; the AT Plan itself is
+  Appendix~\ref{app:at} (often published separately at higher classification ---
+  reference it if so).
+\end{guidance}
+
+\section{Cybersecurity}
+\begin{guidance}
+  Summarize how the program addresses cybersecurity across the lifecycle: RMF
+  authorization strategy, cyber T\&E integration (DoWM 5000.103), and secure
+  software practices. The Cybersecurity Strategy is Appendix~\ref{app:css}.
+\end{guidance}
+
+\section{Supply Chain Risk Management}
+\begin{guidance}
+  Describe SCRM processes: supplier illumination, DMEA/trusted-foundry use for
+  ASICs, counterfeit prevention, and flow-down requirements. Detail in
+  Appendix~\ref{app:scrm}.
+\end{guidance}
+
+\section{Hardware and Software Assurance}
+\begin{guidance}
+  Development environment protections, secure coding and code-analysis
+  requirements, SBOM expectations, and hardware assurance measures.
+\end{guidance}
+
+\section{Foreign Involvement and Exportability}
+\begin{guidance}
+  Foreign participation (cooperative development, FMS potential), TSFD
+  decisions, and planned acquisition exportability features.
+\end{guidance}
+
+\section{Program Protection Management}
+\subsection{Roles, Responsibilities, and Resources}
+\subsection{Protection Requirements in Contracts}
+\begin{guidance}
+  Identify the SOW paragraphs and CDRLs that levy protection requirements on
+  contractors, and how compliance is verified.
+\end{guidance}
+\subsection{PPP Update Plan}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Criticality Analysis}\label{app:ca}
+\input{appendix-ca}
+\section{Anti-Tamper Plan Summary}\label{app:at}
+\input{appendix-at}
+\section{Cybersecurity Strategy}\label{app:css}
+\input{appendix-css}
+\section{Supply Chain Risk Management Detail}\label{app:scrm}
+\input{appendix-scrm}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Outline matches current PPP O\&G version (check AAF change log).
+  \item[$\square$] Every CPI/critical component maps to at least one countermeasure.
+  \item[$\square$] Criticality Analysis is current within the last program event.
+  \item[$\square$] Cybersecurity Strategy appendix coordinated with the CISO/AO.
+  \item[$\square$] Contract flow-down table matches the current CDRL list.
+  \item[$\square$] Markings: CUI banner, designation block, and distribution statement verified.
+\end{itemize}
+
+\begin{referencelist}
+  \item DoWI 5000.83, \emph{Technology and Program Protection to Maintain
+    Technological Advantage}.
+  \item OUSD(R\&E), \emph{Program Protection Plan Outline \& Guidance}, Version 2.0.
+  \item OUSD(R\&E), \emph{Technology and Program Protection Guidebook}.
+\end{referencelist}
+\end{document}
