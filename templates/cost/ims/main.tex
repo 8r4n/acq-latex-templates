@@ -1,0 +1,267 @@
+%% TEMPLATE: Integrated Master Schedule (IMS) with Gantt visualization
+%% SOURCE: OUSD(A&S)/DoW Integrated Master Plan and Integrated Master Schedule Preparation and Use Guide. Verified 2026-09-26.
+%% DID: DI-MGMT-81861B (IPMDAR schedule component)
+\documentclass[mca]{dodacqdoc}
+
+% --- landscape-page and Gantt support (kept local; not preloaded by class) ----
+\usepackage{pdflscape}
+\usepackage{pgfgantt}
+
+% ------------------------- program metadata (edit) ---------------------------
+\ProgramName{[Program Name]}
+\ProgramAcronym{[ACR]}
+\DocTitle{Integrated Master Schedule}
+\DocShortName{[ACR]-IMS}
+\DocVersion{0.1 (Draft)}
+\DocDate{\today}
+\ACAT{[ACAT Level]}
+\Milestone{[Contract / phase covered]}
+\PM{[Program Manager]}
+\PEO{[PEO]}
+\Component{[Component]}
+\PreparedBy{[Program Office or Contractor]}
+\POC{[Name, office, email, phone]}
+\DistributionDetails{[reason]}{[date]}{[controlling office]}
+\DistributionStatement{C}
+
+\AddSignature{[Program Analyst / Scheduler]}{Program Analyst / Scheduler}{[Program Office]}
+\AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
+\AddSignature{[Program Manager]}{Program Manager}{[Program Office]}
+\ChangeRecord{0.1}{\today}{Initial draft}{[Author]}
+
+\begin{document}
+\maketitlepage
+\startfrontmatter
+\makesignaturepage
+\makerecordofchanges
+\tableofcontents
+\begin{acronymtable}
+  \input{dodacronyms}
+  \acro{IMP}{Integrated Master Plan}
+  \acro{IMS}{Integrated Master Schedule}
+  \acro{IPMDAR}{Integrated Program Management Data and Analysis Report}
+  \acro{LOE}{Level of Effort}
+  \acro{RIO}{Risk, Issue, and Opportunity}
+\end{acronymtable}
+\startmainmatter
+
+\begin{guidance}[Before you start]
+  The IMS is the calendar-based, network-scheduled companion to the IMP. Every
+  discrete IMS task traces to exactly one IMP Criterion (E--A--C code) or is
+  flagged Level of Effort. This template holds the narrative sections and the
+  Gantt visualization that accompany the IPMDAR schedule delivery; the
+  authoritative network schedule remains in the scheduling tool. Do not retype
+  dates here that disagree with the exported schedule --- regenerate this file
+  from the same status-date export used for the monthly IPMDAR submission.
+\end{guidance}
+
+\section{Introduction and Scope}
+\begin{guidance}
+  State the contract and phase covered, the status date of this issue, the
+  scheduling tool and calendar used, and the linkage to the IMP, WBS, and APB
+  schedule commitments. Identify the scheduling standard applied (e.g., GAO
+  Schedule Assessment Guide best practices) and any tailoring.
+\end{guidance}
+\subsection{Purpose}
+\subsection{Status Date and Reporting Cadence}
+\subsection{Relationship to IMP, WBS, APB, and IPMDAR}
+
+\section{Schedule Architecture and IMP\texorpdfstring{$\leftrightarrow$}{<->}IMS Traceability}
+\begin{guidance}
+  Describe the WBS-aligned outline used in the IMS (summary rollups, control
+  accounts, work packages, planning packages), the coding fields that carry the
+  IMP E--A--C number on every discrete task, and the audit procedure that
+  confirms every Criterion has supporting tasks and every task rolls up to one
+  Criterion or is flagged LOE.
+\end{guidance}
+\begin{longtable}{|p{1.2in}|p{2.4in}|p{2.2in}|}
+  \hline
+  \textbf{IMP Criterion} & \textbf{IMS Task Coding} & \textbf{Trace Verification}\\\hline\endhead
+  [E1.A1.C1] & [tasks tagged E1.A1.C1 in custom field] & [monthly vertical-trace audit]\\\hline
+  [E2.A1.C1] & [tasks tagged E2.A1.C1 in custom field] & [monthly vertical-trace audit]\\\hline
+\end{longtable}
+
+\section{Baseline, Status Date, and Change Control}
+\begin{guidance}
+  Identify the baseline of record (date and version), the current status date,
+  the change-control board that approves baseline changes, and the rule for
+  distinguishing forecast-only slips from baseline changes. Per the IMP/IMS
+  Guide, do not re-baseline to hide variance; reserve re-baselining for scope
+  or contractual changes.
+\end{guidance}
+
+\section{Critical Path and Schedule Risk}
+\begin{guidance}
+  Name the driving path(s) to the next two milestones, the total float on the
+  critical path, the top schedule risks from the RIO register, and the
+  mitigation actions with owners and need dates. Link each risk to the tasks
+  it drives so readers can find them on the Gantt view in Section
+  \ref{sec:gantt}.
+\end{guidance}
+
+\section{Assumptions and Constraints}
+\begin{guidance}
+  List calendar, resource, funding, and external-dependency assumptions and
+  constraints that the network schedule relies on. Constraints that force
+  dates (e.g., ``Must Finish On'') should be enumerated with justification ---
+  the GAO Schedule Assessment Guide treats unjustified date constraints as a
+  defect.
+\end{guidance}
+
+% ============================================================================
+% Landscape Gantt chart page
+% ============================================================================
+\begin{landscape}
+\section{Program Gantt Chart}\label{sec:gantt}
+\begin{guidance}
+  Worked example: replace bars, milestones, and links with your program's
+  content. Time axis is program months; adjust \texttt{time slot format} and
+  bar dates as needed. \texttt{\textbackslash today} sets the ``today'' line
+  --- swap for the reporting status date. The whole chart is wrapped in
+  \texttt{\textbackslash resizebox} so it fits the landscape page width
+  regardless of task count.
+\end{guidance}
+
+\noindent\resizebox{\linewidth}{!}{%
+\begin{ganttchart}[
+    hgrid,
+    vgrid={*{2}{draw=none},dotted},
+    x unit=0.42cm,
+    y unit title=0.65cm,
+    y unit chart=0.55cm,
+    time slot format=isodate-yearmonth,
+    time slot unit=month,
+    title/.append style={fill=dodblue!85, draw=dodblue},
+    title label font=\sffamily\bfseries\color{white},
+    title label node/.append style={below=-1.6ex},
+    title height=1,
+    bar/.append style={fill=dodblue!30, draw=dodblue!70},
+    bar height=0.55,
+    bar top shift=0.22,
+    bar label font=\small\sffamily,
+    group/.append style={draw=dodblue!80, fill=dodblue!70},
+    group label font=\small\sffamily\bfseries,
+    group left shift=0,
+    group right shift=0,
+    group height=0.5,
+    group peaks height=0.2,
+    milestone/.append style={fill=dodgold, draw=dodgold!70!black},
+    milestone label font=\small\sffamily\itshape,
+    link/.style={-latex, draw=guidegray, thick},
+    progress label text={\pgfmathprintnumber[precision=0,verbatim]{#1}\%},
+    today=2027-06-01,
+    today rule/.style={draw=risksevere, ultra thick, dashed},
+    today label font=\small\sffamily\bfseries\color{risksevere},
+  ]{2026-01}{2029-12}
+
+  % ---- fiscal-quarter overlay (top axis) --------------------------------
+  \gantttitlecalendar{year, quarter} \\
+
+  % ---- Milestone A window ------------------------------------------------
+  \ganttgroup{MS A -- Materiel Solution Analysis}{2026-01}{2026-09} \\
+  \ganttbar{Requirements Analysis}{2026-01}{2026-06} \\
+  \ganttlinkedbar{Analysis of Alternatives}{2026-03}{2026-09} \\
+  \ganttmilestone{SRR}{2026-07} \\
+  \ganttmilestone{MS A ADM}{2026-09} \\
+
+  % ---- Technology Maturation & Risk Reduction (MS A -> MS B) --------------
+  \ganttgroup{TMRR -- Preliminary Design}{2026-10}{2027-12} \\
+  \ganttlinkedbar{Preliminary Design}{2026-10}{2027-06} \\
+  \ganttbar{Prototyping \& Risk Reduction}{2026-10}{2027-09} \\
+  \ganttmilestone{SFR}{2027-02} \\
+  \ganttlinkedmilestone{PDR}{2027-08} \\
+  \ganttlinkedmilestone{MS B ADM}{2027-12} \\
+
+  % ---- EMD (MS B -> MS C) -----------------------------------------------
+  \ganttgroup{EMD -- Detailed Design and DT\&E}{2028-01}{2029-03} \\
+  \ganttlinkedbar{Detailed Design}{2028-01}{2028-09} \\
+  \ganttlinkedmilestone{CDR}{2028-09} \\
+  \ganttlinkedbar{Integration}{2028-07}{2029-01} \\
+  \ganttlinkedbar{Developmental Test \& Evaluation}{2028-10}{2029-03} \\
+  \ganttmilestone{TRR}{2028-11} \\
+  \ganttlinkedmilestone{SVR / FCA}{2029-03} \\
+
+  % ---- Production and Fielding ------------------------------------------
+  \ganttgroup{LRIP, OT\&E, and Fielding}{2029-04}{2029-12} \\
+  \ganttlinkedbar{Operational Test \& Evaluation}{2029-04}{2029-08} \\
+  \ganttlinkedbar{Low-Rate Initial Production}{2029-05}{2029-10} \\
+  \ganttlinkedmilestone{MS C ADM}{2029-09} \\
+  \ganttlinkedbar{Initial Fielding}{2029-10}{2029-12}
+
+  % ---- Cross-path dependency links (WBS-driven) --------------------------
+  \ganttlink{elem2}{elem3}      % Requirements -> AoA
+  \ganttlink{elem6}{elem8}      % MS A ADM -> Preliminary Design
+  \ganttlink{elem10}{elem11}    % PDR -> MS B ADM
+  \ganttlink{elem11}{elem13}    % MS B ADM -> Detailed Design
+\end{ganttchart}%
+}
+
+\vspace{0.5em}
+\noindent\footnotesize\emph{Legend:} filled bars = discrete work packages;
+group brackets = summary rollups aligned to WBS Level~2; diamonds =
+milestones; arrows = finish-to-start dependencies; dashed vertical line = status date.
+\end{landscape}
+
+\section{Milestone Schedule Table}
+\begin{guidance}
+  Reconcile milestone rows against the APB schedule and the IMP Event set.
+  ``Driver'' identifies the task or external event that determines the
+  forecast --- if a milestone slips, the driver is what changed.
+\end{guidance}
+\begin{longtable}{|p{1.4in}|p{0.85in}|p{0.85in}|p{0.85in}|p{0.6in}|p{1.5in}|}
+  \hline
+  \textbf{Milestone} & \textbf{Planned} & \textbf{Forecast} &
+  \textbf{Actual} & \textbf{Var (mo)} & \textbf{Driver}\\\hline\endhead
+  [SRR]        & [YYYY-MM] & [YYYY-MM] & [YYYY-MM] & [+/-N] & [driving task or event]\\\hline
+  [SFR]        & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+  [PDR]        & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+  [MS B ADM]   & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+  [CDR]        & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+  [TRR]        & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+  [SVR / FCA]  & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+  [MS C ADM]   & [YYYY-MM] & [YYYY-MM] & --         & [+/-N] & [driving task or event]\\\hline
+\end{longtable}
+
+\section{Schedule Risk and Driver Summary}
+\begin{guidance}
+  One row per top schedule risk. Cross-reference the RIO register entry so a
+  reviewer can find the full risk statement, likelihood/consequence, and
+  handling plan there rather than duplicating it here.
+\end{guidance}
+\begin{longtable}{|p{0.7in}|p{2.6in}|p{0.9in}|p{1.7in}|}
+  \hline
+  \textbf{RIO \#} & \textbf{Risk Statement (short)} &
+  \textbf{Driven Milestone} & \textbf{Handling Owner / Need Date}\\\hline\endhead
+  [R-01] & [If \ldots\ then the driving path to PDR slips \ldots] &
+    [PDR]  & [CE / YYYY-MM]\\\hline
+  [R-02] & [If \ldots\ then integration is delayed \ldots] &
+    [SVR]  & [CE / YYYY-MM]\\\hline
+\end{longtable}
+
+\appendix
+\renewcommand\thesection{\Alph{section}}
+\section{Submission-Readiness Checklist}
+\begin{itemize}[leftmargin=*]
+  \item[$\square$] Status date is stated on the cover and matches the Gantt ``today'' line.
+  \item[$\square$] Every discrete IMS task traces to one IMP Criterion (E--A--C code) or is flagged LOE.
+  \item[$\square$] IMS coding fields carry the E--A--C number and match the IMP.
+  \item[$\square$] Critical path is identified; total float on the critical path is reported.
+  \item[$\square$] Baseline of record and current schedule are both shown; variance is explained.
+  \item[$\square$] No orphan tasks (missing predecessors or successors), except start/finish milestones.
+  \item[$\square$] Date constraints (``Must Finish On,'' ``Start No Earlier Than'') are justified.
+  \item[$\square$] Milestone table reconciles to the APB and to the exported schedule.
+  \item[$\square$] Gantt visualization is regenerated from the same export as the IPMDAR submission.
+  \item[$\square$] Distribution statement and CUI markings verified before release.
+\end{itemize}
+
+\begin{referencelist}
+  \item OUSD(A\&S), \emph{Integrated Master Plan and Integrated Master Schedule
+    Preparation and Use Guide}.
+  \item DI-MGMT-81861B, \emph{Integrated Program Management Data and Analysis
+    Report (IPMDAR)} (schedule component).
+  \item GAO-16-89G, \emph{GAO Schedule Assessment Guide: Best Practices for
+    Project Schedules}.
+  \item Program \emph{Integrated Master Plan} (\texttt{templates/cost/imp}).
+  \item Program \emph{Work Breakdown Structure} (\texttt{templates/cost/wbs}).
+\end{referencelist}
+\end{document}

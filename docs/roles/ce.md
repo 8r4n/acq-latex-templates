@@ -94,6 +94,7 @@ document; the table lists the assignments of record.
 | `templates/cost/card` | BFM | each milestone estimate cycle |
 | `templates/cost/igce` | BFM | per contract action |
 | `templates/cost/imp` | PA | contract award |
+| `templates/cost/ims` | PA | contract award; updated at each milestone and monthly for status |
 | `templates/cost/wbs` | PA | Milestone A / contract award |
 | `templates/dbs/cip` | PM | BCAC phase gates |
 | `templates/dbs/cns` | PM | BCAC start |
@@ -162,6 +163,7 @@ sustainment-engineering products.
 | `templates/core/temp` | TE | Milestone B; updated each phase |
 | `templates/cost/card` | BFM | each milestone estimate cycle |
 | `templates/cost/imp` | PA | contract award |
+| `templates/cost/ims` | PA | contract award; updated at each milestone and monthly for status |
 | `templates/cost/wbs` | PA | Milestone A / contract award |
 | `templates/dbs/cip` | PM | BCAC phase gates |
 | `templates/dbs/cns` | PM | BCAC start |

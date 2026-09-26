@@ -25,6 +25,7 @@ analysis, MSAR input, and the recurring briefing products.
 | `templates/briefings/quad-chart` | PM | recurring status battle rhythm | all |
 | `templates/cost/evm-analysis` | BFM | monthly/quarterly after award | MCA MTA |
 | `templates/cost/imp` | CE PM | contract award | MCA MTA |
+| `templates/cost/ims` | CE PM | contract award; updated at each milestone and monthly for status | MCA MTA |
 | `templates/cost/msar-input` | BFM PM | annual (President's Budget cycle) | MCA |
 | `templates/cost/wbs` | CE BFM | Milestone A / contract award | MCA MTA |
 | `templates/mca/milestone-checklist` | PM | each milestone | MCA |
