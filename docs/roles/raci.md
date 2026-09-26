@@ -50,6 +50,7 @@ Roles: PM PA BFM KO PSM PPL CE HW SW TE CY SE CDM (see docs/roles/README.md).
 | `templates/cost/evm-analysis` | PA | BFM | PM | monthly/quarterly after award | MCA MTA |
 | `templates/cost/igce` | BFM | KO CE | KO PM | per contract action | all |
 | `templates/cost/imp` | PA | CE PM | PM CE | contract award | MCA MTA |
+| `templates/cost/ims` | PA | CE PM | PM CE | contract award; updated at each milestone and monthly for status | MCA MTA |
 | `templates/cost/manpower-estimate` | BFM | PSM SE | PM | Milestone B (statutory for MDAPs) | MCA |
 | `templates/cost/msar-input` | PA | BFM PM | PM | annual (President's Budget cycle) | MCA |
 | `templates/cost/wbs` | PA | CE BFM | PM CE | Milestone A / contract award | MCA MTA |

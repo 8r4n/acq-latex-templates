@@ -1,0 +1,24 @@
+ID,WBS,Name,Type,Start,Finish,Duration,Predecessors,OutlineLevel,Milestone,Notes
+1,1,MS A -- Materiel Solution Analysis,group,2026-01-01,2026-09-30,270,,1,No,Phase rollup to Milestone A ADM
+2,1.1,Requirements Analysis,task,2026-01-01,2026-06-30,181,,2,No,Capability requirements decomposition
+3,1.2,Analysis of Alternatives,task,2026-03-01,2026-09-30,214,2,2,No,AoA study plan through report
+4,1.3,SRR,milestone,2026-07-01,2026-07-01,0,2,2,Yes,System Requirements Review
+5,1.4,MS A ADM,milestone,2026-09-30,2026-09-30,0,3,2,Yes,Milestone A Acquisition Decision Memo
+6,2,TMRR -- Preliminary Design,group,2026-10-01,2027-12-31,457,5,1,No,Technology Maturation and Risk Reduction
+7,2.1,Preliminary Design,task,2026-10-01,2027-06-30,272,5,2,No,Allocated baseline development
+8,2.2,Prototyping and Risk Reduction,task,2026-10-01,2027-09-30,364,5,2,No,Critical technology demonstrations
+9,2.3,SFR,milestone,2027-02-01,2027-02-01,0,7,2,Yes,System Functional Review
+10,2.4,PDR,milestone,2027-08-01,2027-08-01,0,7,2,Yes,Preliminary Design Review
+11,2.5,MS B ADM,milestone,2027-12-31,2027-12-31,0,10,2,Yes,Milestone B Acquisition Decision Memo
+12,3,EMD -- Detailed Design and DT&E,group,2028-01-01,2029-03-31,455,11,1,No,Engineering and Manufacturing Development
+13,3.1,Detailed Design,task,2028-01-01,2028-09-30,273,11,2,No,Product baseline development
+14,3.2,CDR,milestone,2028-09-30,2028-09-30,0,13,2,Yes,Critical Design Review
+15,3.3,Integration,task,2028-07-01,2029-01-31,214,13,2,No,System integration and build
+16,3.4,Developmental Test and Evaluation,task,2028-10-01,2029-03-31,181,15,2,No,DT&E per TEMP
+17,3.5,TRR,milestone,2028-11-01,2028-11-01,0,15,2,Yes,Test Readiness Review
+18,3.6,SVR / FCA,milestone,2029-03-31,2029-03-31,0,16,2,Yes,System Verification Review / Functional Config Audit
+19,4,LRIP OT&E and Fielding,group,2029-04-01,2029-12-31,274,18,1,No,Production and initial fielding
+20,4.1,Operational Test and Evaluation,task,2029-04-01,2029-08-31,152,18,2,No,OT&E per TEMP
+21,4.2,Low-Rate Initial Production,task,2029-05-01,2029-10-31,183,18,2,No,LRIP contract execution
+22,4.3,MS C ADM,milestone,2029-09-30,2029-09-30,0,20,2,Yes,Milestone C Acquisition Decision Memo
+23,4.4,Initial Fielding,task,2029-10-01,2029-12-31,91,22,2,No,First unit equipped

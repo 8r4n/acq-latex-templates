@@ -83,6 +83,7 @@ table lists the assignments of record.
 | `templates/cost/aoa-report` | BFM | pre-Milestone A |
 | `templates/cost/aoa-study-plan` | BFM | Materiel Development Decision |
 | `templates/cost/imp` | PA | contract award |
+| `templates/cost/ims` | PA | contract award; updated at each milestone and monthly for status |
 | `templates/cost/msar-input` | PA | annual (President's Budget cycle) |
 | `templates/engineering/tdp/rights-matrix` | KO | proposal evaluation / TDP delivery |
 | `templates/mca/milestone-checklist` | PA | each milestone |
@@ -147,6 +148,7 @@ lists where the RACI names you explicitly.
 | `templates/cost/evm-analysis` | PA | monthly/quarterly after award |
 | `templates/cost/igce` | BFM | per contract action |
 | `templates/cost/imp` | PA | contract award |
+| `templates/cost/ims` | PA | contract award; updated at each milestone and monthly for status |
 | `templates/cost/manpower-estimate` | BFM | Milestone B (statutory for MDAPs) |
 | `templates/cost/msar-input` | PA | annual (President's Budget cycle) |
 | `templates/cost/wbs` | PA | Milestone A / contract award |
