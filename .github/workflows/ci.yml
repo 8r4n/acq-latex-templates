@@ -10,6 +10,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build all templates
         run: make -j4 all
+      - name: Regenerate gallery and check for drift
+        run: |
+          make gallery
+          git diff --exit-code examples/gallery.md
       - name: Upload PDFs
         uses: actions/upload-artifact@v4
         with:
@@ -17,3 +21,29 @@ jobs:
           path: |
             templates/**/main.pdf
             examples/**/main.pdf
+
+  publish:
+    # Publish the rendered PDFs + gallery to GitHub Pages on push to main.
+    # PR builds skip this job so they only produce the workflow artifact.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build site
+        run: make -j4 site
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

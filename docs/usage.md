@@ -106,3 +106,20 @@ Everything from `dodacqdoc`, plus:
   `guidance` box saying what belongs there and what reviewers look for.
 - Include a submission-readiness checklist as the final appendix.
 - Templates must build clean with `make one T=<dir>`.
+
+## Rendered library / gallery
+
+Every template is compiled by CI on push to `main` and the resulting PDFs
+are published to GitHub Pages: <https://8r4n.github.io/acq-latex-templates/>.
+[`examples/gallery.md`](../examples/gallery.md) is the committed index and
+links to the same PDFs. Regenerate it locally with:
+
+```sh
+make gallery                # rebuild examples/gallery.md from template headers
+make site                   # stage site/ (all PDFs + index.html) for preview
+xdg-open site/index.html    # or `open site/index.html` on macOS
+```
+
+`scripts/gen-gallery.sh` reads the `%% TEMPLATE:` header from each `main.tex`,
+so keeping that header current is what keeps the gallery labels accurate.
+CI fails if `examples/gallery.md` is out of date relative to the tree.

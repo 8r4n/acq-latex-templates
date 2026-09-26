@@ -26,7 +26,13 @@ and shared acronym tables.
 make all                        # build every template (TeX Live + latexmk)
 make one T=templates/core/ppp   # build one
 make list                       # list all templates
+make gallery                    # regenerate examples/gallery.md
+make site                       # stage site/ (all PDFs + index.html) for local preview
 ```
+
+**Browse the rendered library**: every template is compiled by CI and
+published to <https://8r4n.github.io/acq-latex-templates/>. See
+[`examples/gallery.md`](examples/gallery.md) for the full index.
 
 Start a document: copy the template directory, fill in the `[bracketed]`
 metadata, write, and compile with the `final` class option to hide the
@@ -60,7 +66,7 @@ role content and re-checks that every template has exactly one owner).
 | `templates/engineering/sustainment/` | LORA, core logistics/DSOR, DMSMS, corrosion, training, demil/disposal |
 | `templates/engineering/reviews/` | SRR, SFR, PDR, CDR, TRR, SVR, PRR, PCA packages (entry/exit checklists, data-package index, RID log) |
 | `templates/engineering/tdp/` | MIL-STD-31000B TDP suite: CSV-driven index & parts lists, option worksheet, QAP, SCD, packaging, IUID, DFARS rights matrix, delivery/validation plan, pdfpages binder |
-| `examples/` | filled-in example (fictitious GHOST program PPP with CUI markings) |
+| `examples/` | showcase surface — auto-generated `gallery.md` indexing every template's rendered PDF (published to GitHub Pages on push to `main`), plus the filled-in `ghost-ppp` sample (fictitious program PPP with CUI markings) |
 | `docs/` | `usage.md` (class API), `crosswalk.md` (template ↔ source map, generated), `roles/` (per-role usage guides, RACI matrix, lifecycle timelines) |
 
 ## Conventions
