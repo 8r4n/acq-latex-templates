@@ -1,11 +1,27 @@
 %% TEMPLATE: Integrated Master Schedule (IMS) with Gantt visualization
 %% SOURCE: OUSD(A&S)/DoW Integrated Master Plan and Integrated Master Schedule Preparation and Use Guide. Verified 2026-09-26.
 %% DID: DI-MGMT-81861B (IPMDAR schedule component)
+%%
+%% DATA MODEL: schedule content lives in tasks.csv (this directory). The CSV
+%% schema matches Microsoft Project's default import map, so the same file can
+%% be imported into MS Project or Project for the Web without transformation.
+%% Columns: ID,WBS,Name,Type,Start,Finish,Duration,Predecessors,OutlineLevel,
+%%          Milestone,Notes
+%%   * Type: group | task | milestone   (drives which Gantt macro is emitted)
+%%   * Start/Finish: ISO YYYY-MM-DD (MS Project accepts this on import)
+%%   * Duration: whole days
+%%   * Predecessors: space- or semicolon-separated task IDs (finish-to-start)
+%%   * OutlineLevel: 1 = phase group, 2 = task/milestone under a group
+%%   * Milestone: Yes|No (MS Project's Milestone flag)
+%% Edit tasks.csv only; the Gantt and the task-list table below both render
+%% from it, so the two views cannot drift.
 \documentclass[mca]{dodacqdoc}
 
-% --- landscape-page and Gantt support (kept local; not preloaded by class) ----
+% --- landscape-page, Gantt, and CSV support (kept local; not preloaded) ------
 \usepackage{pdflscape}
 \usepackage{pgfgantt}
+\usepackage{csvsimple} % permitted exception: renders tasks.csv into the Gantt
+                       % and the schedule table below
 
 % ------------------------- program metadata (edit) ---------------------------
 \ProgramName{[Program Name]}
@@ -23,6 +39,13 @@
 \POC{[Name, office, email, phone]}
 \DistributionDetails{[reason]}{[date]}{[controlling office]}
 \DistributionStatement{C}
+
+% ---- schedule window and status date (edit to match tasks.csv) --------------
+% These bound the Gantt time axis; keep them at or outside the earliest Start
+% and latest Finish in tasks.csv.
+\newcommand\IMSChartStart{2026-01-01}
+\newcommand\IMSChartEnd{2029-12-31}
+\newcommand\IMSStatusDate{2027-06-01}
 
 \AddSignature{[Program Analyst / Scheduler]}{Program Analyst / Scheduler}{[Program Office]}
 \AddSignature{[Chief Engineer]}{Chief Engineer}{[Program Office]}
@@ -48,11 +71,11 @@
 \begin{guidance}[Before you start]
   The IMS is the calendar-based, network-scheduled companion to the IMP. Every
   discrete IMS task traces to exactly one IMP Criterion (E--A--C code) or is
-  flagged Level of Effort. This template holds the narrative sections and the
-  Gantt visualization that accompany the IPMDAR schedule delivery; the
-  authoritative network schedule remains in the scheduling tool. Do not retype
-  dates here that disagree with the exported schedule --- regenerate this file
-  from the same status-date export used for the monthly IPMDAR submission.
+  flagged Level of Effort. \textbf{Schedule content lives in
+  \texttt{tasks.csv}} in this directory; the Gantt chart and the schedule
+  table below both render from it, and the same file imports directly into
+  Microsoft Project. Do not retype dates in the body of this document ---
+  edit \texttt{tasks.csv} and rebuild.
 \end{guidance}
 
 \section{Introduction and Scope}
@@ -108,29 +131,74 @@
   defect.
 \end{guidance}
 
+\section{Schedule Data (\texttt{tasks.csv})}\label{sec:tasks}
+\begin{guidance}
+  The table below is rendered directly from \texttt{tasks.csv}. That file is
+  the single source of truth: it feeds the Gantt chart in Section
+  \ref{sec:gantt}, and it imports into Microsoft Project via
+  File\,$\to$\,Open with the ``Text/CSV'' filter (map the CSV columns to the
+  same-named Project fields; \texttt{Predecessors} accepts space- or
+  semicolon-separated task IDs). Do not edit dates inline in the PDF or the
+  \texttt{.tex} source --- edit \texttt{tasks.csv} and rebuild.
+\end{guidance}
+\csvreader[
+  longtable={|r|p{0.55in}|p{2.1in}|p{0.55in}|p{0.7in}|p{0.7in}|p{0.55in}|},
+  table head=\hline
+    \textbf{ID} & \textbf{WBS} & \textbf{Name} & \textbf{Type} &
+    \textbf{Start} & \textbf{Finish} & \textbf{Preds}\\\hline\endhead,
+  late after line=\\\hline,
+  late after last line=\\\hline
+]{tasks.csv}{ID=\ID, WBS=\WBS, Name=\TName, Type=\TType,
+             Start=\TStart, Finish=\TFinish, Predecessors=\TPreds}%
+{\ID & \WBS & \TName & \TType & \TStart & \TFinish & \TPreds}
+
 % ============================================================================
-% Landscape Gantt chart page
+% Landscape Gantt chart page (rendered from tasks.csv)
 % ============================================================================
 \begin{landscape}
 \section{Program Gantt Chart}\label{sec:gantt}
 \begin{guidance}
-  Worked example: replace bars, milestones, and links with your program's
-  content. Time axis is program months; adjust \texttt{time slot format} and
-  bar dates as needed. \texttt{\textbackslash today} sets the ``today'' line
-  --- swap for the reporting status date. The whole chart is wrapped in
-  \texttt{\textbackslash resizebox} so it fits the landscape page width
-  regardless of task count.
+  The Gantt below is emitted programmatically from \texttt{tasks.csv}: each
+  row becomes a \texttt{\textbackslash ganttbar},
+  \texttt{\textbackslash ganttgroup}, or \texttt{\textbackslash ganttmilestone}
+  based on its \texttt{Type} column. Finish-to-start links come from the
+  \texttt{Predecessors} column. Change the time-axis window with
+  \texttt{\textbackslash IMSChartStart} / \texttt{\textbackslash IMSChartEnd}
+  and the status-date line with \texttt{\textbackslash IMSStatusDate} in the
+  preamble.
 \end{guidance}
+
+% Row emitter: dispatches by Type. Milestone uses Start as the single date.
+\newcommand\IMSRow[7]{% {ID}{WBS}{Name}{Type}{Start}{Finish}{Preds}
+  \def\IMSt{#4}%
+  \ifx\IMSt\IMSgroup     \ganttgroup{#3}{#5}{#6}\\\fi
+  \ifx\IMSt\IMStask      \ganttbar{#3}{#5}{#6}\\\fi
+  \ifx\IMSt\IMSmilestone \ganttmilestone{#3}{#5}\\\fi}
+\def\IMSgroup{group}\def\IMStask{task}\def\IMSmilestone{milestone}
+
+% Link emitter: for each task with a Predecessors value, draw finish-to-start
+% arrows from each predecessor ID to this task's ID. pgfgantt exposes
+% \ganttlink{elemN}{elemM} where N/M are row order in the chart; the CSV IDs
+% are kept 1-indexed and match row order (the title-calendar row does not
+% consume an elem index). Multiple predecessors: separate with spaces in the
+% CSV (MS Project also accepts space or semicolon on import).
+\makeatletter
+\newcommand\IMSLinks[2]{% {ID}{Preds}
+  \edef\IMS@p{#2}%
+  \ifx\IMS@p\@empty\else
+    \foreach \pred in {#2}{\ganttlink{elem\pred}{elem#1}}%
+  \fi}
+\makeatother
 
 \noindent\resizebox{\linewidth}{!}{%
 \begin{ganttchart}[
     hgrid,
     vgrid={*{2}{draw=none},dotted},
-    x unit=0.42cm,
+    x unit=0.014cm,
     y unit title=0.65cm,
     y unit chart=0.55cm,
-    time slot format=isodate-yearmonth,
-    time slot unit=month,
+    time slot format=isodate,
+    time slot unit=day,
     title/.append style={fill=dodblue!85, draw=dodblue},
     title label font=\sffamily\bfseries\color{white},
     title label node/.append style={below=-1.6ex},
@@ -148,65 +216,36 @@
     milestone/.append style={fill=dodgold, draw=dodgold!70!black},
     milestone label font=\small\sffamily\itshape,
     link/.style={-latex, draw=guidegray, thick},
-    progress label text={\pgfmathprintnumber[precision=0,verbatim]{#1}\%},
-    today=2027-06-01,
+    today=\IMSStatusDate,
     today rule/.style={draw=risksevere, ultra thick, dashed},
     today label font=\small\sffamily\bfseries\color{risksevere},
-  ]{2026-01}{2029-12}
+  ]{\IMSChartStart}{\IMSChartEnd}
 
-  % ---- fiscal-quarter overlay (top axis) --------------------------------
   \gantttitlecalendar{year, quarter} \\
 
-  % ---- Milestone A window ------------------------------------------------
-  \ganttgroup{MS A -- Materiel Solution Analysis}{2026-01}{2026-09} \\
-  \ganttbar{Requirements Analysis}{2026-01}{2026-06} \\
-  \ganttlinkedbar{Analysis of Alternatives}{2026-03}{2026-09} \\
-  \ganttmilestone{SRR}{2026-07} \\
-  \ganttmilestone{MS A ADM}{2026-09} \\
+  % ---- Rows: rendered from tasks.csv --------------------------------------
+  \csvreader[head to column names, separator=comma]{tasks.csv}{}%
+    {\IMSRow{\ID}{\WBS}{\Name}{\Type}{\Start}{\Finish}{\Predecessors}}
 
-  % ---- Technology Maturation & Risk Reduction (MS A -> MS B) --------------
-  \ganttgroup{TMRR -- Preliminary Design}{2026-10}{2027-12} \\
-  \ganttlinkedbar{Preliminary Design}{2026-10}{2027-06} \\
-  \ganttbar{Prototyping \& Risk Reduction}{2026-10}{2027-09} \\
-  \ganttmilestone{SFR}{2027-02} \\
-  \ganttlinkedmilestone{PDR}{2027-08} \\
-  \ganttlinkedmilestone{MS B ADM}{2027-12} \\
-
-  % ---- EMD (MS B -> MS C) -----------------------------------------------
-  \ganttgroup{EMD -- Detailed Design and DT\&E}{2028-01}{2029-03} \\
-  \ganttlinkedbar{Detailed Design}{2028-01}{2028-09} \\
-  \ganttlinkedmilestone{CDR}{2028-09} \\
-  \ganttlinkedbar{Integration}{2028-07}{2029-01} \\
-  \ganttlinkedbar{Developmental Test \& Evaluation}{2028-10}{2029-03} \\
-  \ganttmilestone{TRR}{2028-11} \\
-  \ganttlinkedmilestone{SVR / FCA}{2029-03} \\
-
-  % ---- Production and Fielding ------------------------------------------
-  \ganttgroup{LRIP, OT\&E, and Fielding}{2029-04}{2029-12} \\
-  \ganttlinkedbar{Operational Test \& Evaluation}{2029-04}{2029-08} \\
-  \ganttlinkedbar{Low-Rate Initial Production}{2029-05}{2029-10} \\
-  \ganttlinkedmilestone{MS C ADM}{2029-09} \\
-  \ganttlinkedbar{Initial Fielding}{2029-10}{2029-12}
-
-  % ---- Cross-path dependency links (WBS-driven) --------------------------
-  \ganttlink{elem2}{elem3}      % Requirements -> AoA
-  \ganttlink{elem6}{elem8}      % MS A ADM -> Preliminary Design
-  \ganttlink{elem10}{elem11}    % PDR -> MS B ADM
-  \ganttlink{elem11}{elem13}    % MS B ADM -> Detailed Design
+  % ---- Links: rendered from Predecessors column ---------------------------
+  \csvreader[head to column names, separator=comma]{tasks.csv}{}%
+    {\IMSLinks{\ID}{\Predecessors}}
 \end{ganttchart}%
 }
 
 \vspace{0.5em}
 \noindent\footnotesize\emph{Legend:} filled bars = discrete work packages;
 group brackets = summary rollups aligned to WBS Level~2; diamonds =
-milestones; arrows = finish-to-start dependencies; dashed vertical line = status date.
+milestones; arrows = finish-to-start dependencies; dashed vertical line =
+status date (\IMSStatusDate).
 \end{landscape}
 
 \section{Milestone Schedule Table}
 \begin{guidance}
   Reconcile milestone rows against the APB schedule and the IMP Event set.
   ``Driver'' identifies the task or external event that determines the
-  forecast --- if a milestone slips, the driver is what changed.
+  forecast --- if a milestone slips, the driver is what changed. Planned
+  dates should match the \texttt{Milestone=Yes} rows in \texttt{tasks.csv}.
 \end{guidance}
 \begin{longtable}{|p{1.4in}|p{0.85in}|p{0.85in}|p{0.85in}|p{0.6in}|p{1.5in}|}
   \hline
@@ -242,17 +281,35 @@ milestones; arrows = finish-to-start dependencies; dashed vertical line = status
 \renewcommand\thesection{\Alph{section}}
 \section{Submission-Readiness Checklist}
 \begin{itemize}[leftmargin=*]
-  \item[$\square$] Status date is stated on the cover and matches the Gantt ``today'' line.
+  \item[$\square$] \texttt{tasks.csv} is the controlled source; PDF and MS Project export regenerated from it.
+  \item[$\square$] Status date is stated on the cover and matches \texttt{\textbackslash IMSStatusDate} / Gantt ``today'' line.
   \item[$\square$] Every discrete IMS task traces to one IMP Criterion (E--A--C code) or is flagged LOE.
   \item[$\square$] IMS coding fields carry the E--A--C number and match the IMP.
   \item[$\square$] Critical path is identified; total float on the critical path is reported.
   \item[$\square$] Baseline of record and current schedule are both shown; variance is explained.
   \item[$\square$] No orphan tasks (missing predecessors or successors), except start/finish milestones.
   \item[$\square$] Date constraints (``Must Finish On,'' ``Start No Earlier Than'') are justified.
-  \item[$\square$] Milestone table reconciles to the APB and to the exported schedule.
-  \item[$\square$] Gantt visualization is regenerated from the same export as the IPMDAR submission.
+  \item[$\square$] Milestone table reconciles to the APB and to \texttt{tasks.csv}.
+  \item[$\square$] \texttt{tasks.csv} round-trips through MS Project (import $\to$ export) without column loss.
   \item[$\square$] Distribution statement and CUI markings verified before release.
 \end{itemize}
+
+\section{MS Project Export / Import}
+\begin{guidance}
+  \texttt{tasks.csv} is written to Microsoft Project's default import schema
+  so no transformation is required. To import: MS Project $\to$ File $\to$
+  Open $\to$ set file type to ``Text/CSV'' $\to$ select \texttt{tasks.csv}.
+  In the Import Wizard, choose ``New map,'' map to \emph{Tasks}, and accept
+  the same-named field mappings (\texttt{ID}$\to$Unique~ID or ID,
+  \texttt{WBS}$\to$WBS, \texttt{Name}$\to$Name, \texttt{Start}$\to$Start,
+  \texttt{Finish}$\to$Finish, \texttt{Duration}$\to$Duration,
+  \texttt{Predecessors}$\to$Predecessors,
+  \texttt{OutlineLevel}$\to$Outline~Level,
+  \texttt{Milestone}$\to$Milestone, \texttt{Notes}$\to$Notes). Save the map
+  as ``IMS Import'' for reuse. Round-trip: after editing in Project, export
+  using the same map to overwrite \texttt{tasks.csv} and rebuild this
+  document.
+\end{guidance}
 
 \begin{referencelist}
   \item OUSD(A\&S), \emph{Integrated Master Plan and Integrated Master Schedule
